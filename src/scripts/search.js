@@ -11,12 +11,21 @@ function ajustarTexto() {
 pequeno.addEventListener('change', ajustarTexto);
 ajustarTexto();
 
-function sugerir() {
+async function sugerir() {
   const termo = input.value.trim();
   lista.hidden = termo.length < 2;
   if (lista.hidden) return;
   lista.replaceChildren();
-  for (const receita of buscar(termo).slice(0, 7)) {
+  let resultados;
+  try {
+    resultados = await buscar(termo);
+  } catch {
+    if (termo === input.value.trim()) lista.hidden = true;
+    return;
+  }
+  if (termo !== input.value.trim() || lista.hidden) return;
+  lista.replaceChildren();
+  for (const receita of resultados.slice(0, 7)) {
     const link = document.createElement('a');
     link.href = '/' + receita.slug;
     link.textContent = receita.titulo;

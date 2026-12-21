@@ -3,6 +3,7 @@
   "name": "receitas2",
   "main": "./worker.ts",
   "assets": {
+    "binding": "ASSETS",
     "directory": "./dist",
     "html_handling": "drop-trailing-slash",
     "run_worker_first": ["/api/avaliacoes"]

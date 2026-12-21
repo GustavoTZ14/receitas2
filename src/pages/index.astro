@@ -4,10 +4,18 @@ import Layout from '../layouts/Layout.astro';
 import ReceitaDoDia from '../components/ReceitaDoDia.astro';
 import ReceitasDestaques from '../components/ReceitasDestaques.astro';
 import ReceitaCard from '../components/ReceitaCard.astro';
-import { destaques, populares, ocasioes, porId, nomeCategoria } from '../data/catalogo';
+import { receitas, destaques, populares, ocasioes, porId, nomeCategoria } from '../data/catalogo';
 
-const categorias = ['porco-com-macas', 'folhados-de-peru', 'sardinhas-grelhadas', 'torta-de-peixe',
-  'salada-gazpacho', 'sopa-de-legumes', 'caril-de-legumes', 'ensopado-de-carne-a-flamenga'].map(porId);
+const categorias = [
+  'porco-com-macas', 'lasanha-a-bolonhesa', 'sardinhas-grelhadas', 'salada-gazpacho',
+  'bolo-de-cenoura-com-ganache-de-chocolate', 'brigadeiro-de-chocolate',
+  'pao-de-queijo-mineiro', 'limonada-suica-cremosa',
+].map(porId);
+
+const secoes = [
+  { id: 'recentes', titulo: 'Receitas mais recentes', link: '/receitas?ordem=recentes', itens: receitas.slice(-8).reverse() },
+  { id: 'populares', titulo: 'Receitas mais populares', link: '/receitas', itens: populares },
+];
 ---
 <Layout title="Receitas para o dia a dia">
   <div class="wrap feature">
@@ -27,15 +35,17 @@ const categorias = ['porco-com-macas', 'folhados-de-peru', 'sardinhas-grelhadas'
       </div>
     </div>
   </section>
-  <section class="wrap section" id="populares">
-    <div class="section-title">
-      <h2>Receitas mais populares</h2>
-      <a class="more" href="/receitas">Ver todas →</a>
-    </div>
-    <div class="recipe-grid">
-      {populares.map(receita => <ReceitaCard receita={receita} />)}
-    </div>
-  </section>
+  {secoes.map(({ id, titulo, link, itens }) => (
+    <section class="wrap section" id={id}>
+      <div class="section-title">
+        <h2>{titulo}</h2>
+        <a class="more" href={link} aria-label={id === 'recentes' ? 'Ver todas as receitas por ordem de publicação' : 'Ver todas as receitas'}>Ver todas →</a>
+      </div>
+      <div class="recipe-grid">
+        {itens.map(receita => <ReceitaCard receita={receita} />)}
+      </div>
+    </section>
+  ))}
   <section class="wrap section" id="ocasioes">
     <h2>Receitas por ocasião</h2>
     <div class="occasions">

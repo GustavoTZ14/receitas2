@@ -1,6 +1,9 @@
 ---
+import { render } from 'astro:content';
 import { doDia } from '../data/catalogo';
 import Estrelas from './Estrelas.astro';
+
+const Descricao = doDia.resumo ? null : (await render(doDia.entrada)).Content;
 ---
 <article>
   <a href={'/' + doDia.slug}>
@@ -12,13 +15,13 @@ import Estrelas from './Estrelas.astro';
     <a href={'/' + doDia.slug + '#avaliacoes'}><Estrelas slug={doDia.slug} /> Avaliar</a>
     · {doDia.tempo} · {doDia.rendimento}
   </div>
-  <p>Frango dourado com legumes, tomilho e um molho de limão feito com o caldo da assadeira. Uma receita para o almoço de domingo.</p>
+  {Descricao ? <Descricao /> : <p>{doDia.resumo}</p>}
 </article>
 <style>
   .photo { height:auto; aspect-ratio:1.6; margin-bottom:18px; }
   article { container-type:inline-size; }
   h1 { font-size:max(32px, 5.65cqi); letter-spacing:-.035em; margin:5px 0 10px; text-wrap:balance; }
   .meta { color:var(--muted); font-size:17px; }
-  p { max-width:58ch; font-size:19px; margin-top:12px; line-height:1.6; }
-  @media(max-width:760px) { p { font-size:17px; } .meta { font-size:16px; } }
+  article :global(p) { max-width:58ch; font-size:19px; margin-top:12px; line-height:1.6; }
+  @media(max-width:760px) { article :global(p) { font-size:17px; } .meta { font-size:16px; } }
 </style>

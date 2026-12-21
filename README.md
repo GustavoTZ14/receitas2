@@ -1,6 +1,19 @@
 # fazreceitas
 
-O Astro gera as páginas estáticas em `dist/`. O [Worker](worker.ts) encaminha `/api/avaliacoes` para a [API de avaliações](functions/api/avaliacoes.ts), que usa um banco Cloudflare D1 vinculado como `DB`. As receitas continuam em [receitas.json](src/data/receitas.json).
+O Astro gera as páginas estáticas em `dist/`. O [Worker](worker.ts) encaminha `/api/avaliacoes` para a [API de avaliações](functions/api/avaliacoes.ts), que usa um banco Cloudflare D1 vinculado como `DB`. Cada receita tem um arquivo na coleção [receitas](src/content/receitas).
+
+## Adicionar ou editar receitas
+
+1. Em `src/content/receitas/`, edite o arquivo Markdown desejado ou copie [frango-frito-no-forno.md](src/content/receitas/frango-frito-no-forno.md). Use um nome único em minúsculas, sem acentos e com hífens, como `arroz-de-forno.md`.
+2. Defina `ordem` com o próximo número disponível. A opção “Mais recentes” exibe os números maiores primeiro. Para uma receita nova, use um `slug` único começando com o valor exato de `categoria`, por exemplo `Massas/arroz-de-forno`. Mantenha os slugs das receitas existentes para preservar links, favoritos e avaliações.
+3. No cabeçalho YAML, entre as linhas `---`, preencha título, categoria, tempo de preparo (por exemplo `40min`, `2h` ou `1h e 10min`), rendimento (por exemplo `4 porções`), nível (`Fácil`, `Médio` ou `Difícil`), ingredientes e etapas de preparo. Escreva cada ingrediente ou etapa em uma linha iniciada com dois espaços e um hífen. Os campos `molho`, `acompanhamento`, `resumo`, `dica` e `titulosPreparo` são opcionais. Se informar títulos, use um por etapa.
+4. Depois do segundo `---`, escreva a descrição em Markdown. Você pode separar parágrafos com uma linha em branco e usar **negrito** ou *itálico*. O site já exibe o título e as listas do cabeçalho.
+5. Coloque a foto em `src/assets/receitas/`, usando o mesmo nome do arquivo Markdown e a extensão `.webp`. O campo `imagem` aceita uma URL de reserva. Remova ou substitua a URL da receita copiada.
+6. Execute `pnpm run build`. O [esquema da coleção](src/content.config.ts) valida os dados. A página, a categoria e o índice de busca são gerados automaticamente. Os destaques e as ocasiões são selecionados por nome de arquivo, sem extensão, em [catalogo.ts](src/data/catalogo.ts).
+
+Para creditar uma referência, inclua `fonte` no cabeçalho. Use `imagemIA: true` para identificar uma ilustração gerada por IA. Os dois campos são independentes e aparecem depois do modo de preparo. Veja o [exemplo do bolo de cenoura](src/content/receitas/bolo-de-cenoura-com-ganache-de-chocolate.md) e os [prompts das ilustrações](docs/prompts-receitas.md).
+
+O índice publicado em `/indice-receitas.json` contém apenas slug, título, categoria e ingredientes. O navegador o busca quando há uma pesquisa. A API usa o mesmo índice via `ASSETS` para validar os slugs. Refaça o build e reinicie o Wrangler para testar avaliações de receitas novas localmente.
 
 ## Testar no computador
 
@@ -32,10 +45,10 @@ Copie `.env.example` para `.env` e preencha os valores públicos. Na Cloudflare 
 | Variável | Valor |
 | --- | --- |
 | `PUBLIC_RESPONSAVEL` | Nome completo ou razão social do responsável. Por padrão aparece fazreceitas. |
-| `PUBLIC_GA_ID` | ID de medição do fluxo Web do Google Analytics 4, começando com `G-` |
+| `PUBLIC_GA_ID` | Contêiner do Google Tag Manager (padrão `GTM-MP5N5ZQH`) ou ID de medição direto do GA4 (`G-`). Defina o valor vazio para desativar as estatísticas. |
 | `PUBLIC_ADSENSE_CLIENT` | ID de editor do Google AdSense, começando com `ca-pub-` e seguido de 16 dígitos |
 
-Os IDs são públicos. Não inclua chaves privadas nesses campos. Refaça o build depois de alterar os valores. Sem o ID correspondente, cada tag fica inativa mesmo após o aceite. Para exibir anúncios automáticos, confirme a aprovação do domínio e a configuração dos anúncios na conta do AdSense.
+Os IDs são públicos. Não inclua chaves privadas nesses campos. Refaça o build depois de alterar os valores. Para medir visitas pelo Tag Manager, configure e publique a tag do GA4 no contêiner. O site carrega o contêiner somente com autorização para estatísticas. Para exibir anúncios automáticos, confirme a aprovação do domínio e a configuração dos anúncios na conta do AdSense.
 
 O aviso usa o [modo de consentimento básico do Google](https://developers.google.com/tag-platform/security/guides/consent). Na primeira visita, nenhuma tag opcional é carregada. O visitante pode gerenciar as duas finalidades pelo rodapé. Ao retirar uma permissão ativa, a página recarrega para encerrar a execução da tag. O cookie de escolha vale 180 dias.
 

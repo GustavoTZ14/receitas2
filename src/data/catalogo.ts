@@ -1,4 +1,4 @@
-import originais from './receitas.json';
+import { getCollection } from 'astro:content';
 
 const fotos = import.meta.glob<ImageMetadata>('../assets/receitas/*.webp', {
   eager: true, import: 'default',
@@ -6,24 +6,36 @@ const fotos = import.meta.glob<ImageMetadata>('../assets/receitas/*.webp', {
 
 export const nomeCategoria = (nome: string) => nome.replaceAll('-', ' ');
 
-export const receitas = originais.map(receita => {
-  const id = receita.slug.split('/').pop()!.normalize('NFD').replace(/\p{M}/gu, '');
+const entradas = await getCollection('receitas');
+entradas.sort((a, b) => a.data.ordem - b.data.ordem || a.id.localeCompare(b.id));
+const slugs = new Set<string>();
+
+export const receitas = entradas.map(entrada => {
+  const { id, data: receita } = entrada;
+  if (!entrada.body?.trim()) throw new Error('Falta a descrição em ' + id + '.md');
+  if (slugs.has(receita.slug)) throw new Error('Slug de receita duplicado: ' + receita.slug);
+  slugs.add(receita.slug);
   const horas = Number(receita.tempoPreparo.match(/(\d+)h/)?.[1] ?? 0);
   const minutos = horas * 60 + Number(receita.tempoPreparo.match(/(\d+)min/)?.[1] ?? 0);
   const tempo = [minutos >= 60 && Math.floor(minutos / 60) + ' h', minutos % 60 && minutos % 60 + ' min']
     .filter(Boolean).join(' ');
-  const foto = fotos['../assets/receitas/' + id + '.webp'];
+  const foto = fotos['../assets/receitas/' + id + '.webp'] ?? receita.imagem;
+  if (!foto) throw new Error('Falta a foto da receita ' + id);
   return {
-    ...receita, id, minutos, tempo,
-    imagem: foto?.src ?? receita.imagem,
-    foto: foto ?? receita.imagem,
+    ...receita, id, entrada, minutos, tempo,
+    imagem: typeof foto === 'string' ? foto : foto.src,
+    foto,
     titulo: receita.titulo[0] + receita.titulo.slice(1).toLowerCase(),
   };
 });
 export type Receita = typeof receitas[number];
 
 export const categorias = [...new Set(receitas.map(r => r.categoria))];
-export const porId = (id: string) => receitas.find(r => r.id === id)!;
+export function porId(id: string) {
+  const receita = receitas.find(r => r.id === id);
+  if (!receita) throw new Error('Receita não encontrada no catálogo: ' + id);
+  return receita;
+}
 export const doDia = porId('frango-ao-limao-no-forno');
 export const destaques = [
   'macarrao-a-napolitana', 'espetinhos-com-damasco',
@@ -35,11 +47,32 @@ export const populares = [
 ].map(porId);
 
 export const ocasioes = {
-  'Café da manhã': ['torradas-com-ovos-mexidos', 'ovos-com-camarao', 'folhado-de-queijo'],
-  'Almoço de domingo': [doDia.id, 'frango-recheado-com-agriao', 'porco-com-macas', 'torta-de-peixe'],
-  'Marmitas': ['frango-frito-no-forno', 'caril-de-legumes', 'macarrao-a-napolitana', 'batatas-com-paprica'],
-  'Lanche da tarde': ['sanduiches-de-presunto-e-tomate', 'folhados-de-peru', 'pizza-frita', 'folhado-de-queijo'],
-  'Jantar a dois': ['fondue-de-queijo', 'espaguete-com-cogumelos', 'robalo-com-tomate-ao-vinho-branco'],
-  'Ceia de Natal': ['frango-recheado-com-agriao', 'porco-com-macas', 'salada-de-pera-e-beterraba'],
-  'Para o fim de semana': ['espetinhos-com-damasco', 'hamburguer-de-linguica', 'aneis-de-cebola', 'pizza-frita'],
+  'Café da manhã': [
+    'torradas-com-ovos-mexidos', 'ovos-com-camarao', 'folhado-de-queijo', 'pao-de-queijo-mineiro',
+    'panquecas-americanas-com-mel', 'vitamina-de-banana-com-aveia', 'crepioca-com-queijo', 'bolo-de-fuba-com-erva-doce',
+  ],
+  'Almoço de domingo': [
+    doDia.id, 'frango-recheado-com-agriao', 'porco-com-macas', 'torta-de-peixe',
+    'lasanha-a-bolonhesa', 'moqueca-baiana-de-peixe', 'farofa-de-banana-da-terra', 'pudim-de-leite-condensado',
+  ],
+  'Marmitas': [
+    'frango-frito-no-forno', 'caril-de-legumes', 'macarrao-a-napolitana', 'batatas-com-paprica',
+    'estrogonofe-de-frango', 'arroz-de-forno-com-presunto-e-queijo', 'abobrinha-recheada-com-carne-moida', 'pure-de-abobora-cabotia',
+  ],
+  'Lanche da tarde': [
+    'sanduiches-de-presunto-e-tomate', 'folhados-de-peru', 'pizza-frita', 'folhado-de-queijo',
+    'bolo-de-cenoura-com-ganache-de-chocolate', 'bolinho-de-chuva', 'pao-de-batata-com-requeijao', 'suco-de-abacaxi-com-hortela',
+  ],
+  'Jantar a dois': [
+    'fondue-de-queijo', 'espaguete-com-cogumelos', 'robalo-com-tomate-ao-vinho-branco',
+    'risoto-de-cogumelos', 'salada-caprese', 'mousse-de-maracuja',
+  ],
+  'Ceia de Natal': [
+    'frango-recheado-com-agriao', 'porco-com-macas', 'salada-de-pera-e-beterraba',
+    'pave-de-creme-e-chocolate', 'batatas-rusticas-com-alecrim', 'torta-de-limao-com-base-de-biscoito',
+  ],
+  'Para o fim de semana': [
+    'espetinhos-com-damasco', 'hamburguer-de-linguica', 'aneis-de-cebola', 'pizza-frita',
+    'limonada-suica-cremosa', 'brownie-de-chocolate-com-nozes', 'homus-de-grao-de-bico', 'fricasse-de-frango-com-milho',
+  ],
 };

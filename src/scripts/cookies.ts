@@ -59,14 +59,21 @@ function ativar(p: Preferencias, anterior: Preferencias) {
   }
   google.gtag('consent', 'update', consentimento(p));
   if (ga && p.analytics && !anterior.analytics) {
-    google.gtag('js', new Date());
-    google.gtag('config', ga, {
+    const opcoes = {
       cookie_expires: validade,
       cookie_update: false,
       page_location: location.origin + location.pathname,
       page_referrer: document.referrer.split(/[?#]/)[0],
-    });
-    carregar('https://www.googletagmanager.com/gtag/js?id=' + ga);
+    };
+    if (ga.startsWith('GTM-')) {
+      google.gtag('set', opcoes);
+      google.gtag('js', new Date());
+      carregar('https://www.googletagmanager.com/gtm.js?id=' + ga);
+    } else {
+      google.gtag('js', new Date());
+      google.gtag('config', ga, opcoes);
+      carregar('https://www.googletagmanager.com/gtag/js?id=' + ga);
+    }
   }
   if (ads && p.adsense && !anterior.adsense) {
     carregar('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + ads, true);

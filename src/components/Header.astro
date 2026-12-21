@@ -3,7 +3,10 @@ import { Heart } from 'lucide-react';
 import { receitas, nomeCategoria } from '../data/catalogo';
 import { site } from '../data/site';
 
-const links = ['Carnes', 'Massas', 'Peixes', 'Tortas', 'Saladas', 'Sopas', 'Ensopados', 'Legumes-e-Verduras'];
+const links = [
+  'Carnes', 'Massas', 'Bolos', 'Sobremesas', 'Lanches', 'Bebidas', 'Peixes',
+  'Tortas', 'Saladas', 'Sopas', 'Acompanhamentos', 'Ensopados', 'Legumes-e-Verduras',
+];
 ---
 <header>
   <div class="utility">
@@ -49,7 +52,7 @@ const links = ['Carnes', 'Massas', 'Peixes', 'Tortas', 'Saladas', 'Sopas', 'Enso
   #sugestoes :global(a), #sugestoes :global(p) { display:block; padding:11px 18px; border-bottom:1px solid var(--line); }
   #sugestoes :global(a:hover), #sugestoes :global(a:focus) { background:var(--cream); }
   nav { border-block:1px solid var(--line); }
-  nav .wrap { gap:clamp(20px,2.25vw,32px); white-space:nowrap; overflow:auto; scrollbar-width:thin; font-weight:600; }
+  nav .wrap { gap:16px; justify-content:space-between; white-space:nowrap; overflow:auto; scrollbar-width:thin; font-size:16px; font-weight:600; }
   nav a { padding-block:12px; }
   @media(max-width:760px) {
     .utility span { display:none; }

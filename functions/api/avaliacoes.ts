@@ -1,8 +1,22 @@
 import type { D1Database, D1PreparedStatement } from '@cloudflare/workers-types';
-import receitas from '../../src/data/receitas.json';
 import esquemaInicial from '../../migrations/0001_avaliacoes.sql';
 
-const slugs = new Set(receitas.map(r => r.slug));
+export interface Ambiente {
+  DB: D1Database;
+  ASSETS: { fetch(url: string): Promise<Response> };
+}
+
+// Workers e Pages leem o mesmo índice estático produzido pelo Astro.
+let slugs: Set<string> | undefined;
+async function existeReceita(slug: string, url: URL, env: Ambiente) {
+  if (!slugs) {
+    const resposta = await env.ASSETS.fetch(new URL('/indice-receitas.json', url).href);
+    if (!resposta.ok) throw new Error('Índice de receitas indisponível');
+    const indice: { slug: string }[] = await resposta.json();
+    slugs = new Set(indice.map(r => r.slug));
+  }
+  return slugs.has(slug);
+}
 const tamanhoPagina = 10;
 const cookie = 'receitaria_autor';
 const campos = 'id, nome, nota, comentario, data';
@@ -56,7 +70,7 @@ async function publicar(request: Request, db: D1Database, receita: string, autor
   ).bind(receita, autor, nome.trim() || 'Anônimo', nota, comentario.trim());
 }
 
-export async function onRequest({ request, env }: { request: Request; env: { DB: D1Database } }) {
+export async function onRequest({ request, env }: { request: Request; env: Ambiente }) {
   const db = env.DB;
   const url = new URL(request.url);
   const receita = url.searchParams.get('receita');
@@ -65,11 +79,11 @@ export async function onRequest({ request, env }: { request: Request; env: { DB:
   if (metodo !== 'GET' && request.headers.get('Origin') !== url.origin) {
     return erro('Origem inválida.', 403);
   }
-  if (receita !== null && !slugs.has(receita)) return erro('Receita não encontrada.', 404);
   if (!receita && metodo !== 'GET') return erro('Informe a receita.', 400);
   if (!db) return erro('Banco de avaliações indisponível.', 503);
 
   try {
+    if (receita !== null && !await existeReceita(receita, url, env)) return erro('Receita não encontrada.', 404);
     const resumo = db.prepare(
       'SELECT receita, COUNT(*) AS total, ROUND(AVG(nota), 1) AS media FROM avaliacoes GROUP BY receita'
     );

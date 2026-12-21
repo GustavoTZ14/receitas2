@@ -64,8 +64,13 @@ const itens = receitas.filter(r => !categoria || r.categoria === categoria);
   let selecao: string[] | undefined;
   if (termo) {
     titulo.textContent = 'Resultados para “' + termo + '”';
-    selecao = buscar(termo, params.has('ingrediente')).map(r => r.slug);
-    cards.sort((a, b) => selecao!.indexOf(a.dataset.slug!) - selecao!.indexOf(b.dataset.slug!));
+    try {
+      const resultados = await buscar(termo, params.has('ingrediente'));
+      selecao = resultados.map(r => r.slug);
+      cards.sort((a, b) => selecao!.indexOf(a.dataset.slug!) - selecao!.indexOf(b.dataset.slug!));
+    } catch {
+      titulo.textContent = 'Busca indisponível. Confira todas as receitas.';
+    }
   } else if (favoritas) {
     titulo.textContent = 'Minhas receitas';
   } else if (ocasiao && Object.hasOwn(grupos, ocasiao)) {

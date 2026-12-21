@@ -1,8 +1,7 @@
-import type { D1Database } from '@cloudflare/workers-types';
-import { onRequest } from './functions/api/avaliacoes';
+import { onRequest, type Ambiente } from './functions/api/avaliacoes';
 
 export default {
-  fetch(request: Request, env: { DB: D1Database }) {
+  fetch(request: Request, env: Ambiente) {
     if (new URL(request.url).pathname === '/api/avaliacoes') {
       return onRequest({ request, env });
     }

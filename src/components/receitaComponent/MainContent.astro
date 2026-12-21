@@ -1,5 +1,5 @@
 ---
-import { doDia, type Receita } from '../../data/catalogo';
+import type { Receita } from '../../data/catalogo';
 interface Props { receita: Receita }
 const { receita } = Astro.props;
 const grupos = [
@@ -8,10 +8,7 @@ const grupos = [
   { nome: 'Acompanhamento', itens: receita.acompanhamento },
 ];
 const porcoes = receita.rendimento.split(' porções')[0];
-const titulos = receita.slug === doDia.slug ? [
-  'Aqueça o forno', 'Recheie o frango', 'Doure o frango', 'Refogue os legumes',
-  'Monte a assadeira', 'Asse o frango', 'Separe o caldo', 'Prepare o molho de limão', 'Sirva',
-] : [];
+const titulos = receita.titulosPreparo ?? [];
 ---
 <section id="ingredientes">
   <h2 class="ruled">Ingredientes</h2>
@@ -44,11 +41,17 @@ const titulos = receita.slug === doDia.slug ? [
       </li>
     ))}
   </ol>
-  {receita.slug === doDia.slug && (
+  {receita.dica && (
     <div class="tip">
       <strong class="eyebrow">Dica</strong>
-      Raspe a casca do limão antes de espremer. Use só a parte colorida para evitar o amargor da parte branca.
+      {receita.dica}
     </div>
+  )}
+  {(receita.fonte || receita.imagemIA) && (
+    <p class="creditos">
+      {receita.fonte && <>Receita inspirada em <a href={receita.fonte.url}>{receita.fonte.nome}</a>. </>}
+      {receita.imagemIA && 'Imagem ilustrativa gerada por IA.'}
+    </p>
   )}
 </section>
 <script src="../../scripts/porcoes.ts"></script>
@@ -68,6 +71,8 @@ const titulos = receita.slug === doDia.slug ? [
   ol h3 { margin:2px 0 8px; }
   .tip { background:var(--cream); border-left:4px solid var(--red); border-radius:4px; padding:22px 26px; margin-top:28px; }
   .tip strong { margin-bottom:8px; }
+  .creditos { margin-top:24px; color:var(--muted); font-size:15px; }
+  .creditos a { text-decoration:underline; text-underline-offset:3px; }
   @media(max-width:620px) {
     section { font-size:17px; margin-top:36px; }
     ol span { width:34px; height:34px; }
