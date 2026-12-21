@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-// Testes de integração somente contra o Wrangler local. Use npm run pages:dev.
-const origin = 'http://127.0.0.1:8788';
+// Testes de integração somente contra o Wrangler local. Use npm run worker:dev.
+const origin = 'http://127.0.0.1:' + Number(process.env.TEST_PORT || 8788);
 const endpoint = origin + '/api/avaliacoes';
 const receita = 'Receitas-Rápidas/ovos-com-camarão';
 const rota = endpoint + '?receita=' + encodeURIComponent(receita);

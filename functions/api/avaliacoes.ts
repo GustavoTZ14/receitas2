@@ -1,5 +1,6 @@
 import type { D1Database, D1PreparedStatement } from '@cloudflare/workers-types';
 import receitas from '../../src/data/receitas.json';
+import esquemaInicial from '../../migrations/0001_avaliacoes.sql';
 
 const slugs = new Set(receitas.map(r => r.slug));
 const tamanhoPagina = 10;
@@ -12,6 +13,18 @@ function json(dados: unknown, status = 200) {
 
 function erro(mensagem: string, status: number) {
   return json({ erro: mensagem }, status);
+}
+
+async function executar(db: D1Database, consultas: D1PreparedStatement[]) {
+  try {
+    return await db.batch<Record<string, unknown>>(consultas);
+  } catch (falha) {
+    // Um D1 provisionado no primeiro deploy ainda não tem a tabela de avaliações.
+    if (!(falha instanceof Error) || !/no such table: (main\.)?avaliacoes\b/i.test(falha.message)) throw falha;
+    const criacao = esquemaInicial.split(';').filter(sql => sql.trim()).map(sql => db.prepare(sql));
+    const resultados = await db.batch<Record<string, unknown>>([...criacao, ...consultas]);
+    return resultados.slice(criacao.length);
+  }
 }
 
 // O identificador privado não faz parte dos dados públicos nem é gravado em claro.
@@ -60,7 +73,10 @@ export async function onRequest({ request, env }: { request: Request; env: { DB:
     const resumo = db.prepare(
       'SELECT receita, COUNT(*) AS total, ROUND(AVG(nota), 1) AS media FROM avaliacoes GROUP BY receita'
     );
-    if (!receita) return json({ resumos: (await resumo.all()).results });
+    if (!receita) {
+      const [totais] = await executar(db, [resumo]);
+      return json({ resumos: totais.results });
+    }
 
     const anterior = url.searchParams.get('antes');
     const cursor = anterior === null ? Number.MAX_SAFE_INTEGER : Number(anterior);
@@ -89,7 +105,7 @@ export async function onRequest({ request, env }: { request: Request; env: { DB:
       db.prepare('SELECT ' + campos + ' FROM avaliacoes WHERE receita = ? AND id < ? ORDER BY id DESC LIMIT ?')
         .bind(receita, cursor, tamanhoPagina + 1)
     );
-    const [totais, minha, recentes] = (await db.batch<Record<string, unknown>>(consultas)).slice(-3);
+    const [totais, minha, recentes] = (await executar(db, consultas)).slice(-3);
     const itens = recentes.results.slice(0, tamanhoPagina);
     const resposta = json({
       resumos: totais.results,

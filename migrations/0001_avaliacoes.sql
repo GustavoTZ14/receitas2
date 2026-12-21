@@ -1,4 +1,4 @@
-CREATE TABLE avaliacoes (
+CREATE TABLE IF NOT EXISTS avaliacoes (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   receita TEXT NOT NULL,
   autor TEXT NOT NULL,
@@ -9,4 +9,4 @@ CREATE TABLE avaliacoes (
   UNIQUE (receita, autor)
 ) STRICT;
 
-CREATE INDEX avaliacoes_recentes ON avaliacoes (receita, id DESC);
+CREATE INDEX IF NOT EXISTS avaliacoes_recentes ON avaliacoes (receita, id DESC);

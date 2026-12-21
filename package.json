@@ -13,8 +13,10 @@
     "db:local": "wrangler d1 migrations apply DB --local",
     "db:create": "wrangler d1 create receitaria-avaliacoes --no-update-config",
     "db:remote": "wrangler d1 migrations apply DB --remote",
-    "pages:dev": "npm run build && npm run db:local && wrangler pages dev dist --ip 127.0.0.1 --port 8788",
-    "pages:deploy": "npm run build && wrangler pages deploy dist",
+    "worker:dev": "npm run build && wrangler dev --local --ip 127.0.0.1 --port 8788",
+    "worker:deploy": "npm run build && wrangler deploy",
+    "pages:dev": "npm run build && wrangler pages dev dist --d1 DB=DB --ip 127.0.0.1 --port 8788",
+    "pages:deploy": "npm run build && wrangler pages deploy dist --project-name receitas2",
     "test:avaliacoes": "node --test tests/avaliacoes.test.mjs"
   },
   "dependencies": {

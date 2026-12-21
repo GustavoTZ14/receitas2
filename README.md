@@ -1,17 +1,17 @@
 # fazreceitas
 
-O Astro gera as páginas estáticas em `dist/`. A [Pages Function](functions/api/avaliacoes.ts) atende somente `/api/avaliacoes` e usa um banco Cloudflare D1 vinculado como `DB`. As receitas continuam em [receitas.json](src/data/receitas.json).
+O Astro gera as páginas estáticas em `dist/`. O [Worker](worker.ts) encaminha `/api/avaliacoes` para a [API de avaliações](functions/api/avaliacoes.ts), que usa um banco Cloudflare D1 vinculado como `DB`. As receitas continuam em [receitas.json](src/data/receitas.json).
 
 ## Testar no computador
 
 Use Node.js 22.12 ou superior e execute na raiz do projeto.
 
 ```sh
-npm ci
-npm run pages:dev
+pnpm install --frozen-lockfile
+pnpm run worker:dev
 ```
 
-Abra [o site com as avaliações](http://127.0.0.1:8788/Carnes/frango-ao-limao-no-forno#avaliacoes). O comando compila o site, aplica as migrações locais e inicia o Wrangler. Os dados locais ficam em `.wrangler/state/`, separados do banco da conta Cloudflare. O identificador de zeros do arquivo de configuração funciona para testes locais.
+Abra [o site com as avaliações](http://127.0.0.1:8788/Carnes/frango-ao-limao-no-forno#avaliacoes). O comando compila o site e inicia o Wrangler. Os dados locais ficam em `.wrangler/state/`, separados do banco da conta Cloudflare.
 
 Para editar as páginas com recarga automática, mantenha o Wrangler ativo e execute `npm run dev -- --background`. O Astro encaminha os pedidos de avaliações de `localhost:4321` para o Wrangler. Use `npm run astro -- dev stop` para encerrar o Astro.
 
@@ -21,13 +21,13 @@ Com o Wrangler ativo, rode em outro terminal:
 npm run test:avaliacoes
 ```
 
-Os testes usam apenas a API em `127.0.0.1:8788` e removem as avaliações que criam.
+Os testes usam apenas a API em `127.0.0.1` e removem as avaliações que criam. Para testar em outra porta, configure `TEST_PORT` (padrão 8788).
 
 ## Privacidade, termos e serviços do Google
 
 A [Política de Privacidade](src/pages/politica-de-privacidade.astro) e os [Termos de Uso](src/pages/termos-de-uso.astro) usam o contato definido em [site.ts](src/data/site.ts). Antes de publicar, confira os textos, o nome do controlador e os prazos de retenção conforme a operação real do site.
 
-Copie `.env.example` para `.env` e preencha os valores públicos. No Cloudflare Pages com integração Git, cadastre-os também como variáveis de build no ambiente de produção. Se publicar pelo Wrangler, os valores devem estar disponíveis no computador que gera o build.
+Copie `.env.example` para `.env` e preencha os valores públicos. Na Cloudflare com integração Git, cadastre-os também como variáveis de build no ambiente de produção. Se publicar pelo Wrangler, os valores devem estar disponíveis no computador que gera o build.
 
 | Variável | Valor |
 | --- | --- |
@@ -41,34 +41,29 @@ O aviso usa o [modo de consentimento básico do Google](https://developers.googl
 
 O aviso próprio não é uma plataforma certificada pelo Google. Antes de veicular anúncios personalizados no Espaço Econômico Europeu, Reino Unido ou Suíça, [configure uma CMP certificada integrada ao TCF](https://support.google.com/adsense/answer/13554116?hl=pt-BR) e coordene a exibição dos avisos.
 
-## Configurar a Cloudflare pela primeira vez
+## Publicar com Cloudflare Workers Builds
 
-1. Entre na conta que vai hospedar o site e crie o banco.
+O [wrangler.jsonc](wrangler.jsonc) configura o Worker `receitas2`, o diretório de arquivos estáticos `dist/` e o vínculo D1. Confira se `name` corresponde ao Worker conectado ao repositório.
 
-   ```sh
-   npx wrangler login
-   npm run db:create
-   ```
+| Campo no painel | Valor |
+| --- | --- |
+| Diretório raiz | Raiz do repositório |
+| Build command | `pnpm run build` |
+| Deploy command | `npx wrangler deploy` |
 
-2. Copie o UUID retornado para `database_id` em [wrangler.jsonc](wrangler.jsonc). Se já existir um banco para este projeto, use o UUID dele e ajuste `database_name`. Mantenha o vínculo `DB`. Ao alterar o UUID, o Wrangler também passa a usar outro banco local.
-3. Confira o campo `name`. O valor sugerido é `receitas2`. Se o projeto já existir no Cloudflare Pages, use o nome real e confira os vínculos e variáveis existentes antes de publicar. Se for um projeto novo para envio direto, crie-o com `npx wrangler pages project create receitas2` e selecione sua branch de produção.
-4. Aplique o esquema ao banco da conta.
+Para verificar o pacote localmente, execute `pnpm run build` e depois `npx wrangler deploy --dry-run`. A simulação não publica o site nem testa permissões da conta. Para uma publicação manual, use `npx wrangler login` e `pnpm run worker:deploy`.
 
-   ```sh
-   npm run db:remote
-   ```
+### Banco de avaliações
 
-5. Para publicar pelo Wrangler, execute na raiz do projeto, na branch de produção.
+O nome configurado é `receitaria-avaliacoes`. Sem `database_id`, o Wrangler pode [vincular ou provisionar o D1 durante o deploy](https://developers.cloudflare.com/workers/wrangler/configuration/#automatic-provisioning). A credencial de publicação precisa ter permissão para gerenciar o banco. Se já existe um D1 com avaliações, confira o nome e informe o UUID real em `database_id` dentro de `d1_databases[0]` antes da publicação. Reserve outro banco para testes.
 
-   ```sh
-   npm run pages:deploy
-   ```
+Na primeira consulta em um banco vazio, a API usa [o esquema inicial](migrations/0001_avaliacoes.sql) para criar a tabela e o índice. A criação pode ser repetida sem apagar dados. Para aplicar migrações futuras, use `npm run db:local` no computador e `npm run db:remote` com o banco da conta configurado.
 
-   Se usar integração com o GitHub, inclua o arquivo de configuração atualizado e a pasta `functions/` no repositório. Configure o build como `npm run build` e a saída como `dist`. Para isolar avaliações de testes, configure um banco D1 separado para os ambientes de prévia.
+Após o deploy, abra `/api/avaliacoes` no domínio publicado. Um banco vazio responde com `{"resumos":[]}`. Abra uma receita, envie uma nota e confira o resultado em uma janela anônima.
 
-6. Acesse `/api/avaliacoes` no domínio publicado. Um banco vazio responde com `{"resumos":[]}`. Abra uma receita, envie uma nota e confira o resultado em uma janela anônima.
+### Alternativa para um projeto Cloudflare Pages existente
 
-Apenas arrastar `dist/` para o painel publica os arquivos estáticos sem compilar a pasta `functions/`. Consulte [a documentação de upload do Pages](https://developers.cloudflare.com/pages/get-started/direct-upload/#functions) e [os vínculos do D1](https://developers.cloudflare.com/pages/functions/bindings/#d1-databases).
+O modo Pages usa a pasta `functions/`. Configure o vínculo D1 `DB` no [painel do Pages](https://developers.cloudflare.com/pages/functions/bindings/#d1-databases). Use `npm run pages:dev` para testes locais ou `npm run pages:deploy` para publicar no projeto Pages `receitas2`. O envio manual da pasta `dist/` pelo painel não compila a API.
 
 ## Como funcionam as avaliações
 
