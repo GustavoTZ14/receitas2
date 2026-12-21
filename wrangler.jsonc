@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "receitas2",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-06-01",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "receitaria-avaliacoes",
+      // Substitua pelo UUID retornado por npm run db:create antes de publicar.
+      "database_id": "00000000-0000-0000-0000-000000000000"
+    }
+  ]
+}

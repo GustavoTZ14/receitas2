@@ -1,0 +1,41 @@
+---
+import Documento from '../layouts/Documento.astro';
+import { email, responsavel, site } from '../data/site';
+---
+<Documento title="Política de Privacidade">
+  <p>Você pode consultar as receitas do <strong>{site}</strong> sem criar uma conta e sem aceitar cookies de estatísticas ou publicidade. Esta política explica o que acontece com seus dados quando você navega, salva uma receita ou publica uma avaliação.</p>
+  <p><strong>Responsável pelo tratamento dos dados</strong> — {responsavel}. Para falar sobre privacidade, escreva para <a href={'mailto:' + email}>{email}</a>.</p>
+
+  <h2>Quais dados usamos e por quê</h2>
+  <ul>
+    <li><strong>Navegação.</strong> Para entregar as páginas, diagnosticar falhas e proteger o serviço, a infraestrutura de hospedagem pode processar endereço IP, navegador, data, hora e endereço solicitado. A busca e os filtros funcionam no navegador, mas os termos pesquisados podem aparecer na URL e nos registros de acesso. Evite pesquisar dados pessoais.</li>
+    <li><strong>Favoritos.</strong> Quando você salva uma receita, guardamos o identificador dela no armazenamento local do navegador. A lista fica nesse dispositivo até você remover os favoritos ou apagar os dados do site.</li>
+    <li><strong>Avaliações.</strong> Ao publicar, você torna públicos a nota, a data, o nome escolhido e o comentário. O nome e o texto são opcionais. Se deixar o nome em branco, a avaliação aparece como “Anônimo”. Guardamos um identificador pseudonimizado para permitir alterações e evitar votos repetidos pelo mesmo navegador.</li>
+    <li><strong>Contato.</strong> Se você nos escrever, usaremos seu endereço de e-mail e o conteúdo da mensagem para responder e acompanhar a solicitação. Envie apenas o necessário.</li>
+  </ul>
+  <p>Usamos os dados necessários para prestar as funcionalidades que você solicita. Podemos tratar dados para proteger o serviço e prevenir abuso com base em interesse legítimo, respeitados os seus direitos, e para cumprir obrigações legais. Estatísticas e publicidade dependem de consentimentos separados.</p>
+
+  <h2 id="cookies-site">Cookies e suas escolhas</h2>
+  <p>Cookies são pequenos arquivos que o navegador guarda. Os opcionais começam desativados. Você pode recusar todos eles ou permitir apenas uma finalidade.</p>
+  <ul>
+    <li><strong>Preferências.</strong> O cookie essencial <code>fazreceitas_cookies</code> lembra sua escolha por até 180 dias neste navegador.</li>
+    <li><strong>Autoria de avaliações.</strong> Ao publicar pela primeira vez, um cookie essencial identifica seu navegador por até um ano. Ele permite editar ou excluir suas avaliações. Apagar esse cookie não retira os comentários já publicados.</li>
+    <li><strong>Estatísticas.</strong> Com sua autorização, o Google Analytics pode usar cookies como <code>_ga</code> para distinguir visitas, medir a navegação e produzir relatórios. Configuramos a validade dos cookies do Analytics em até 180 dias.</li>
+    <li><strong>Publicidade.</strong> Com sua autorização, o Google AdSense e seus parceiros podem usar cookies e outros identificadores para exibir, personalizar e medir anúncios com base nas visitas a este e a outros sites. A duração varia conforme o cookie e o fornecedor.</li>
+  </ul>
+  <p>Ao retirar a permissão, interrompemos o carregamento das tags correspondentes e tentamos remover os cookies acessíveis desse serviço no site. A mudança vale para os próximos acessos e não desfaz o tratamento anterior. Para apagar cookies de outros domínios, use as configurações do navegador.</p>
+  <button type="button" class="button primary" data-cookies-open>Gerenciar cookies</button>
+
+  <h2>Quem pode receber dados</h2>
+  <p>A Cloudflare fornece a hospedagem e o banco de avaliações D1. Quando você ativa um serviço do Google, ele pode receber dados técnicos do navegador, identificadores e informações de navegação. Esses fornecedores podem processar dados em outros países. As transferências internacionais estão sujeitas às regras aplicáveis de proteção de dados.</p>
+  <p>Consulte a <a href="https://www.cloudflare.com/pt-br/privacypolicy/">política da Cloudflare</a>, veja <a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR">como o Google usa dados de sites parceiros</a> e <a href="https://policies.google.com/technologies/cookies?hl=pt-BR">quais cookies utiliza</a>. Você pode ajustar a personalização na <a href="https://myadcenter.google.com/">Minha central de anúncios</a>.</p>
+
+  <h2>Por quanto tempo guardamos os dados</h2>
+  <p>As avaliações permanecem disponíveis enquanto a receita estiver publicada, até você excluí-las ou a equipe removê-las. Registros técnicos e mensagens de contato são mantidos pelo tempo necessário para segurança, atendimento e cumprimento das obrigações aplicáveis. Alguns registros podem ser conservados para o exercício de direitos ou quando a lei exigir.</p>
+
+  <h2 id="direitos">Seus direitos e como exercê-los</h2>
+  <p>Conforme a <a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm">Lei Geral de Proteção de Dados Pessoais (LGPD)</a>, você pode pedir confirmação de tratamento, acesso, correção, informações sobre compartilhamento e, quando aplicável, portabilidade, anonimização, bloqueio ou eliminação dos dados. Também pode revogar o consentimento, pedir informações sobre as consequências de recusá-lo e se opor a tratamentos irregulares.</p>
+  <p>Para alterar ou excluir uma avaliação, abra a receita no navegador usado para publicar. Se perdeu o acesso ou quer exercer outro direito, escreva para <a href={'mailto:' + email}>{email}</a>. Informe o pedido e, se for sobre uma avaliação, o link da receita e a data. Podemos solicitar informações mínimas para confirmar sua identidade. Não envie senhas ou cookies.</p>
+  <p>Se a resposta não resolver a questão, você pode recorrer à <a href="https://www.gov.br/anpd/pt-br">Autoridade Nacional de Proteção de Dados (ANPD)</a> e aos órgãos competentes.</p>
+  <p>Alterações nesta política serão indicadas pela data no início da página. Consulte também os <a href="/termos-de-uso">Termos de Uso</a>.</p>
+</Documento>

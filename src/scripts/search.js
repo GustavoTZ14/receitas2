@@ -1,51 +1,46 @@
-import Fuse from 'fuse.js';
-import Receitas from '../data/receitas.json';
+import { buscar } from './busca';
 
-document.addEventListener("DOMContentLoaded", () => {
-  const buttonSearch = document.getElementById("btSearch");
-  const pesquisar = document.getElementById("search");
-  const input = document.getElementById("inSearch");
-  const resultado = document.getElementById("resultado");
-  const form = document.getElementById("form");
+const campo = document.querySelector('#search');
+const input = campo.querySelector('input');
+const lista = campo.querySelector('#sugestoes');
+const pequeno = matchMedia('(max-width: 480px)');
+const original = input.placeholder;
+function ajustarTexto() {
+  input.placeholder = pequeno.matches ? 'Receita ou ingrediente' : original;
+}
+pequeno.addEventListener('change', ajustarTexto);
+ajustarTexto();
 
-  document.addEventListener("click", (e) => {
-    if (!pesquisar.contains(e.target) && !buttonSearch.contains(e.target)) {
-      resultado.classList.remove("block");
-      resultado.classList.add("hidden")
-    }
-  });
+function sugerir() {
+  const termo = input.value.trim();
+  lista.hidden = termo.length < 2;
+  if (lista.hidden) return;
+  lista.replaceChildren();
+  for (const receita of buscar(termo).slice(0, 7)) {
+    const link = document.createElement('a');
+    link.href = '/' + receita.slug;
+    link.textContent = receita.titulo;
+    lista.append(link);
+  }
+  if (!lista.childElementCount) {
+    const vazio = document.createElement('p');
+    vazio.textContent = 'Nenhuma receita encontrada.';
+    lista.append(vazio);
+  }
+}
 
-  const fuse = new Fuse(Receitas, {
-    keys: ['titulo', 'descricao']
-  });
-
-  let timeout;
-
-  input.addEventListener("input", (e) => {
-    e.preventDefault();
-    clearTimeout(timeout);
-
-    timeout = setTimeout(() => {
-      const valueInput = input.value.trim();
-      const results = fuse.search(valueInput);
-      resultado.innerHTML = "";
-
-      if (valueInput.length > 2) {
-        results.slice(0, 10).forEach((receita) => {
-          resultado.classList.remove("hidden");
-          resultado.classList.add("block");
-
-          resultado.innerHTML += `<li class="mb-2 list-none"><a href=/${receita.item.slug}>${receita.item.titulo}</a></li>`
-        })
-      }
-      else {
-        resultado.classList.remove("block");
-        resultado.classList.add("hidden");
-      }
-    }, 1000)
-  });
-
-  form.addEventListener("submit", (e) => {
-    e.preventDefault();
-  })
-})
+input.addEventListener('input', sugerir);
+input.addEventListener('focus', sugerir);
+campo.addEventListener('keydown', event => {
+  if (event.key === 'Escape') lista.hidden = true;
+  if (event.key === 'ArrowDown' && !lista.hidden && event.target === input) {
+    event.preventDefault();
+    lista.querySelector('a')?.focus();
+  }
+});
+document.addEventListener('click', event => {
+  if (!campo.contains(event.target)) lista.hidden = true;
+});
+campo.addEventListener('focusout', event => {
+  if (event.relatedTarget && !campo.contains(event.relatedTarget)) lista.hidden = true;
+});

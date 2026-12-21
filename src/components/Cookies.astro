@@ -1,0 +1,89 @@
+---
+import { X } from 'lucide-react';
+import { analytics, adsense } from '../data/site';
+---
+<div id="cookies" data-ga={analytics} data-ads={adsense}>
+  <section id="aviso-cookies" aria-labelledby="titulo-cookies" hidden>
+    <div class="wrap">
+      <div>
+        <h2 id="titulo-cookies">Sua escolha de cookies</h2>
+        <p>Cookies essenciais guardam suas escolhas. Com sua permissão, podemos usar o Google Analytics para medir visitas e o AdSense para exibir anúncios personalizados. <a href="/politica-de-privacidade#cookies-site">Saiba mais</a></p>
+      </div>
+      <div class="actions">
+        <button type="button" class="settings" data-cookies-open>Configurar</button>
+        <button type="button" class="button primary" id="recusar-cookies">Recusar opcionais</button>
+        <button type="button" class="button primary" id="aceitar-cookies">Aceitar todos</button>
+      </div>
+    </div>
+  </section>
+
+  <dialog aria-labelledby="preferencias-titulo">
+    <form>
+      <div class="heading">
+        <h2 id="preferencias-titulo">Preferências de cookies</h2>
+        <button type="button" aria-label="Fechar preferências" id="fechar-cookies"><X size={22} /></button>
+      </div>
+      <p>Você pode ler as receitas com todos os cookies opcionais desativados. Altere sua escolha a qualquer momento pelo rodapé.</p>
+      <div class="option">
+        <strong>Essenciais</strong>
+        <span>Sempre ativos</span>
+        <p>Guardam esta escolha e permitem editar ou excluir as avaliações publicadas neste navegador.</p>
+      </div>
+      <label class="option">
+        <strong>Estatísticas · Google Analytics</strong>
+        <input type="checkbox" name="analytics" />
+        <span class="detail">Ajuda a entender quais receitas são mais acessadas e como as pessoas navegam pelo site.</span>
+      </label>
+      <label class="option">
+        <strong>Publicidade · Google AdSense</strong>
+        <input type="checkbox" name="adsense" />
+        <span class="detail">Permite que o Google e seus parceiros usem cookies para personalizar e medir anúncios com base nas visitas a este e a outros sites.</span>
+      </label>
+      <div class="actions">
+        <a href="/politica-de-privacidade#cookies-site">Política de Privacidade</a>
+        <button class="button primary">Salvar preferências</button>
+      </div>
+    </form>
+  </dialog>
+</div>
+<script src="../scripts/cookies.ts"></script>
+<style>
+  #cookies { position:sticky; bottom:0; z-index:20; }
+  #aviso-cookies {
+    background:white;
+    box-shadow:0 -5px 22px #38281614; border-top:1px solid var(--line);
+    max-height:65dvh; overflow:auto; padding:20px 0 max(20px,env(safe-area-inset-bottom));
+  }
+  .wrap, .actions, .heading { display:flex; gap:24px; align-items:center; justify-content:space-between; }
+  .actions { gap:12px; flex-shrink:0; }
+  .settings, a { color:var(--red); text-decoration:underline; text-underline-offset:3px; font-weight:600; }
+  .settings { padding:10px; }
+  .primary { font-size:16px; }
+  h2 { font-size:22px; }
+  p, .detail { color:var(--muted); line-height:1.4; margin-top:6px; }
+  dialog { margin:auto; background:white; color:var(--ink); border-radius:10px; max-width:min(530px, 100% - 32px); max-height:90dvh; }
+  dialog::backdrop { background:#24190fb0; }
+  form { padding:28px; }
+  .heading { margin-bottom:12px; gap:8px; }
+  #fechar-cookies { padding:6px; }
+  .option { display:grid; grid-template-columns:1fr auto; column-gap:12px; align-items:center; border-top:1px solid var(--line); padding-top:16px; margin-top:16px; }
+  .option p, .detail { grid-column:1/-1; }
+  .option > span:not(.detail) { font-size:14px; font-weight:600; color:var(--muted); }
+  input { width:22px; height:22px; }
+  form .actions { margin-top:22px; flex-wrap:wrap; }
+  @media(max-width:1000px) {
+    .wrap { flex-direction:column; align-items:start; gap:14px; }
+  }
+  @media(max-width:560px) {
+    form { padding:20px; }
+    .actions { width:100%; gap:8px; }
+    #aviso-cookies .actions { display:grid; grid-template-columns:1fr 1fr; }
+    .primary { font-size:15px; padding-inline:6px; }
+    .settings { grid-column:1/-1; grid-row:2; }
+    .wrap { font-size:15px; }
+    #aviso-cookies { padding:16px 0 6px; }
+    form .actions { flex-direction:column-reverse; gap:14px; }
+    form .primary { width:100%; }
+  }
+  @media print { #cookies { display:none; } }
+</style>

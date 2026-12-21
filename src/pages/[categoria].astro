@@ -1,0 +1,13 @@
+---
+import { categorias, nomeCategoria } from '../data/catalogo';
+import Layout from '../layouts/Layout.astro';
+import MainContent from '../components/TodasReceitas/MainContent.astro';
+
+export function getStaticPaths() {
+  return categorias.map(categoria => ({ params: { categoria } }));
+}
+const { categoria } = Astro.params;
+---
+<Layout title={nomeCategoria(categoria!)}>
+  <MainContent categoria={categoria} />
+</Layout>

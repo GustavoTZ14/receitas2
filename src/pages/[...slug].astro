@@ -2,67 +2,62 @@
 import Layout from '../layouts/Layout.astro';
 import HeroImageReceita from '../components/receitaComponent/HeroImageReceitas.astro';
 import MainContent from '../components/receitaComponent/MainContent.astro';
-import FooterContent from '../components/receitaComponent/FooterContent.astro';
-import Receitas from '../data/receitas.json';
+import Avaliacoes from '../components/receitaComponent/Avaliacoes.astro';
+import ReceitasDestaques from '../components/ReceitasDestaques.astro';
+import BuscaIngrediente from '../components/BuscaIngrediente.astro';
+import ReceitaCard from '../components/ReceitaCard.astro';
+import { receitas, populares, nomeCategoria, type Receita } from '../data/catalogo';
 
-export function getStaticPaths(){
-  return Receitas.map(({
-    slug, 
-    titulo, 
-    imagem, 
-    descricao, 
-    tempoPreparo, 
-    nivel, 
-    categoria, 
-    rendimento,
-    ingredientes,
-    preparo,
-    molho,
-    acompanhamento
-  }) =>{
-    return{
-      params: {slug},
-      props: {
-        titulo, 
-        imagem,
-        descricao,
-        tempoPreparo,
-        nivel,
-        categoria,
-        rendimento,
-        ingredientes,
-          preparo,
-          molho,
-          acompanhamento
-      }
-    }
-  })
+export function getStaticPaths() {
+  return receitas.map(receita => ({ params: { slug: receita.slug }, props: { receita } }));
 }
-
-const {
-  titulo, 
-  imagem, 
-  descricao, 
-  tempoPreparo,
-  nivel,
-  categoria,
-  rendimento,
-  ingredientes,
-  preparo,
-  molho,
-  acompanhamento
-} = Astro.props;
+interface Props { receita: Receita }
+const { receita } = Astro.props;
+const laterais = populares.filter(r => r.slug !== receita.slug).slice(0, 3);
+const relacionadas = receitas
+  .filter(r => r.slug !== receita.slug && !laterais.includes(r))
+  .sort((a,b) => Number(b.categoria === receita.categoria) - Number(a.categoria === receita.categoria))
+  .slice(0, 4);
 ---
-<Layout title={titulo}>
-  <HeroImageReceita 
-    imagem={imagem} 
-    titulo={titulo} 
-    descricao={descricao} 
-    tempoPreparo={tempoPreparo}
-    nivel={nivel}
-    categoria={categoria}
-    rendimento={rendimento}
-  />
-  <MainContent ingredientes={ingredientes} preparo={preparo} molho={molho} acompanhamento={acompanhamento}/>
-  <FooterContent/>
+<Layout title={receita.titulo}>
+  <div class="wrap">
+    <nav aria-label="Caminho da página">
+      <a href="/">Início</a> › <a href="/receitas">Receitas</a> ›
+      <a href={'/' + receita.categoria}>{nomeCategoria(receita.categoria)}</a> › {receita.titulo}
+    </nav>
+    <div class="columns">
+      <article data-receita={receita.slug}>
+        <HeroImageReceita receita={receita} />
+        <MainContent receita={receita} />
+        <Avaliacoes />
+      </article>
+      <aside>
+        <ReceitasDestaques titulo="Mais populares" itens={laterais} compacto />
+        <BuscaIngrediente compacta />
+      </aside>
+    </div>
+    <section class="section">
+      <div class="section-title"><h2>Receitas relacionadas</h2></div>
+      <div class="recipe-grid">
+        {relacionadas.map(item => <ReceitaCard receita={item} />)}
+      </div>
+    </section>
+  </div>
 </Layout>
+<style>
+  nav { font-size:14px; color:var(--muted); margin:28px 0 16px; }
+  nav a { text-decoration:underline; }
+  .columns { display:grid; grid-template-columns:minmax(0, 2.36fr) minmax(274px, 1fr); gap:clamp(28px,4vw,56px); }
+  aside { display:grid; align-content:start; gap:32px; }
+  @media(max-width:850px) {
+    .columns { grid-template-columns:1fr; gap:40px; }
+    aside :global(.compacta) { display:none; }
+  }
+  @media print {
+    :global(header), :global(footer), nav, aside, .section, :global(#avaliacoes), :global(.no-print) { display:none !important; }
+    .columns { display:block; }
+    .wrap { width:100%; }
+    article :global(li) { break-inside:avoid; }
+    article :global(h2) { break-after:avoid; }
+  }
+</style>

@@ -1,16 +1,69 @@
 ---
+import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
-import HeroComponent from '../components/HeroComponent.astro';
-import ReceitasDestaques from '../components/ReceitasDestaques.astro';
-import ReceitasRecentes from '../components/ReceitasRecentes.astro';
 import ReceitaDoDia from '../components/ReceitaDoDia.astro';
-import MainContent from '../components/categoriasComponent/MainContent.astro';
----
+import ReceitasDestaques from '../components/ReceitasDestaques.astro';
+import ReceitaCard from '../components/ReceitaCard.astro';
+import { destaques, populares, ocasioes, porId, nomeCategoria } from '../data/catalogo';
 
-<Layout title="Fazreceitas.com.br">
-	<HeroComponent/>
-	<ReceitasDestaques/>
-	<MainContent/>
-	<ReceitaDoDia/>
-	<ReceitasRecentes/>
+const categorias = ['porco-com-macas', 'folhados-de-peru', 'sardinhas-grelhadas', 'torta-de-peixe',
+  'salada-gazpacho', 'sopa-de-legumes', 'caril-de-legumes', 'ensopado-de-carne-a-flamenga'].map(porId);
+---
+<Layout title="Receitas para o dia a dia">
+  <div class="wrap feature">
+    <ReceitaDoDia />
+    <ReceitasDestaques titulo="Em destaque" itens={destaques} />
+  </div>
+  <section id="categorias">
+    <div class="wrap">
+      <h2>Navegue por categoria</h2>
+      <div class="categories">
+        {categorias.map(({categoria, foto}) => (
+          <a href={'/' + categoria}>
+            <Image src={foto} alt="" width={220} height={220} loading="lazy" quality={82} />
+            {categoria === 'Legumes-e-Verduras' ? 'Legumes' : nomeCategoria(categoria)}
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+  <section class="wrap section" id="populares">
+    <div class="section-title">
+      <h2>Receitas mais populares</h2>
+      <a class="more" href="/receitas">Ver todas →</a>
+    </div>
+    <div class="recipe-grid">
+      {populares.map(receita => <ReceitaCard receita={receita} />)}
+    </div>
+  </section>
+  <section class="wrap section" id="ocasioes">
+    <h2>Receitas por ocasião</h2>
+    <div class="occasions">
+      {Object.keys(ocasioes).map(nome => (
+        <a class="button" href={'/receitas?ocasiao=' + encodeURIComponent(nome)}>{nome}</a>
+      ))}
+    </div>
+  </section>
 </Layout>
+<style>
+  .feature { display:grid; grid-template-columns:1.7fr 1fr; gap:clamp(28px,3.4vw,48px); margin-block:40px 56px; }
+  #categorias { background:var(--cream); padding-block:44px; }
+  .categories { display:flex; justify-content:space-between; margin-top:28px; }
+  .categories a { text-align:center; font-weight:600; min-width:0; }
+  img { border-radius:50%; width:clamp(70px,8vw,104px); aspect-ratio:1; object-fit:cover; margin:0 auto 12px; }
+  .occasions { margin-top:20px; display:flex; gap:12px; flex-wrap:wrap; }
+  .button { border-radius:40px; font-size:15px; padding-inline:18px; }
+  @media(max-width:960px) {
+    .feature { grid-template-columns:1.45fr 1fr; }
+    .categories { display:grid; grid-template-columns:repeat(4,1fr); row-gap:20px; }
+  }
+  @media(max-width:760px) {
+    .feature { grid-template-columns:1fr; margin-block:24px 36px; gap:32px; }
+    #categorias { padding-block:30px; }
+    .categories { font-size:14px; }
+    img { width:min(85%, 94px); margin-bottom:7px; }
+    .occasions { gap:8px; }
+    .button { font-size:14px; padding:8px 12px; }
+  }
+  @media(max-width:380px) { .categories { grid-template-columns:repeat(3,1fr); } }
+</style>

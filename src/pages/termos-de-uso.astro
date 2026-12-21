@@ -1,0 +1,35 @@
+---
+import Documento from '../layouts/Documento.astro';
+import { email, responsavel, site } from '../data/site';
+---
+<Documento title="Termos de Uso">
+  <p>O <strong>{site}</strong> reúne receitas, ingredientes e orientações de preparo. Estes termos explicam como consultar e compartilhar o conteúdo e como participar das avaliações. O responsável pelo site é {responsavel}.</p>
+
+  <h2>Uso das receitas</h2>
+  <p>Você pode consultar, preparar, salvar e imprimir receitas para uso pessoal e compartilhar os links das páginas. Os tempos de preparo, rendimentos e ajustes de porções são estimativas. Confira as quantidades antes de cozinhar, especialmente quando mudar o número de porções.</p>
+  <p>Verifique os ingredientes e rótulos em caso de alergias ou restrições alimentares. As receitas têm finalidade culinária e não oferecem orientação médica ou nutricional individualizada.</p>
+
+  <h2>Textos, fotos e outros materiais</h2>
+  <p>Respeite os direitos dos autores dos textos, fotografias, ilustrações e demais materiais protegidos. Para republicar ou explorar comercialmente esses materiais, obtenha a autorização do titular quando necessária. Permanecem preservados os usos permitidos pela legislação.</p>
+  <p>Se você identificar uso indevido de material seu, envie o link da página, uma descrição do conteúdo e informações sobre a autoria para <a href={'mailto:' + email}>{email}</a>.</p>
+
+  <h2>Notas e comentários</h2>
+  <p>A nota vai de uma a cinco estrelas. O nome e o comentário são opcionais. Ao enviar uma avaliação, você autoriza o {site} a exibi-la publicamente junto à receita e a incluir sua nota na média. A autoria do texto continua sendo sua.</p>
+  <ul>
+    <li>Comente sobre sua experiência com a receita e respeite os demais leitores.</li>
+    <li>Não publique dados pessoais de terceiros, conteúdo ofensivo ou ilegal, anúncios não solicitados, links enganosos ou material que viole direitos de outras pessoas.</li>
+    <li>Não manipule avaliações, automatize publicações em massa ou interfira no funcionamento do site.</li>
+  </ul>
+  <p>Você pode atualizar ou excluir sua avaliação pelo navegador em que a publicou, enquanto o cookie de autoria estiver disponível. Se perder o acesso, entre em contato com o link da receita e a data da publicação.</p>
+  <p>Os comentários expressam a opinião de quem os publicou. Podemos remover publicações que violem estes termos. Para denunciar uma avaliação, escreva para <a href={'mailto:' + email}>{email}</a>.</p>
+
+  <h2>Privacidade, anúncios e links externos</h2>
+  <p>A <a href="/politica-de-privacidade">Política de Privacidade</a> explica como tratamos dados e como exercer seus direitos. Você pode consultar o site sem aceitar os cookies opcionais. Para rever sua escolha, use “Gerenciar cookies” no rodapé.</p>
+  <p>O site pode exibir anúncios do Google AdSense quando autorizados. A exibição de um anúncio não implica recomendação do produto. Ao acessar um site externo, confira as condições e a política de privacidade daquele serviço.</p>
+
+  <h2>Disponibilidade e alterações</h2>
+  <p>Podemos corrigir receitas, alterar funcionalidades e interromper o acesso temporariamente para manutenção. Quando estes termos mudarem, atualizaremos a data no início da página. As mudanças respeitarão os direitos garantidos pela legislação brasileira, inclusive os direitos do consumidor quando aplicáveis.</p>
+
+  <h2>Contato</h2>
+  <p>Envie dúvidas, sugestões ou pedidos de correção para <a href={'mailto:' + email}>{email}</a>. Se o assunto for uma receita, inclua o link para facilitar a análise.</p>
+</Documento>

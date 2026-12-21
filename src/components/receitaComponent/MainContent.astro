@@ -1,69 +1,81 @@
 ---
-interface Props {
-  ingredientes: string;
-  preparo: string;
-  molho: string;
-  acompanhamento: string;
-};
-
-const { 
-  ingredientes, 
-  preparo,
-  molho,
-  acompanhamento
-} = Astro.props;
+import { doDia, type Receita } from '../../data/catalogo';
+interface Props { receita: Receita }
+const { receita } = Astro.props;
+const grupos = [
+  { nome: 'Ingredientes', itens: receita.ingredientes },
+  { nome: 'Molho', itens: receita.molho },
+  { nome: 'Acompanhamento', itens: receita.acompanhamento },
+];
+const porcoes = receita.rendimento.split(' porções')[0];
+const titulos = receita.slug === doDia.slug ? [
+  'Aqueça o forno', 'Recheie o frango', 'Doure o frango', 'Refogue os legumes',
+  'Monte a assadeira', 'Asse o frango', 'Separe o caldo', 'Prepare o molho de limão', 'Sirva',
+] : [];
 ---
-<section class="pl-50 pr-50 pb-5 pt-5">
-  <article class="grid grid-cols-5 gap-10">
-    <div class="col-span-2 p-10 outline-1 outline-gray-300 rounded-xl bg-white shadow-md">
-      <h1 class="mb-5 font-bold font-sans text-xl">Ingredientes</h1>
-      <ul class="font-serif text-sm/8 mb-5">
-        {ingredientes.map((item) =>(
-        <li id="checkLi">
-          <input type="checkbox" class="mr-3 accent-[#fb4524]">
-          <b class="text-[#642a1c]">{item}</b>
-        </li>
-        ))}
+<section id="ingredientes">
+  <h2 class="ruled">Ingredientes</h2>
+  <div class="servings" data-base={parseInt(porcoes)}>
+    Porções
+    <button type="button" class="button no-print" aria-label="Diminuir porções">−</button>
+    <output>{porcoes}</output>
+    <button type="button" class="button no-print" aria-label="Aumentar porções">+</button>
+  </div>
+  <p id="ajuste" hidden>Quantidades aproximadas. O modo de preparo indica as medidas da receita original.</p>
+  {grupos.map(({ nome, itens }, i) => itens && (
+    <>
+      {i > 0 && <h3>{nome}</h3>}
+      <ul>
+        {itens.map(item => <li><label><input type="checkbox" /><span>{item}</span></label></li>)}
       </ul>
-      <div>
-        {molho && (
-        <div>
-          <h1 class="mb-5 font-bold font-sans text-xl">Molho</h1>
-          {molho.map((item) =>(
-          <ul class="font-serif text-sm/8">
-            <li id="checkLi">
-              <input type="checkbox" class="mr-3 accent-[#fb4524]">
-              <b class="text-[#642a1c]">{item}</b>
-            </li>
-          </ul>
-          ))}
-        </div>
-        )}
-      </div>
-      <div>
-        {acompanhamento && (
-        <div>
-          <h1 class="mb-5 font-bold font-sans text-xl">Acompanhamento</h1>
-          {acompanhamento.map((item) =>(
-          <ul class="font-serif text-sm/8">
-            <li id="checkLi">
-              <input type="checkbox" class="mr-3 accent-[#fb4524]">
-              <b class="text-[#642a1c]">{item}</b>
-            </li>
-          </ul>
-          ))}
-        </div>
-        )}
-      </div>
-    </div>
-    <div class="col-span-3 p-10 outline-1 outline-gray-300 rounded-xl bg-white shadow-md">
-      <h1 class="mb-5 font-bold font-sans text-xl">Modo de preparo</h1>
-      <ol class="font-serif text-sm/8">
-        {preparo.map((item, i) =>(
-          <li class="mb-3 border-b border-gray-300 p-2 hover:bg-[#fffaf9] rounded-xl transition duration-300"><b class="text-[#fb4524] text-base">{i + 1}</b> {item}</li>
-        ))}
-      </ol>
-    </div>
-  </article>
-  <script src="../../scripts/slug.js"></script>
+    </>
+  ))}
 </section>
+<section>
+  <h2 class="ruled">Modo de preparo</h2>
+  <ol>
+    {receita.preparo.map((item, i) => (
+      <li>
+        <span>{i+1}</span>
+        <div>
+          {titulos[i] && <h3>{titulos[i]}</h3>}
+          <p>{item}</p>
+        </div>
+      </li>
+    ))}
+  </ol>
+  {receita.slug === doDia.slug && (
+    <div class="tip">
+      <strong class="eyebrow">Dica</strong>
+      Raspe a casca do limão antes de espremer. Use só a parte colorida para evitar o amargor da parte branca.
+    </div>
+  )}
+</section>
+<script src="../../scripts/porcoes.ts"></script>
+<style>
+  section { margin-top:48px; font-size:18px; }
+  .servings { display:flex; align-items:center; gap:12px; margin-block:18px 12px; font-weight:600; }
+  output { font:700 21px var(--serif); min-width:24px; text-align:center; }
+  .servings button { width:44px; }
+  #ajuste { font-size:15px; color:var(--muted); margin-bottom:12px; }
+  li { border-bottom:1px solid var(--line); }
+  label { display:flex; align-items:baseline; gap:12px; padding:11px 0; }
+  input { width:21px; height:21px; flex-shrink:0; align-self:start; margin-top:3px; }
+  input:checked + span { color:var(--muted); text-decoration:line-through; }
+  ul + h3 { margin:26px 0 10px; }
+  ol li { display:flex; align-items:start; gap:20px; padding-block:22px; line-height:1.6; }
+  ol span { display:grid; place-items:center; flex:none; border-radius:50%; width:44px; height:44px; color:white; background:var(--red); font-weight:700; }
+  ol h3 { margin:2px 0 8px; }
+  .tip { background:var(--cream); border-left:4px solid var(--red); border-radius:4px; padding:22px 26px; margin-top:28px; }
+  .tip strong { margin-bottom:8px; }
+  @media(max-width:620px) {
+    section { font-size:17px; margin-top:36px; }
+    ol span { width:34px; height:34px; }
+    ol li { gap:12px; }
+  }
+  @media print {
+    section { font-size:12pt; margin-top:20px; }
+    ol span { color:var(--ink); border:1px solid; width:26px; height:26px; }
+    ol li, label { padding-block:6px; }
+  }
+</style>

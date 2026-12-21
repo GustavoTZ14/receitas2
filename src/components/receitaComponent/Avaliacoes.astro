@@ -1,0 +1,67 @@
+<section id="avaliacoes">
+  <h2 class="ruled">Avaliações</h2>
+  <div id="resumo-notas" hidden>
+    <strong></strong>
+    <div><span></span><p></p></div>
+  </div>
+  <p id="estado-avaliacoes" role="status">Carregando avaliações…</p>
+  <button id="recarregar" class="button" hidden>Tentar novamente</button>
+  <form hidden method="post">
+    <fieldset>
+      <legend>Sua nota</legend>
+      <div class="rating">
+        {[1,2,3,4,5].map(n => (
+          <label>
+            <input class="sr-only" type="radio" name="nota" value={n} required aria-label={n + (n === 1 ? ' estrela' : ' estrelas')} />
+            <span aria-hidden="true">★</span>
+          </label>
+        ))}
+      </div>
+      <label for="nome-publico">Nome público <small>(opcional)</small></label>
+      <input type="text" id="nome-publico" name="nome" maxlength="60" placeholder="Anônimo" autocomplete="nickname" />
+      <label for="comentario">Deixe seu comentário <small>(opcional)</small></label>
+      <textarea id="comentario" name="comentario" placeholder="Conte como ficou a sua receita" maxlength="1500"></textarea>
+      <p>Sua nota, nome e comentário serão públicos. Use este navegador para editar ou excluir a avaliação.</p>
+      <button class="button primary">Publicar avaliação</button>
+      <button id="excluir" type="button" class="button" hidden>Excluir avaliação</button>
+    </fieldset>
+    <p role="status" id="retorno"></p>
+  </form>
+  <ul id="comentarios"></ul>
+  <button class="button" id="mais-avaliacoes" hidden>Mostrar mais avaliações</button>
+  <template id="modelo-avaliacao">
+    <li>
+      <span class="avatar" aria-hidden="true"></span>
+      <div>
+        <strong></strong> · <time></time>
+        <div class="nota"></div>
+        <p></p>
+      </div>
+    </li>
+  </template>
+</section>
+<style>
+  section { margin-top:48px; }
+  [hidden] { display:none; }
+  #resumo-notas { display:flex; align-items:center; gap:18px; margin-top:16px; }
+  #resumo-notas strong { font:700 52px/1.25 var(--serif); }
+  #resumo-notas span, .nota { color:var(--gold); font-size:20px; }
+  #estado-avaliacoes:not(:empty) { margin-top:18px; }
+  form { background:var(--cream); border-radius:4px; padding:22px; margin-top:20px; }
+  legend, label { font-weight:700; font-size:17px; }
+  small { font-weight:400; }
+  .rating { display:flex; margin-block:4px 12px; }
+  .rating span { display:block; color:#988b79; font:32px/1.25 Arial,sans-serif; padding-right:6px; }
+  .rating label:has(:checked) span, .rating label:has(~ label :checked) span,
+  .rating label:hover span, .rating label:has(~ label:hover) span { color:var(--gold); }
+  .rating input:focus-visible + span { outline:2px solid var(--ink); }
+  form textarea, input[type=text] { display:block; padding:12px 16px; margin-block:8px 14px; }
+  form textarea { height:100px; }
+  input[type=text] { width:100%; background:white; border:1px solid #b8ada3; border-radius:4px; }
+  form p, time, #resumo-notas p { font-size:15px; color:var(--muted); }
+  button, #retorno:not(:empty) { margin-top:12px; }
+  li { display:flex; gap:18px; padding-block:22px; border-bottom:1px solid var(--line); overflow-wrap:anywhere; }
+  .avatar { background:var(--red); color:white; border-radius:50%; flex:0 0 44px; height:44px; display:grid; place-items:center; font-weight:700; }
+  li:nth-child(even) .avatar { background:var(--ink); }
+  li p { white-space:pre-wrap; }
+</style>

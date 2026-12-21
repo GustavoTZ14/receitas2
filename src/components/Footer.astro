@@ -1,39 +1,65 @@
 ---
-import ImageLogo from './ImageLogo.astro';
+import BuscaIngrediente from './BuscaIngrediente.astro';
+import { nomeCategoria } from '../data/catalogo';
+import { site } from '../data/site';
 ---
-<footer class="block w-full pl-10 pr-10 pt-10 bg-[#fffaf9]">
-  <nav class="grid grid-cols-3 items-center">
-    <div class="w-70">
-      <div class="w-40 mb-3">
-        <ImageLogo/>
+<footer>
+  <BuscaIngrediente />
+  <div class="wrap columns">
+    <div>
+      <a href="/" class="brand">{site}</a>
+      <p>Receitas simples, saborosas e explicadas passo a passo para facilitar o seu dia a dia na cozinha.</p>
+    </div>
+    <div>
+      <h2>Receitas</h2>
+      <a href="/#populares">Mais populares</a>
+      <a href="/receitas?ordem=recentes">Mais recentes</a>
+      <a href="/receitas?tempo=30">Rápidas</a>
+      <a href="/receitas">Todas as receitas</a>
+    </div>
+    {[
+      ['Carnes', 'Massas', 'Peixes', 'Saladas'],
+      ['Sopas', 'Cozidos', 'Ensopados', 'Purês e Cremes']
+    ].map((grupo, i) => (
+      <div>
+        <h2>{i ? 'Mais categorias' : 'Categorias'}</h2>
+        {grupo.map(c => <a href={'/' + c}>{nomeCategoria(c)}</a>)}
       </div>
-      <p class="font-serif text-sm italic">
-        Nosso objetivo é facilitar o seu dia a dia na cozinha, com receitas
-        simples, saborosas e feitas com carinho.
-      </p>
-    </div>
+    ))}
     <div>
-      <h1 class="font-bold text-xl mb-3 text-[#642a1c]">Links rápidos</h1>
-      <ul class="font-serif text-sm/8">
-        <li>Inicio</li>
-        <li>Receitas</li>
-        <li>Categorias</li>
-        <li>Sobre</li>
-        <li>Contato</li>
-      </ul>
+      <h2>Explore</h2>
+      <a href="/receitas?salvas=1">Minhas receitas</a>
+      <a href="/#categorias">Por categoria</a>
+      <a href="/#ocasioes">Por ocasião</a>
+      <a href="/">Receita do dia</a>
     </div>
-    <div>
-      <h1 class="font-bold text-xl mb-3 text-[#642a1c]">Categorias populares</h1>
-      <ul class="font-serif text-sm/8">
-        <li>Bolos e Tortas</li>
-        <li>Carnes</li>
-        <li>Massas</li>
-        <li>Sobremesas</li>
-        <li>Saladas</li>
-      </ul>
+  </div>
+  <div class="legal">
+    <div class="wrap">
+      <p>© {new Date().getFullYear()} {site}. Todos os direitos reservados.</p>
+      <nav aria-label="Informações legais">
+        <a href="/politica-de-privacidade">Política de Privacidade</a>
+        <a href="/termos-de-uso">Termos de Uso</a>
+        <button type="button" data-cookies-open>Gerenciar cookies</button>
+      </nav>
     </div>
-  </nav>
-  <div class='flex justify-center items-center mt-10 p-2'>
-    <p class="text-sm font-sans font-bold">@Copyright (c) 2026 fazreceitas.com.br. All Rights Reserved.</p>
   </div>
 </footer>
+<style>
+  .columns { display:grid; grid-template-columns:1.4fr repeat(4,1fr); gap:36px; padding-block:52px; }
+  .columns div { display:flex; flex-direction:column; gap:14px; font-size:15px; align-items:start; }
+  .brand { font-size:30px; }
+  .columns p { max-width:25ch; }
+  h2 { font:700 16px/1.5 'Source Sans 3', sans-serif; }
+  .legal { color:var(--muted); font-size:15px; border-top:1px solid var(--line); padding-block:22px; }
+  .legal .wrap, nav { display:flex; gap:12px 24px; align-items:center; flex-wrap:wrap; justify-content:space-between; }
+  nav a, nav button { text-decoration:underline; text-underline-offset:3px; }
+  nav button:hover { color:var(--red); }
+  @media (max-width:760px) {
+    .columns { grid-template-columns:1fr 1fr; padding-block:32px; gap:24px; }
+    .columns div:first-child { grid-column:span 2; }
+    .columns p { max-width:none; }
+    nav { justify-content:start; }
+    .legal .wrap { flex-direction:column-reverse; align-items:start; gap:24px; }
+  }
+</style>

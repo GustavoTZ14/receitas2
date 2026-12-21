@@ -1,21 +1,64 @@
 ---
-import ImageLogo from './ImageLogo.astro';
-import { Search } from 'lucide-react';
+import { Heart } from 'lucide-react';
+import { receitas, nomeCategoria } from '../data/catalogo';
+import { site } from '../data/site';
+
+const links = ['Carnes', 'Massas', 'Peixes', 'Tortas', 'Saladas', 'Sopas', 'Ensopados', 'Legumes-e-Verduras'];
 ---
-<header class="p-5 bg-[#fffaf9]">
-  <div class="flex justify-around items-center">
-    <div class="w-40">
-      <a href="/">
-        <ImageLogo/>
-      </a>
-    </div>
-    <div id="search" class="w-150 relative">
-      <form id="form" class="flex outline-1 outline-gray-300 bg-white rounded-xl h-10 p-2 mb-2">
-        <input type="text" id="inSearch" placeholder="Pesquise por receitas ..." class="w-full h-full outline-hidden">
-        <Search/>
-      </form>
-      <div id="resultado" class="hidden absolute w-full max-h-100 bg-white outline-1 outline-gray-200 rounded-xl p-2"></div>
+<header>
+  <div class="utility">
+    <div class="wrap">
+      <span>{receitas.length} receitas com ingredientes e preparo passo a passo</span>
+      <a href="/receitas?tempo=30">Receitas rápidas</a>
+      <a href="/receitas?ordem=recentes">Mais recentes</a>
     </div>
   </div>
-  <script src="../scripts/search.js"></script>
+  <div class="wrap masthead">
+    <a class="brand" href="/">{site}</a>
+    <div id="search">
+      <form role="search" action="/receitas">
+        <input type="search" name="q" aria-label="Buscar receitas" placeholder="Busque por receita, ingrediente ou categoria" autocomplete="off" aria-controls="sugestoes" />
+        <button class="button primary">Buscar</button>
+      </form>
+      <div id="sugestoes" hidden></div>
+    </div>
+    <a class="saved" href="/receitas?salvas=1"><Heart size={16} /> Minhas receitas</a>
+  </div>
+  <nav aria-label="Navegação principal">
+    <div class="wrap">
+      <a href="/receitas">Receitas</a>
+      {links.map(c => <a href={'/' + c}>{nomeCategoria(c)}</a>)}
+      <a href="/#ocasioes">Ocasiões</a>
+    </div>
+  </nav>
 </header>
+<script src="../scripts/search.js"></script>
+
+<style>
+  .utility { background: var(--cream); font-size: 14px; }
+  .utility .wrap, .masthead, nav .wrap, form, .saved { display:flex; align-items:center; }
+  .utility .wrap { min-height:36px; gap:20px; }
+  .utility span { margin-right:auto; }
+  .utility a, .saved { text-decoration:underline; font-weight:600; }
+  .masthead { gap:32px; padding-block:20px; }
+  .saved { gap:4px; font-size:17px; }
+  #search { flex:1; position:relative; }
+  #search input { border-radius:3px 0 0 3px; border-right:0; }
+  button { height:52px; border-radius:0 4px 4px 0; padding-inline:24px; }
+  #sugestoes { position:absolute; z-index:5; top:100%; width:100%; background:white; box-shadow:0 6px 18px #26160924; max-height:50vh; overflow:auto; }
+  #sugestoes :global(a), #sugestoes :global(p) { display:block; padding:11px 18px; border-bottom:1px solid var(--line); }
+  #sugestoes :global(a:hover), #sugestoes :global(a:focus) { background:var(--cream); }
+  nav { border-block:1px solid var(--line); }
+  nav .wrap { gap:clamp(20px,2.25vw,32px); white-space:nowrap; overflow:auto; scrollbar-width:thin; font-weight:600; }
+  nav a { padding-block:12px; }
+  @media(max-width:760px) {
+    .utility span { display:none; }
+    .utility .wrap { justify-content:space-between; min-height:30px; font-size:13px; }
+    .masthead { flex-wrap:wrap; gap:12px; justify-content:space-between; padding-block:12px; }
+    .saved { font-size:14px; }
+    #search { order:3; flex-basis:100%; }
+    #search input, button { height:44px; font-size:16px; padding-inline:12px; }
+    nav .wrap { width:100%; padding-inline:var(--gutter); font-size:15px; }
+    nav a { padding-block:10px; }
+  }
+</style>

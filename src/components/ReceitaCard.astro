@@ -1,0 +1,21 @@
+---
+import { Image } from 'astro:assets';
+import { nomeCategoria, type Receita } from '../data/catalogo';
+import Estrelas from './Estrelas.astro';
+interface Props { receita: Receita }
+const { receita } = Astro.props;
+---
+<a href={'/' + receita.slug} data-slug={receita.slug} data-tempo={receita.minutos} data-nivel={receita.nivel} data-categoria={receita.categoria} data-id={receita.id}>
+  <Image class="photo" src={receita.foto} alt="" loading="lazy" width={560} height={380} quality={82} />
+  <span class="eyebrow">{nomeCategoria(receita.categoria)}</span>
+  <h3>{receita.titulo}</h3>
+  <div><Estrelas slug={receita.slug} /></div>
+  <p>{receita.tempo} · {receita.nivel}</p>
+</a>
+<style>
+  .photo { aspect-ratio:1.47; height:auto; margin-bottom:12px; }
+  h3 { margin-block:3px; }
+  div { font-size:14px; }
+  p { color:var(--muted); font-size:14px; margin-top:4px; }
+  @media(max-width:520px) { .eyebrow { font-size:10px; } h3 { font-size:17px; } }
+</style>

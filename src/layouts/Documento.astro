@@ -1,0 +1,31 @@
+---
+import Layout from './Layout.astro';
+import { site } from '../data/site';
+
+interface Props { title: string }
+const { title } = Astro.props;
+---
+<Layout title={title}>
+  <article class="wrap section documento">
+    <a class="voltar" href="/">← Voltar ao {site}</a>
+    <h1>{title}</h1>
+    <p class="data">Última atualização em <time datetime="2026-12-21">21 de dezembro de 2026</time></p>
+    <slot />
+  </article>
+</Layout>
+
+<style>
+  .documento { max-width:800px; font-size:18px; line-height:1.65; overflow-wrap:anywhere; }
+  .voltar, .data { color:var(--muted); font-size:16px; }
+  h1 { margin:18px 0 8px; }
+  .data { padding-bottom:20px; margin-bottom:24px; border-bottom:3px solid var(--red); }
+  .documento :global(h2) { margin:36px 0 12px; font-size:clamp(23px,2vw,28px); }
+  .documento :global(p + p) { margin-top:12px; }
+  .documento :global(ul) { margin:12px 0; padding-left:24px; list-style:disc; }
+  .documento :global(li) { margin-bottom:10px; }
+  .documento :global(li)::marker { color:var(--red); }
+  .documento :global(a) { color:var(--red); text-decoration:underline; text-underline-offset:3px; }
+  .documento :global(.button) { margin-top:16px; }
+  .documento :global(code) { font-size:.85em; }
+  @media(max-width:600px) { .documento { font-size:17px; } }
+</style>

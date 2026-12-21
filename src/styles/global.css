@@ -1,1 +1,71 @@
 @import "tailwindcss";
+
+@font-face {
+  font-family: Lora;
+  src: url('/fonts/lora.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Source Sans 3';
+  src: url('/fonts/source-sans-3.woff2') format('woff2');
+  font-weight: 200 900;
+  font-display: swap;
+}
+:root {
+  --ink: #29241f;
+  --muted: #645b53;
+  --red: #af2a1e;
+  --gold: #ac6b08;
+  --cream: #f7f0e8;
+  --line: #e4dfda;
+  --serif: Lora, Georgia, serif;
+  --gutter: clamp(20px, 5vw, 64px);
+  font-family: 'Source Sans 3', Arial, sans-serif;
+  color: var(--ink);
+  accent-color: var(--red);
+  scroll-padding-top: 20px;
+}
+.wrap { width: min(1200px, 100% - 2 * var(--gutter)); margin-inline: auto; }
+.brand, h1, h2, h3 { font-family: var(--serif); font-weight: 700; line-height: 1.15; letter-spacing: -.022em; }
+.brand { font-size: 36px; color: var(--red); letter-spacing: -.04em; }
+h1 { font-size: clamp(34px, 3.4vw, 48px); }
+h2 { font-size: clamp(26px, 2.4vw, 32px); }
+h3 { font-size: 21px; }
+a, button { transition: color .15s, background-color .15s; }
+a:hover { color: var(--red); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--red); outline-offset: 2px;
+}
+button, select, label:has(input) { cursor: pointer; }
+button:disabled { opacity:.45; cursor:default; }
+input[type=search], textarea, select {
+  background:white; color:var(--ink); padding-inline:18px; border:1px solid #b8ada3;
+  width:100%; min-width:0; height:52px; font-size:17px; border-radius:4px;
+}
+input::placeholder, textarea::placeholder { color:#706860; }
+.button {
+  display:inline-flex; align-items:center; justify-content:center; gap:6px; min-height:44px;
+  font-weight:600; padding:10px 16px; border:1px solid #d7cfc6; border-radius:4px; background:white;
+}
+.button:hover:not(:disabled) { background:var(--cream); color:var(--ink); }
+.primary { background:var(--red); border-color:var(--red); color:white; font-weight:700; }
+.primary:hover:not(:disabled) { background:#8c2015; color:white; }
+.eyebrow { display:block; text-transform:uppercase; font-size:12px; font-weight:700; letter-spacing:.09em; color:var(--red); }
+.photo { display:block; width:100%; object-fit:cover; border-radius:4px; background:var(--cream); }
+.ruled { border-bottom:3px solid var(--red); padding-bottom:13px; }
+.recipe-grid { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:44px 28px; }
+.section-title { display:flex; align-items:baseline; justify-content:space-between; gap:14px; margin-bottom:30px; }
+.more { font-weight:700; text-decoration:underline; color:var(--red); white-space:nowrap; }
+.section { margin-block:56px; }
+@media(max-width:960px) {
+  .recipe-grid { grid-template-columns:repeat(3,minmax(0,1fr)); gap:32px 20px; }
+}
+@media(max-width:760px) {
+  .brand { font-size:29px; }
+  .section { margin-block:36px; }
+  .section-title { margin-bottom:20px; }
+  .recipe-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:26px 16px; }
+  h3 { font-size:18px; }
+  .more { font-size:14px; }
+}

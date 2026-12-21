@@ -1,132 +1,133 @@
-
 ---
-import Receitas from '../../data/receitas.json';
-import { Clock, TrendingUp, SquareMenu, RotateCcw } from 'lucide-react';
+import { categorias, nomeCategoria, receitas, ocasioes } from '../../data/catalogo';
+import ReceitaCard from '../ReceitaCard.astro';
 
-const categorias = [...new Set(
-Receitas.map(item => item.categoria)
-)]
-const paginaPrimeiro = Receitas.slice(0, 12);
+interface Props { categoria?: string }
+const { categoria } = Astro.props;
+const itens = receitas.filter(r => !categoria || r.categoria === categoria);
 ---
-<section class="pr-20 pl-20 pt-10 pb-10">
-  <article class="grid grid-cols-5 gap-3">
-    <div class="col-span-1 outline-1 outline-gray-300 rounded-xl p-4 bg-white shadow-sm">
-      <div class="border-b border-gray-300 mb-5 pb-5">
-        <h1 class="font-bold font-serif text-xl">Filtros</h1>
-      </div>
-      <div class="border-b border-gray-300 mb-5 pb-5">
-        <h1 class="font-bold font-serif text-base mb-5">Dificuldade</h1>
-        <ul>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Fácil
-            </label>
-          </li>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Médio
-            </label>
-          </li>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Difícil
-            </label>
-          </li>
-        </ul>
-      </div>
-      <div class="border-b border-gray-300 mb-5 pb-5">
-        <h1 class="font-bold font-serif text-base mb-5">Tempo de preparo</h1>
-        <ul>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Até 15 min
-            </label>
-          </li>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Até 30 min
-            </label>
-          </li>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Até 1 hora
-            </label>
-          </li>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Mais de 1 hora
-            </label>
-          </li>
-          <li>
-            <label for="">
-              <input type="checkbox" id="">
-              Até 15 min
-            </label>
-          </li>
-        </ul>
-      </div>
-      <div class="border-b boder-gray-300 mb-5 pb-5">
-        <h1 class="font-bold font-serif text-base mb-5">Categorias</h1>
-        <ul>
-          {categorias.map(item =>(
-          <li>
-            <label>
-              <input type="checkbox" value={item}>
-              {item}
-            </label>
-          </li>
-          ))}
-        </ul>
-      </div>
-      <div class="flex justify-center p-2">
-        <div class="flex justify-center w-50 outline-1 outline-gray-300 p-1 rounded-xl">
-          <b class="flex gap-2">Limpar filtros <RotateCcw/></b>
-        </div>
-      </div>
-    </div>
-    <div class="grid grid-cols-4 col-span-4 gap-5">
-      {paginaPrimeiro.map(({ titulo, slug, imagem, tempoPreparo, nivel, categoria }) => (
-        <a href={slug}>
-          <div class="w-full h-full outline-1 outline-gray-300 rounded-xl p-2 shadow-sm bg-white">
-            <div class="w-full h-80">
-              <img src={imagem} alt={titulo} class="w-full h-full object-cover rounded-t-xl" />
-            </div>
-            <div class="grid items-center p-2 text-center">
-              <h1 title={titulo} class="font-bold text-base mb-5 truncate">{titulo}</h1>
-              <div class="flex items-center w-full h-full justify-center font-serif gap-3">
-                <div class="flex h-7 gap-1 justify-center items-center text-xs text-[#642a1c]">
-                  <Clock className='size-4' /><b title={tempoPreparo}>{tempoPreparo}</b>
-                </div>
-                <div class="flex h-7 gap-1 justify-center items-center text-xs text-[#642a1c]">
-                  <TrendingUp className='size-4' /><b title={nivel}>{nivel}</b>
-                </div>
-                <div class="flex h-7 gap-1 justify-center items-center text-xs text-[#642a1c]">
-                  <SquareMenu className='size-4' /><b title={categoria}>{categoria}</b>
-                </div>
-              </div>
-            </div>
-          </div>
-        </a>
-      ))}
-    </div>
-  </article>
-</section>
+<div class="wrap section" id="catalogo" data-ocasioes={JSON.stringify(ocasioes)}>
+  <script is:inline>
+    if (location.search) document.getElementById('catalogo').setAttribute('aria-busy', 'true');
+  </script>
+  <h1>{categoria ? nomeCategoria(categoria) : 'Todas as receitas'}</h1>
+  <form id="filtros">
+    {!categoria && (
+      <label>Categoria
+        <select name="categoria">
+          <option value="">Todas</option>
+          {categorias.map(c => <option value={c}>{nomeCategoria(c)}</option>)}
+        </select>
+      </label>
+    )}
+    <label>Dificuldade
+      <select name="nivel">
+        <option value="">Todas</option>
+        <option>Fácil</option><option>Médio</option><option>Difícil</option>
+      </select>
+    </label>
+    <label>Tempo de preparo
+      <select name="tempo">
+        <option value="">Qualquer duração</option>
+        <option value="15">Até 15 min</option>
+        <option value="30">Até 30 min</option>
+        <option value="60">Até 1 hora</option>
+        <option value="mais">Mais de 1 hora</option>
+      </select>
+    </label>
+    <button class="button" type="reset">Limpar filtros</button>
+  </form>
+  <p role="status" id="contagem">{itens.length} {itens.length === 1 ? 'receita' : 'receitas'}</p>
+  <div class="recipe-grid">
+    {itens.map(receita => <ReceitaCard receita={receita} />)}
+  </div>
+  <div id="vazio" hidden>
+    <p></p>
+    <a class="more" href="/receitas">Ver todas as receitas →</a>
+  </div>
+</div>
+<script>
+  import { buscar } from '../../scripts/busca';
+  import { salvas } from '../../scripts/biblioteca';
+
+  const catalogo = document.querySelector<HTMLElement>('#catalogo')!;
+  const form = catalogo.querySelector('form')!;
+  const grid = catalogo.querySelector<HTMLElement>('.recipe-grid')!;
+  const cards = Array.from(grid.querySelectorAll('a'));
+  const vazio = catalogo.querySelector<HTMLElement>('#vazio')!;
+  const titulo = catalogo.querySelector('h1')!;
+  const params = new URLSearchParams(location.search);
+  const termo = (params.get('q') || params.get('ingrediente'))?.trim();
+  const favoritas = params.has('salvas');
+  const ocasiao = params.get('ocasiao');
+  const grupos = JSON.parse(catalogo.dataset.ocasioes!);
+  let selecao: string[] | undefined;
+  if (termo) {
+    titulo.textContent = 'Resultados para “' + termo + '”';
+    selecao = buscar(termo, params.has('ingrediente')).map(r => r.slug);
+    cards.sort((a, b) => selecao!.indexOf(a.dataset.slug!) - selecao!.indexOf(b.dataset.slug!));
+  } else if (favoritas) {
+    titulo.textContent = 'Minhas receitas';
+  } else if (ocasiao && Object.hasOwn(grupos, ocasiao)) {
+    titulo.textContent = ocasiao;
+    selecao = cards.filter(a => grupos[ocasiao].includes(a.dataset.id)).map(a => a.dataset.slug!);
+  } else if (params.get('ordem') === 'recentes') {
+    titulo.textContent = 'Receitas mais recentes';
+    cards.reverse();
+  }
+  grid.append(...cards);
+  function filtrar() {
+    const filtros = new FormData(form);
+    const tempo = filtros.get('tempo');
+    const lista = favoritas ? salvas() : selecao;
+    let total = 0;
+    for (const card of cards) {
+      const r = card.dataset;
+      card.hidden = !!(
+        (lista && !lista.includes(r.slug!)) ||
+        (filtros.get('nivel') && filtros.get('nivel') !== r.nivel) ||
+        (filtros.get('categoria') && filtros.get('categoria') !== r.categoria) ||
+        (tempo && (tempo === 'mais' ? Number(r.tempo) <= 60 : Number(r.tempo) > Number(tempo)))
+      );
+      if (!card.hidden) total++;
+    }
+    catalogo.querySelector('#contagem')!.textContent = total + (total === 1 ? ' receita' : ' receitas');
+    vazio.hidden = total > 0;
+    vazio.querySelector('p')!.textContent = favoritas && !lista?.length
+      ? 'Abra uma receita e use “Salvar receita” para guardá-la neste navegador.'
+      : 'Nenhuma receita encontrada. Tente outra busca ou altere os filtros.';
+  }
+  for (const select of form.querySelectorAll('select')) {
+    select.value = params.get(select.name) ?? '';
+    if (select.selectedIndex < 0) select.selectedIndex = 0;
+  }
+  function atualizar() {
+    const url = new URL(location.href);
+    for (const select of form.querySelectorAll('select')) {
+      if (select.value) url.searchParams.set(select.name, select.value);
+      else url.searchParams.delete(select.name);
+    }
+    history.replaceState(null, '', url);
+    filtrar();
+  }
+  form.addEventListener('change', atualizar);
+  form.addEventListener('reset', () => setTimeout(atualizar));
+  window.addEventListener('pageshow', filtrar);
+  window.addEventListener('storage', filtrar);
+  filtrar();
+  catalogo.removeAttribute('aria-busy');
+</script>
 <style>
-ul{
-font-family: sans-serif;
-line-height: 2rem;
-}
-
-label{
-display: flex;
-gap: 10px;
-font-size: 14px;
-}
+  #catalogo[aria-busy] { visibility:hidden; }
+  h1 { overflow-wrap:anywhere; }
+  form { display:flex; gap:20px; align-items:end; padding:24px; background:var(--cream); margin-top:28px; }
+  label { flex:1; font-weight:600; }
+  select { display:block; font-weight:400; height:44px; margin-top:6px; padding-inline:10px; font-size:16px; }
+  #contagem { margin-block:24px; color:var(--muted); }
+  #vazio { padding-bottom:48px; }
+  #vazio p { margin-bottom:12px; }
+  @media(max-width:900px) {
+    form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; padding:16px; }
+  }
+  @media(max-width:490px) { form { grid-template-columns:1fr; } }
 </style>

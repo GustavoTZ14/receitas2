@@ -1,39 +1,24 @@
 ---
-import Receitas from '../data/receitas.json';
-import { Clock, TrendingUp, SquareMenu, ChevronRight } from 'lucide-react';
-
-const receitaDia = Receitas.slice(-1);
+import { doDia } from '../data/catalogo';
+import Estrelas from './Estrelas.astro';
 ---
-<section class="w-full flex justify-center p-10">
-  <article class="w-350 h-auto">
-    {receitaDia.map(({titulo, ingredientes, slug, imagem, descricao, categoria, tempoPreparo, nivel})=>(
-    <div class="outline-1 outline-gray-200 shadow-sm rounded-xl bg-white">
-      <div class="flex p-2">
-        <img src={imagem} alt={titulo} title={titulo} class="w-full h-150 rounded-xl"/>
-        <div class="w-140 pl-4">
-          <h2 class="font-bold font-serif italic text-xl mb-3 text-[#fb4524]" title={titulo}>{titulo}</h2>
-          <p class="line-clamp-4 text-sm font-serif mb-3 w-80">{descricao}</p>
-          <div class="flex gap-5 text-xs font-serif mb-5 text-[#642a1c]">
-            <div class="flex items-center gap-1">
-              <Clock className="size-4"/><b>{tempoPreparo}</b>
-            </div> 
-            <div class="flex items-center gap-1">
-              <TrendingUp className="size-4"/><b>{nivel}</b>
-            </div>
-            <div class="flex items-center gap-1">
-              <SquareMenu className="size-4"/><b>{categoria}</b>
-            </div>
-          </div>
-          <h3 class="font-bold text-base mb-3 text-gray-700">Ingredientes:</h3>
-          <div class="pl-5 mb-10">
-            {ingredientes.map(i => <li class="text-sm text-gray-500">{i}</li>)}
-          </div>
-          <div>
-            <a href={slug} class="font-serif text-xs italic"><b class="flex items-center gap-1 hover:bg-[#fb4524] hover:text-white transition w-50 justify-center p-1 rounded-xl">Ver receita completa<ChevronRight/></b></a>
-          </div>
-        </div>
-      </div>
-    </div>
-    ))}
-  </article>
-</section>
+<article>
+  <a href={'/' + doDia.slug}>
+    <img class="photo" src={doDia.imagem} alt="" width="1080" height="675" fetchpriority="high" />
+    <span class="eyebrow">Receita do dia</span>
+    <h1>{doDia.titulo}</h1>
+  </a>
+  <div class="meta">
+    <a href={'/' + doDia.slug + '#avaliacoes'}><Estrelas slug={doDia.slug} /> Avaliar</a>
+    · {doDia.tempo} · {doDia.rendimento}
+  </div>
+  <p>Frango dourado com legumes, tomilho e um molho de limão feito com o caldo da assadeira. Uma receita para o almoço de domingo.</p>
+</article>
+<style>
+  .photo { height:auto; aspect-ratio:1.6; margin-bottom:18px; }
+  article { container-type:inline-size; }
+  h1 { font-size:max(32px, 5.65cqi); letter-spacing:-.035em; margin:5px 0 10px; text-wrap:balance; }
+  .meta { color:var(--muted); font-size:17px; }
+  p { max-width:58ch; font-size:19px; margin-top:12px; line-height:1.6; }
+  @media(max-width:760px) { p { font-size:17px; } .meta { font-size:16px; } }
+</style>

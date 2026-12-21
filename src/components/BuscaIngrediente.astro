@@ -1,0 +1,35 @@
+---
+const { compacta = false } = Astro.props;
+---
+<div class:list={['ingredient', {compacta}]}>
+  <div class:list={[{wrap: !compacta}]}>
+    <div>
+      <h2>O que você tem na geladeira?</h2>
+      <p>Encontre receitas com os ingredientes que já tem em casa.</p>
+    </div>
+    <form action="/receitas">
+      <input required type="search" name="ingrediente" aria-label="Buscar por ingrediente" placeholder="Ex. batata" />
+      <button class="button">Ver receitas</button>
+    </form>
+  </div>
+</div>
+<style>
+  .ingredient { background:var(--red); color:white; padding-block:52px; }
+  .wrap, form { display:flex; justify-content:space-between; align-items:center; gap:28px; }
+  .wrap > div { max-width:460px; }
+  h2 { max-width:20ch; font-size:clamp(28px,2.5vw,35px); }
+  p { margin-top:8px; font-size:18px; }
+  form { gap:10px; width:43%; }
+  button { background:var(--ink); border-color:var(--ink); white-space:nowrap; height:52px; padding-inline:26px; font-weight:700; }
+  .compacta { border-radius:4px; padding:26px; }
+  .compacta h2 { font-size:24px; }
+  .compacta p { font-size:15px; }
+  .compacta form { flex-direction:column; margin-top:16px; width:100%; }
+  .compacta button { width:100%; }
+  @media(max-width:760px) {
+    .ingredient { padding-block:32px; }
+    .wrap { flex-direction:column; align-items:start; gap:18px; }
+    form { width:100%; }
+    button { padding-inline:14px; }
+  }
+</style>

@@ -10,6 +10,21 @@ export default defineConfig({
   integrations: [react()],
 
   vite: {
+    server: {
+      proxy: {
+        '/api/avaliacoes': {
+          target: 'http://127.0.0.1:8788',
+          changeOrigin: true,
+          configure(proxy) {
+            proxy.on('proxyReq', (outgoing, incoming) => {
+              if (incoming.headers.origin === 'http://' + incoming.headers.host) {
+                outgoing.setHeader('origin', 'http://127.0.0.1:8788');
+              }
+            });
+          },
+        },
+      },
+    },
     plugins: [tailwindcss()]
   }
 });
