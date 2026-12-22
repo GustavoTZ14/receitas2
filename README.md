@@ -15,6 +15,12 @@ Para creditar uma referência, inclua `fonte` no cabeçalho. Use `imagemIA: true
 
 O índice publicado em `/indice-receitas.json` contém apenas slug, título, categoria e ingredientes. O navegador o busca quando há uma pesquisa. A API usa o mesmo índice via `ASSETS` para validar os slugs. Refaça o build e reinicie o Wrangler para testar avaliações de receitas novas localmente.
 
+## Dados estruturados
+
+O [gerador de JSON-LD](src/data/schema.ts) usa o domínio configurado em `astro.config.mjs` e os dados do catálogo. O campo `tempoPreparo` representa o tempo total da receita. A descrição usa `resumo` ou o primeiro parágrafo do texto. A média e a quantidade de avaliações entram no JSON-LD quando a API retorna votos para a receita.
+
+Depois de `pnpm run build`, execute `node --test tests/schema.test.mjs` para conferir os dados estruturados no HTML de `dist/`.
+
 ## Testar no computador
 
 Use Node.js 22.12 ou superior e execute na raiz do projeto.

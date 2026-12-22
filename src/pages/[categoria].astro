@@ -1,5 +1,5 @@
 ---
-import { categorias, nomeCategoria } from '../data/catalogo';
+import { categorias, nomeCategoria, receitas } from '../data/catalogo';
 import Layout from '../layouts/Layout.astro';
 import MainContent from '../components/TodasReceitas/MainContent.astro';
 
@@ -7,7 +7,8 @@ export function getStaticPaths() {
   return categorias.map(categoria => ({ params: { categoria } }));
 }
 const { categoria } = Astro.params;
+const itens = receitas.filter(r => r.categoria === categoria);
 ---
-<Layout title={nomeCategoria(categoria!)}>
-  <MainContent categoria={categoria} />
+<Layout title={nomeCategoria(categoria!)} itens={itens}>
+  <MainContent categoria={categoria} itens={itens} />
 </Layout>

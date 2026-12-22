@@ -1,8 +1,8 @@
-import { receitas, nomeCategoria } from '../data/catalogo';
+import { receitas, nomeCategoria, ingredientesCompletos } from '../data/catalogo';
 
-const indice = receitas.map(({ slug, titulo, categoria, ingredientes, molho, acompanhamento }) => ({
-  slug, titulo, categoria: nomeCategoria(categoria),
-  ingredientes: [...ingredientes, ...(molho ?? []), ...(acompanhamento ?? [])],
+const indice = receitas.map(receita => ({
+  slug: receita.slug, titulo: receita.titulo, categoria: nomeCategoria(receita.categoria),
+  ingredientes: ingredientesCompletos(receita),
 }));
 
 export type ItemBusca = typeof indice[number];

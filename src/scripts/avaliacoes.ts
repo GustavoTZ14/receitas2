@@ -36,6 +36,21 @@ async function requisicao(metodo = 'GET', corpo?: object, antes?: number | null)
   return dados;
 }
 
+function atualizarSchema(totais: Resumo | undefined) {
+  const schema = document.querySelector<HTMLScriptElement>('#schema');
+  if (!schema?.textContent) return;
+  const pagina = JSON.parse(schema.textContent);
+  if (pagina.mainEntity?.['@type'] !== 'Recipe') return;
+  if (totais && totais.total > 0) {
+    pagina.mainEntity.aggregateRating = {
+      '@type': 'AggregateRating', ratingValue: totais.media, ratingCount: totais.total,
+    };
+  } else {
+    delete pagina.mainEntity.aggregateRating;
+  }
+  schema.textContent = JSON.stringify(pagina).replaceAll('<', '\\u003c');
+}
+
 function iniciarFormulario(secao: HTMLElement) {
   const form = secao.querySelector('form')!;
   const nome = form.querySelector<HTMLInputElement>('#nome-publico')!;
@@ -55,6 +70,7 @@ function iniciarFormulario(secao: HTMLElement) {
   function mostrar(dados: Dados, acrescentar: boolean) {
     atualizarEstrelas(dados.resumos);
     const totais = dados.resumos.find(r => r.receita === slug);
+    atualizarSchema(totais);
     resumo.hidden = !totais;
     estado.textContent = totais ? '' : 'Seja a primeira pessoa a avaliar esta receita.';
     if (totais) {

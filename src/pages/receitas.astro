@@ -1,7 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import MainContent from '../components/TodasReceitas/MainContent.astro';
+import { receitas } from '../data/catalogo';
 ---
-<Layout title="Todas as receitas">
-  <MainContent/>
+<Layout title="Todas as receitas" itens={receitas}>
+  <MainContent itens={receitas} />
 </Layout>

@@ -32,7 +32,7 @@ const titulos = receita.titulosPreparo ?? [];
   <h2 class="ruled">Modo de preparo</h2>
   <ol>
     {receita.preparo.map((item, i) => (
-      <li>
+      <li id={'passo-' + (i + 1)}>
         <span>{i+1}</span>
         <div>
           {titulos[i] && <h3>{titulos[i]}</h3>}

@@ -30,6 +30,10 @@ export const receitas = entradas.map(entrada => {
 });
 export type Receita = typeof receitas[number];
 
+export function ingredientesCompletos({ ingredientes, molho, acompanhamento }: Receita) {
+  return [...ingredientes, ...(molho ?? []), ...(acompanhamento ?? [])];
+}
+
 export const categorias = [...new Set(receitas.map(r => r.categoria))];
 export function porId(id: string) {
   const receita = receitas.find(r => r.id === id);

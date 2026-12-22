@@ -6,7 +6,8 @@ import Avaliacoes from '../components/receitaComponent/Avaliacoes.astro';
 import ReceitasDestaques from '../components/ReceitasDestaques.astro';
 import BuscaIngrediente from '../components/BuscaIngrediente.astro';
 import ReceitaCard from '../components/ReceitaCard.astro';
-import { receitas, populares, nomeCategoria, type Receita } from '../data/catalogo';
+import { receitas, populares, type Receita } from '../data/catalogo';
+import { caminhoReceita } from '../data/schema';
 
 export function getStaticPaths() {
   return receitas.map(receita => ({ params: { slug: receita.slug }, props: { receita } }));
@@ -19,11 +20,11 @@ const relacionadas = receitas
   .sort((a,b) => Number(b.categoria === receita.categoria) - Number(a.categoria === receita.categoria))
   .slice(0, 4);
 ---
-<Layout title={receita.titulo}>
+<Layout title={receita.titulo} receita={receita}>
   <div class="wrap">
     <nav aria-label="Caminho da página">
-      <a href="/">Início</a> › <a href="/receitas">Receitas</a> ›
-      <a href={'/' + receita.categoria}>{nomeCategoria(receita.categoria)}</a> › {receita.titulo}
+      {caminhoReceita(receita).map(({ nome, caminho }) => <><a href={caminho}>{nome}</a> › </>)}
+      {receita.titulo}
     </nav>
     <div class="columns">
       <article data-receita={receita.slug}>

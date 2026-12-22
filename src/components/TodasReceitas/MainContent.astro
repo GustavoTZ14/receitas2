@@ -1,10 +1,9 @@
 ---
-import { categorias, nomeCategoria, receitas, ocasioes } from '../../data/catalogo';
+import { categorias, nomeCategoria, type Receita, ocasioes } from '../../data/catalogo';
 import ReceitaCard from '../ReceitaCard.astro';
 
-interface Props { categoria?: string }
-const { categoria } = Astro.props;
-const itens = receitas.filter(r => !categoria || r.categoria === categoria);
+interface Props { categoria?: string; itens: Receita[] }
+const { categoria, itens } = Astro.props;
 ---
 <div class="wrap section" id="catalogo" data-ocasioes={JSON.stringify(ocasioes)}>
   <script is:inline>

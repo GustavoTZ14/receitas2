@@ -3,10 +3,13 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Cookies from '../components/Cookies.astro';
 import { site, adsense } from '../data/site';
+import { dadosEstruturados, type Pagina } from '../data/schema';
 import '../styles/global.css';
 
-interface Props { title: string }
+type Props = Pagina;
 const { title } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const schema = dadosEstruturados(Astro.props, canonical);
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -14,6 +17,8 @@ const { title } = Astro.props;
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    <link rel="canonical" href={canonical.href} />
+    <script id="schema" type="application/ld+json" set:html={JSON.stringify(schema).replaceAll('<', '\\u003c')} />
     <link rel="icon" type="image/x-icon" href="/favicon.ico?v=2" sizes="16x16 32x32 48x48" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" sizes="any" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
