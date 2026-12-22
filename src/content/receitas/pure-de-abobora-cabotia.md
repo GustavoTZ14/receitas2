@@ -2,6 +2,7 @@
 ordem: 94
 slug: Purês e Cremes/pure-de-abobora-cabotia
 titulo: Purê de abóbora cabotiá
+dica: "Para variar o tempero, experimente uma pitada de noz-moscada ralada na hora ou folhas de sálvia douradas na manteiga."
 categoria: Purês e Cremes
 tempoPreparo: 35min
 rendimento: 4 porções

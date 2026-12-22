@@ -2,6 +2,7 @@
 ordem: 70
 slug: Bebidas/chocolate-quente-cremoso
 titulo: Chocolate quente cremoso
+dica: "Se formar algum grumo de amido, passe o leite pela peneira antes de juntar o chocolate."
 categoria: Bebidas
 tempoPreparo: 12min
 rendimento: 2 porções

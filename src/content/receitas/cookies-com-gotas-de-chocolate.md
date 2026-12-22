@@ -2,6 +2,7 @@
 ordem: 78
 slug: Lanches/cookies-com-gotas-de-chocolate
 titulo: Cookies com gotas de chocolate
+dica: "Se assar em duas levas, espere a assadeira esfriar antes de colocar a segunda. O metal quente faz a massa se espalhar cedo demais."
 categoria: Lanches
 tempoPreparo: 65min
 rendimento: 16 porções

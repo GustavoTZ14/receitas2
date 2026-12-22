@@ -2,6 +2,7 @@
 ordem: 85
 slug: Peixes/moqueca-baiana-de-peixe
 titulo: Moqueca baiana de peixe
+dica: "Escolha postas de espessura parecida e acomode em uma camada para que cozinhem por igual no caldo."
 categoria: Peixes
 tempoPreparo: 45min
 rendimento: 4 porções

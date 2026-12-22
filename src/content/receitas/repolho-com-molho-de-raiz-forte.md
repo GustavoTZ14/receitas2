@@ -2,6 +2,7 @@
 ordem: 49
 slug: Legumes-e-Verduras/repolho-com-molho-de-raiz-forte
 titulo: Repolho com molho de raiz-forte
+dica: "Junte a pasta de raiz-forte aos poucos, provando o molho entre as adições. A intensidade varia conforme a marca."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523522/repolho_com_molho_de_raiz_forte_lh0e3s.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 20min
@@ -20,10 +21,10 @@ molho:
   - 2 colheres (sopa) de manteiga
   - 3 colheres (sopa) de farinha de trigo
   - 1 ¼ xícara de leite
-  - 2 colheres (sopa) de passa de raiz-forte
+  - 2 colheres (sopa) de pasta de raiz-forte
   - uma pitada de noz-moscada ralada
   - pimenta-do-reino
   - salsinha picada para decorar
 ---
 
-O repolho com molho de raiz-forte é uma receita inspirada na culinária europeia, especialmente alemã, conhecida por seus sabores marcantes. O repolho branco é cozido rapidamente para permanecer levemente crocante, preservando sua textura e seu sabor delicado. O destaque da receita é o molho branco preparado com manteiga, farinha e leite, enriquecido com pasta de raiz-forte, noz-moscada e pimenta-do-reino. A raiz-forte acrescenta um sabor levemente picante e aromático, que contrasta perfeitamente com a suavidade do repolho. Depois de misturados, o molho envolve completamente as folhas, criando um prato cremoso e muito saboroso. Finalizado com salsa picada, torna-se um excelente acompanhamento para carnes assadas, bifes, vitela e pratos típicos da culinária alemã.
+O repolho cortado bem fino recebe um molho branco com raiz-forte e noz-moscada. Deixe as folhas escorrerem bem para que o molho se mantenha cremoso.

@@ -2,14 +2,15 @@
 import Layout from './Layout.astro';
 import { site } from '../data/site';
 
-interface Props { title: string }
-const { title } = Astro.props;
+interface Props { title: string; descricao: string; atualizadoEm?: string }
+const { title, descricao, atualizadoEm = '2026-12-21' } = Astro.props;
+const data = new Date(atualizadoEm).toLocaleDateString('pt-BR', { dateStyle: 'long', timeZone: 'UTC' });
 ---
-<Layout title={title}>
+<Layout title={title} descricao={descricao}>
   <article class="wrap section documento">
     <a class="voltar" href="/">← Voltar ao {site}</a>
     <h1>{title}</h1>
-    <p class="data">Última atualização em <time datetime="2026-12-21">21 de dezembro de 2026</time></p>
+    <p class="data">Última atualização em <time datetime={atualizadoEm}>{data}</time></p>
     <slot />
   </article>
 </Layout>

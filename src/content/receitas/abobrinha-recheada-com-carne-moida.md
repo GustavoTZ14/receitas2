@@ -2,6 +2,7 @@
 ordem: 90
 slug: Legumes-e-Verduras/abobrinha-recheada-com-carne-moida
 titulo: Abobrinha recheada com carne moída
+dica: "Raspe o miolo com uma colher de chá e deixe uma borda de cerca de meio centímetro para a abobrinha sustentar o recheio."
 categoria: Legumes-e-Verduras
 tempoPreparo: 45min
 rendimento: 4 porções

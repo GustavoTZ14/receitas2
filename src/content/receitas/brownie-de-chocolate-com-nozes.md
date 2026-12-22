@@ -2,6 +2,7 @@
 ordem: 54
 slug: Bolos/brownie-de-chocolate-com-nozes
 titulo: Brownie de chocolate com nozes
+dica: "Forre a forma com papel manteiga deixando duas abas nas laterais. Use-as para levantar o brownie frio antes de cortar."
 categoria: Bolos
 tempoPreparo: 55min
 rendimento: 12 porções

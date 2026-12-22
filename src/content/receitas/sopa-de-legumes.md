@@ -2,6 +2,7 @@
 ordem: 22
 slug: Sopas/sopa-de-legumes
 titulo: Sopa de legumes
+dica: "Sirva os cubinhos de pão em uma tigela à parte e acrescente aos poucos para que mantenham a textura."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523525/sopa_de_legumes_f3hjoj.png
 categoria: Sopas
 tempoPreparo: 45min
@@ -28,4 +29,4 @@ acompanhamento:
   - 4 fatias de pão amanhecido, descascadas e cortadas em cubinhos
 ---
 
-A sopa de legumes é uma receita leve, nutritiva e reconfortante, perfeita para os dias mais frios ou para quem busca uma refeição equilibrada e caseira. Preparada com batatas, cenouras, cebola e pimentão vermelho, cozidos lentamente até ficarem macios, ela combina simplicidade e sabor em cada colherada. Temperada com azeite de oliva e finalizada com salsinha fresca, a sopa ganha aroma delicado e toque especial. A textura pode ser mantida rústica, com pedaços de legumes, ou levemente cremosa, dependendo do preparo. Para complementar, os croutons feitos com pão amanhecido dourado no óleo adicionam crocância e contraste à suavidade do caldo. Rendendo 4 porções, é uma opção econômica, saudável e ideal para o dia a dia, podendo ser servida como entrada ou prato principal leve.
+Batata, cenoura e cebola formam a base da sopa de legumes. O pão amanhecido ganha outra função, cortado em cubinhos para acompanhar o caldo.

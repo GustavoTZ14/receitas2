@@ -2,6 +2,7 @@
 ordem: 37
 slug: Receitas-Rápidas/folhado-de-queijo
 titulo: Folhado de queijo
+dica: "Ao cortar a massa folhada, pressione uma faca afiada para baixo sem arrastar. Isso preserva as camadas das bordas."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523516/folhado_de_queijo_agpbrz.png
 categoria: Receitas-Rápidas
 tempoPreparo: 70min
@@ -33,4 +34,4 @@ preparo:
   - Coloque o folhado sobre uma grade, polvilhe levemente com a páprica e deixe esfriar durante 5 minutos antes de servir.
 ---
 
-O folhado de queijo é uma receita clássica, elegante e irresistivelmente cremosa. Preparado com massa folhada leve e crocante, ele envolve um recheio rico à base de queijo gouda ou gruyère, combinado com creme de leite, ovos e manteiga, resultando em uma textura macia e sabor marcante. Temperado com noz-moscada, pimenta-do-reino e um toque de molho de pimenta vermelha, o recheio ganha profundidade e leve picância, equilibrando perfeitamente a suavidade do queijo. A páprica polvilhada por cima e o ovo batido para pincelar garantem um acabamento dourado e apetitoso após ir ao forno. Rendendo 4 porções, é uma excelente opção para servir como entrada, acompanhamento ou prato principal leve, acompanhado de salada verde. Uma combinação sofisticada de crocância e cremosidade que agrada em qualquer ocasião.
+Gouda ou gruyère dão sabor ao creme deste folhado. O contraste entre a massa em camadas e o recheio macio fica mais evidente logo depois de sair do forno.

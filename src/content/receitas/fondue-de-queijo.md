@@ -2,6 +2,7 @@
 ordem: 25
 slug: Receitas-Rápidas/fondue-de-queijo
 titulo: Fondue de queijo
+dica: "Se o queijo começar a formar fios grossos, reduza o fogo e misture até o creme voltar a ficar uniforme antes de acrescentar mais."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523518/fondue_de_queijo_jh2fl1.png
 categoria: Receitas-Rápidas
 tempoPreparo: 40min
@@ -29,4 +30,4 @@ acompanhamento:
   - pão francês cortado em cubinhos
 ---
 
-O fondue de queijo é uma receita clássica, perfeita para reunir família e amigos em momentos especiais. Cremoso e aromático, ele combina queijos como gouda ou gruyère com cheddar, derretidos suavemente com vinho branco seco, criando uma mistura intensa e envolvente. A adição de alho, noz-moscada e um toque opcional de kirsch realça os sabores, enquanto a farinha ajuda a garantir a textura lisa e homogênea. O resultado é um creme de queijo encorpado, ideal para ser mantido aquecido e servido diretamente na panela de fondue. Para acompanhar, cubinhos de pão francês e uma seleção de legumes crus — como salsão, couve-flor e cenoura — trazem contraste de textura e equilíbrio ao prato. Rendendo 4 porções, essa receita é sofisticada na apresentação, mas simples no preparo, sendo uma excelente escolha para noites frias ou ocasiões especiais.
+O fondue leva cheddar e mais um queijo à escolha, gouda ou gruyère. Separe cubos de pão com um pouco de casca para que fiquem firmes no garfo ao mergulhar no creme.

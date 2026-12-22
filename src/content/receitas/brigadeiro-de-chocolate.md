@@ -2,6 +2,7 @@
 ordem: 59
 slug: Sobremesas/brigadeiro-de-chocolate
 titulo: Brigadeiro de chocolate
+dica: "Raspe o fundo e os cantos da panela com uma espátula de ponta reta para evitar que pequenas partes do brigadeiro queimem."
 categoria: Sobremesas
 tempoPreparo: 60min
 rendimento: 20 porções

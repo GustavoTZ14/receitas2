@@ -1,7 +1,8 @@
 ---
 ordem: 44
 slug: Legumes-e-Verduras/abobrinhas-crocantes
-titulo: Abrobinhas crocantes
+titulo: Abobrinhas crocantes
+dica: "Se as rodelas de tomate estiverem muito úmidas, deixe-as escorrer em uma peneira antes de montar as camadas."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523514/abobrinhas_crocantes_jwvjv2.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 50min
@@ -26,4 +27,4 @@ preparo:
   - Coloque a fôrma numa assadeira e asse de 25 a 30 minutos, até que a cobertura esteja firme e crocante. Sirva quente, direto da fôrma.
 ---
 
-Uma receita saborosa e reconfortante, as abobrinhas crocantes combinam a leveza da abobrinha com camadas de tomate, queijo e orégano, formando um prato gratinado irresistível. Finalizada com uma cobertura de pão, nozes, leite e ovo, ganha uma textura dourada e crocante por fora, enquanto permanece macia e suculenta por dentro. Perfeita como acompanhamento ou prato principal em uma refeição leve, essa receita une ingredientes simples em uma combinação rica em sabor e aroma. Assada até atingir uma cobertura firme e levemente tostada, é uma excelente opção para quem deseja incluir mais legumes no cardápio sem abrir mão de uma apresentação elegante e de um resultado cheio de personalidade.
+As rodelas de abobrinha vão ao forno em camadas com tomate e queijo prato. Para que as camadas assem por igual, corte a abobrinha em fatias da mesma espessura.

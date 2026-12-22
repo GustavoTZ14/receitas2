@@ -2,6 +2,7 @@
 ordem: 36
 slug: Receitas-Rápidas/sanduíche-picante-de-tres-andares
 titulo: Sanduíche picante de três andares
+dica: "Para dividir o sanduíche, prenda cada metade com um palito antes de cortar na diagonal. Retire os palitos ao servir."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523523/sanduiche_picante_de_tres_andares_jx7s3n.png
 categoria: Receitas-Rápidas
 tempoPreparo: 30min
@@ -25,4 +26,4 @@ preparo:
   - Por fim, coloque rodelas de tomate e a fatia de bacon frito.
 ---
 
-O sanduíche picante de três andares é uma opção robusta e cheia de personalidade, perfeita para quem gosta de sabores intensos e combinações marcantes. Preparado com camadas de pão preto e pão branco, ele cria um visual atrativo e uma textura diferenciada a cada mordida. O recheio combina frango cozido e picado com maionese temperada com curry, trazendo um toque levemente picante e aromático. O bacon acrescenta crocância e sabor defumado, enquanto as folhas de alface, o pepino e o tomate equilibram o conjunto com frescor e leveza. Com rendimento para 4 porções, é ideal para lanches reforçados, reuniões informais ou até como prato principal acompanhado de salada ou batatas. Uma receita prática, saborosa e com apresentação que impressiona.
+O frango com curry e maionese fica entre fatias de pão preto e branco. Bacon e tomate completam este sanduíche de três andares.

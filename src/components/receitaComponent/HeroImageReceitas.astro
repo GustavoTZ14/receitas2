@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import { Heart } from 'lucide-react';
 import Estrelas from '../Estrelas.astro';
+import FotoPrincipal from '../FotoPrincipal.astro';
 import { site } from '../../data/site';
 import { nomeCategoria, type Receita } from '../../data/catalogo';
 interface Props { receita: Receita }
@@ -12,7 +13,7 @@ const { Content } = await render(receita.entrada);
 <div class="rating no-print">
   <Estrelas slug={receita.slug} /> <a class="more" href="#avaliacoes">Avaliações</a>
 </div>
-<p class="byline">Por {site} · <a href={'/' + receita.categoria}>{nomeCategoria(receita.categoria)}</a></p>
+<p class="byline">Por <a href="/sobre">{site}</a> · <a href={'/' + receita.categoria}>{nomeCategoria(receita.categoria)}</a></p>
 <div class="actions no-print">
   <button type="button" id="salvar" class="button primary" aria-pressed="false"><Heart size={16} /><span>Salvar receita</span></button>
   <button type="button" id="imprimir" class="button">Imprimir</button>
@@ -20,9 +21,9 @@ const { Content } = await render(receita.entrada);
   <a href="#ingredientes" class="button">Ir para a receita ↓</a>
 </div>
 <p role="status" id="aviso"></p>
-<img class="photo" src={receita.imagem} alt={receita.titulo} width="1080" height="675" fetchpriority="high" />
+<FotoPrincipal receita={receita} />
 <dl>
-  <div><dt>Tempo de preparo</dt><dd>{receita.tempo}</dd></div>
+  <div><dt>Tempo total</dt><dd>{receita.tempo}</dd></div>
   <div><dt>Rendimento</dt><dd>{receita.rendimento}</dd></div>
   <div><dt>Dificuldade</dt><dd>{receita.nivel}</dd></div>
 </dl>
@@ -68,7 +69,6 @@ const { Content } = await render(receita.entrada);
   .actions { margin-block:18px 24px; display:flex; gap:10px; flex-wrap:wrap; }
   #salvar[aria-pressed=true] :global(svg) { fill:currentColor; }
   #aviso:not(:empty) { margin-bottom:16px; overflow-wrap:anywhere; }
-  .photo { aspect-ratio:1.6; height:auto; }
   dl { display:flex; justify-content:space-around; background:var(--cream); margin-block:20px 24px; padding:19px 12px; border-radius:4px; }
   dt { text-transform:uppercase; font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--muted); }
   dd { font:700 21px/1.3 var(--serif); margin-top:4px; }
@@ -84,7 +84,6 @@ const { Content } = await render(receita.entrada);
     .description { font-size:17px; }
   }
   @media print {
-    .photo { width:240px; }
     .description { font-size:12pt; }
   }
 </style>

@@ -2,6 +2,7 @@
 ordem: 56
 slug: Bolos/bolo-de-maca-com-canela
 titulo: Bolo de maçã com canela
+dica: "Ao testar o ponto, espete o palito em dois locais. A umidade de um pedaço de maçã pode dar a impressão de que a massa ainda está crua."
 categoria: Bolos
 tempoPreparo: 55min
 rendimento: 10 porções

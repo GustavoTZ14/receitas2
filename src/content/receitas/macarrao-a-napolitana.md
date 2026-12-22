@@ -2,6 +2,7 @@
 ordem: 5
 slug: Massas/macarrao-a-napolitana
 titulo: Macarrão à napolitana
+dica: "Separe alguns pedacinhos de bacon já dourado para colocar sobre o queijo no momento de servir."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523519/macarr%C3%A3o_a_napolitana_oh7g4k.jpg
 categoria: Massas
 tempoPreparo: 25min
@@ -28,4 +29,4 @@ preparo:
   - Coloque o macarrão numa travessa aquecida e despeje o molho por cima. Polvilhe com o queijo ralado e sirva imediatamente.
 ---
 
-Macarrão à napolitana é uma receita clássica, simples e cheia de sabor. Preparado com molho de tomate bem temperado, ele destaca a acidez equilibrada e o aroma dos ingredientes frescos. O macarrão fica envolvido por um molho encorpado e saboroso, resultando em um prato reconfortante e muito versátil. Ideal para o dia a dia ou para um almoço em família, é uma opção prática que agrada a todos e nunca sai de moda.
+Bacon, cogumelos e salsão dão sabor ao molho deste macarrão à napolitana. O ninho largo segura bem os pedacinhos do refogado entre os fios.

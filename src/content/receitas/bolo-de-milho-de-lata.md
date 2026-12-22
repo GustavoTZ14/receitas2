@@ -2,6 +2,7 @@
 ordem: 57
 slug: Bolos/bolo-de-milho-de-lata
 titulo: Bolo de milho de lata
+dica: "Escorra o milho em uma peneira enquanto separa os outros ingredientes para evitar que a conserva dilua a massa."
 categoria: Bolos
 tempoPreparo: 55min
 rendimento: 10 porções

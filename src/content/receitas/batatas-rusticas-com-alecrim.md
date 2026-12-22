@@ -2,6 +2,7 @@
 ordem: 99
 slug: Acompanhamentos/batatas-rusticas-com-alecrim
 titulo: Batatas rústicas com alecrim
+dica: "Vire os gomos quando a face em contato com a assadeira já estiver dourada e se soltar com facilidade."
 categoria: Acompanhamentos
 tempoPreparo: 55min
 rendimento: 4 porções

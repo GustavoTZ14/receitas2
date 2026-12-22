@@ -2,6 +2,7 @@
 ordem: 60
 slug: Sobremesas/pudim-de-leite-condensado
 titulo: Pudim de leite condensado
+dica: "Passe a mistura por uma peneira diretamente sobre a forma caramelizada para reter pequenos pedaços de clara."
 categoria: Sobremesas
 tempoPreparo: 390min
 rendimento: 10 porções

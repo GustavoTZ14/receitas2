@@ -2,6 +2,7 @@
 ordem: 40
 slug: Legumes-e-Verduras/rosti
 titulo: Rösti
+dica: "Use um prato um pouco maior que a frigideira para virar o rösti e deslize de volta com a parte já dourada para cima."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523522/rosti_bwvhb4.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 1h e 10min
@@ -19,4 +20,4 @@ preparo:
   - Frite o outro lado do rösti por aproximadamente 5 minutos ou até ficar dourado. Coloque sobre uma travessa aquecida e sirva.
 ---
 
-O rösti é um clássico da culinária suíça que conquista pelo contraste entre a casquinha dourada e crocante por fora e o interior macio e saboroso. Nesta versão simples e tradicional, batatas cozidas e raladas são combinadas com cebola, sal e pimenta-do-reino, formando uma mistura que é frita na manteiga até atingir uma textura irresistível. Durante o preparo, o disco de batata é cuidadosamente dourado dos dois lados, criando uma superfície crocante que envolve um recheio delicado e cheio de sabor. A manteiga confere um aroma especial e ajuda a realçar a suavidade dos ingredientes, tornando o prato ainda mais apetitoso. Perfeito como acompanhamento ou até mesmo como prato principal, o rösti pode ser servido com carnes, saladas ou ovos, além de aceitar diversas variações de recheios e coberturas. É uma receita prática, versátil e elegante, ideal para qualquer refeição do dia.
+Batatas cozidas e frias conservam melhor o formato ao passar pelo ralador. Na frigideira com manteiga, a parte de fora do rösti ganha uma crosta dourada.

@@ -2,6 +2,7 @@
 ordem: 65
 slug: Sobremesas/pave-de-creme-e-chocolate
 titulo: Pavê de creme e chocolate
+dica: "Reserve um pouco do creme para cobrir completamente a última camada de biscoitos, inclusive nos cantos."
 categoria: Sobremesas
 tempoPreparo: 275min
 rendimento: 10 porções

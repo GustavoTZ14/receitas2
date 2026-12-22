@@ -2,6 +2,7 @@
 ordem: 71
 slug: Bebidas/cha-gelado-com-limao
 titulo: Chá gelado com limão
+dica: "Congele parte do chá em uma forma de gelo. Os cubos mantêm a bebida fria sem diluir o sabor."
 categoria: Bebidas
 tempoPreparo: 45min
 rendimento: 4 porções

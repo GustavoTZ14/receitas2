@@ -2,6 +2,7 @@
 ordem: 63
 slug: Sobremesas/arroz-doce-com-canela
 titulo: Arroz doce com canela
+dica: "Retire só a parte alaranjada da casca com um descascador de legumes. A parte branca pode amargar o leite."
 categoria: Sobremesas
 tempoPreparo: 45min
 rendimento: 6 porções

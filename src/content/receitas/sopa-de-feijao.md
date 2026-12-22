@@ -2,6 +2,7 @@
 ordem: 29
 slug: Receitas-Rápidas/sopa-de-feijão
 titulo: Sopa de feijão
+dica: "Para um caldo mais espesso, amasse uma concha de feijão contra a lateral da panela e misture de volta à sopa."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523525/sopa_de_feijao_xu6xte.png
 categoria: Receitas-Rápidas
 tempoPreparo: 3h
@@ -27,4 +28,4 @@ preparo:
   - Adicione o caldo de galinha, o feijão, o tomate e o orégano. Tempere com bastante sal e pimenta. Deixe ferver, diminua o fogo, tampe a panela e cozinhe durante 30 minutos, até os legumes ficarem macios. Polvilhe a sopa com salsinha picada para decorar.
 ---
 
-A sopa de feijão é um prato nutritivo, encorpado e cheio de sabor, perfeito para os dias mais frios ou para uma refeição completa e reconfortante. Preparada com feijão-rosinha previamente deixado de molho, ela ganha textura cremosa e sabor profundo ao ser cozida com caldo de galinha e legumes frescos. O toque especial fica por conta do toucinho defumado, que adiciona aroma marcante e leve defumado ao preparo. Cebola, alho-poró, salsão e cenoura complementam a base, trazendo equilíbrio e riqueza ao prato. O tomate e o orégano reforçam o sabor, enquanto a salsinha fresca finaliza com leveza e frescor. Rendendo 4 porções, é uma receita substanciosa e ideal como prato principal, podendo ser servida com pão fresco ou torradas. Uma combinação clássica, caseira e cheia de tradição.
+Esta sopa leva feijão-rosinha e toucinho defumado. Separe o feijão na véspera para deixar os grãos de molho antes de começar o cozimento.

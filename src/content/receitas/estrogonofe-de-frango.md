@@ -2,6 +2,7 @@
 ordem: 84
 slug: Carnes/estrogonofe-de-frango
 titulo: Estrogonofe de frango
+dica: "Depois de juntar o creme de leite, mantenha o fogo baixo e mexa até o molho aquecer sem ferver com força."
 categoria: Carnes
 tempoPreparo: 35min
 rendimento: 4 porções

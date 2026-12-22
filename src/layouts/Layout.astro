@@ -3,11 +3,16 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Cookies from '../components/Cookies.astro';
 import { site, adsense } from '../data/site';
+import { doDia } from '../data/catalogo';
 import { dadosEstruturados, type Pagina } from '../data/schema';
 import '../styles/global.css';
 
 type Props = Pagina;
-const { title } = Astro.props;
+const { title, descricao, receita, itens } = Astro.props;
+const titulo = title + ' | ' + site;
+const destaque = receita ?? itens?.[0] ?? doDia;
+const foto = destaque.foto;
+const imagem = new URL(destaque.imagem, Astro.site);
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const schema = dadosEstruturados(Astro.props, canonical);
 ---
@@ -16,6 +21,9 @@ const schema = dadosEstruturados(Astro.props, canonical);
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descricao} />
+    <meta name="robots" content="max-image-preview:large" />
     <link rel="sitemap" href="/sitemap-index.xml" />
     <link rel="canonical" href={canonical.href} />
     <script id="schema" type="application/ld+json" set:html={JSON.stringify(schema).replaceAll('<', '\\u003c')} />
@@ -24,10 +32,21 @@ const schema = dadosEstruturados(Astro.props, canonical);
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="application-name" content={site} />
     <meta property="og:site_name" content={site} />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:type" content={receita ? 'article' : 'website'} />
+    <meta property="og:url" content={canonical.href} />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descricao} />
+    <meta property="og:image" content={imagem.href} />
+    <meta property="og:image:alt" content={destaque.titulo} />
+    {typeof foto !== 'string' && <>
+      <meta property="og:image:width" content={String(foto.width)} />
+      <meta property="og:image:height" content={String(foto.height)} />
+    </>}
+    <meta name="twitter:card" content="summary_large_image" />
     {adsense && <meta name="google-adsense-account" content={adsense} />}
     <link rel="preload" href="/fonts/lora.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin />
-    <title>{title} | {site}</title>
   </head>
   <body>
     <Header />

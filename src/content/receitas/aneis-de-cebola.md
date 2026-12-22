@@ -2,6 +2,7 @@
 ordem: 46
 slug: Legumes-e-Verduras/aneis-de-cebola
 titulo: Anéis de cebola
+dica: "Seque os anéis antes de mergulhar na massa. Assim a cobertura adere melhor e deixa menos falhas ao fritar."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523514/aneis_de_cebola_emtesa.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 25min
@@ -24,4 +25,4 @@ preparo:
   - Pegue vários anéis de cebola com garfo grande, mergulhe-os na massa e escorra o excesso. Coloque os anéis no óleo quente e frite por 3 a 4 minutos até dourarem e crescerem. Retire com uma escumadeira. Depois, coloque sobre uma travessa aquecida, cubra com papel de alumínio e mantenha quente enquanto frita o restante.
 ---
 
-Os anéis de cebola são um dos petiscos mais conhecidos e apreciados no mundo. Nesta receita, cebolas frescas são cortadas em rodelas grossas para formar anéis perfeitos, que são mergulhados em uma massa preparada com farinha, leite, ovo, bicarbonato e fermento, resultando em uma cobertura leve e aerada. Depois de fritos em óleo bem quente, os anéis adquirem uma coloração dourada intensa e uma textura extremamente crocante por fora, enquanto a cebola permanece macia, suculenta e naturalmente adocicada por dentro. O resultado é um petisco com excelente contraste de texturas e um sabor equilibrado. Servidos ainda quentes, podem acompanhar molhos como maionese temperada, barbecue, mostarda ou molho de alho, além de serem um excelente complemento para hambúrgueres, carnes grelhadas e lanches.
+Use os anéis maiores da cebola para o petisco e guarde o miolo para um refogado. Frite pequenas porções por vez para manter a casquinha crocante.

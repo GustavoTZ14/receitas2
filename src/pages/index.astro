@@ -4,7 +4,9 @@ import Layout from '../layouts/Layout.astro';
 import ReceitaDoDia from '../components/ReceitaDoDia.astro';
 import ReceitasDestaques from '../components/ReceitasDestaques.astro';
 import ReceitaCard from '../components/ReceitaCard.astro';
-import { receitas, destaques, populares, ocasioes, porId, nomeCategoria } from '../data/catalogo';
+import { receitas, destaques, populares, porId, nomeCategoria } from '../data/catalogo';
+import { selecoes } from '../data/colecoes';
+const titulo = 'Receitas fáceis e deliciosas para o dia a dia';
 
 const categorias = [
   'porco-com-macas', 'lasanha-a-bolonhesa', 'sardinhas-grelhadas', 'salada-gazpacho',
@@ -17,7 +19,8 @@ const secoes = [
   { id: 'populares', titulo: 'Receitas mais populares', link: '/receitas', itens: populares },
 ];
 ---
-<Layout title="Receitas para o dia a dia">
+<Layout title={titulo} descricao="Encontre receitas para o dia a dia, do café da manhã ao jantar. Escolha por ingrediente ou ocasião e siga o preparo passo a passo.">
+  <h1 class="wrap">{titulo}</h1>
   <div class="wrap feature">
     <ReceitaDoDia />
     <ReceitasDestaques titulo="Em destaque" itens={destaques} />
@@ -49,14 +52,15 @@ const secoes = [
   <section class="wrap section" id="ocasioes">
     <h2>Receitas por ocasião</h2>
     <div class="occasions">
-      {Object.keys(ocasioes).map(nome => (
-        <a class="button" href={'/receitas?ocasiao=' + encodeURIComponent(nome)}>{nome}</a>
+      {selecoes.map(({nome, slug}) => (
+        <a class="button" href={'/' + slug}>{nome}</a>
       ))}
     </div>
   </section>
 </Layout>
 <style>
-  .feature { display:grid; grid-template-columns:1.7fr 1fr; gap:clamp(28px,3.4vw,48px); margin-block:40px 56px; }
+  h1 { margin-top:32px; font-size:clamp(28px,3vw,42px); text-wrap:balance; }
+  .feature { display:grid; grid-template-columns:1.7fr 1fr; gap:clamp(28px,3.4vw,48px); margin-block:24px 56px; }
   #categorias { background:var(--cream); padding-block:44px; }
   .categories { display:flex; justify-content:space-between; margin-top:28px; }
   .categories a { text-align:center; font-weight:600; min-width:0; }

@@ -2,6 +2,7 @@
 ordem: 55
 slug: Bolos/bolo-gelado-de-coco
 titulo: Bolo gelado de coco
+dica: "Fure o bolo até perto do fundo com um palito, inclusive nos cantos, para distribuir melhor a calda de coco."
 categoria: Bolos
 tempoPreparo: 240min
 rendimento: 12 porções

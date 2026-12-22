@@ -2,14 +2,15 @@
 import { render } from 'astro:content';
 import { doDia } from '../data/catalogo';
 import Estrelas from './Estrelas.astro';
+import FotoPrincipal from './FotoPrincipal.astro';
 
 const Descricao = doDia.resumo ? null : (await render(doDia.entrada)).Content;
 ---
 <article>
   <a href={'/' + doDia.slug}>
-    <img class="photo" src={doDia.imagem} alt="" width="1080" height="675" fetchpriority="high" />
+    <FotoPrincipal receita={doDia} inicio />
     <span class="eyebrow">Receita do dia</span>
-    <h1>{doDia.titulo}</h1>
+    <h2>{doDia.titulo}</h2>
   </a>
   <div class="meta">
     <a href={'/' + doDia.slug + '#avaliacoes'}><Estrelas slug={doDia.slug} /> Avaliar</a>
@@ -18,9 +19,9 @@ const Descricao = doDia.resumo ? null : (await render(doDia.entrada)).Content;
   {Descricao ? <Descricao /> : <p>{doDia.resumo}</p>}
 </article>
 <style>
-  .photo { height:auto; aspect-ratio:1.6; margin-bottom:18px; }
+  .eyebrow { margin-top:18px; }
   article { container-type:inline-size; }
-  h1 { font-size:max(32px, 5.65cqi); letter-spacing:-.035em; margin:5px 0 10px; text-wrap:balance; }
+  h2 { font-size:clamp(25px, 4.8cqi, 36px); letter-spacing:-.035em; margin:5px 0 10px; text-wrap:balance; }
   .meta { color:var(--muted); font-size:17px; }
   article :global(p) { max-width:58ch; font-size:19px; margin-top:12px; line-height:1.6; }
   @media(max-width:760px) { article :global(p) { font-size:17px; } .meta { font-size:16px; } }

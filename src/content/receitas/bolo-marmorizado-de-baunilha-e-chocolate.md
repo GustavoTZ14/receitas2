@@ -2,6 +2,7 @@
 ordem: 58
 slug: Bolos/bolo-marmorizado-de-baunilha-e-chocolate
 titulo: Bolo marmorizado de baunilha e chocolate
+dica: "Passe a faca uma só vez em cada trecho da massa. Muitas voltas misturam as cores e apagam o marmorizado."
 categoria: Bolos
 tempoPreparo: 70min
 rendimento: 10 porções

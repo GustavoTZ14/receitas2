@@ -2,6 +2,7 @@
 ordem: 24
 slug: Receitas-Rápidas/forminhas-de-ricota-e-presunto
 titulo: Forminhas de ricota e presunto
+dica: "Corte o presunto em cubinhos pequenos para que cada forminha receba um pouco do recheio."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523518/forminhas_de_ricota_e_presunto_k6ta5g.png
 categoria: Receitas-Rápidas
 tempoPreparo: 35min
@@ -28,4 +29,4 @@ preparo:
   - Coloque as forminhas numa assadeira e asse por 20 a 25 minutos, até ficarem crescidas e douradas por cima. Sirva imediatamente, decoradas com raminhos de salsinha.
 ---
 
-As forminhas de ricota e presunto são uma opção delicada e saborosa, perfeitas para servir como entrada, lanche ou acompanhamento leve. Preparadas com ricota cremosa, ovos levemente batidos e cubinhos de presunto, elas combinam textura macia por dentro com uma superfície levemente dourada após irem ao forno. A cebola refogada e os cogumelos picados acrescentam profundidade de sabor, enquanto a noz-moscada traz um toque aromático especial. Temperadas com sal e pimenta-do-reino na medida certa, essas forminhas ficam equilibradas e muito agradáveis ao paladar. Assadas até ficarem firmes e finalizadas com manteiga derretida e raminhos de salsinha para decorar, rendem 4 porções e são ideais para compor mesas de brunch, servir em reuniões ou variar o cardápio do dia a dia com algo simples, elegante e nutritivo.
+Ricota, presunto e cogumelos formam a base destas porções individuais. Amasse a ricota com um garfo para desfazer os pedaços maiores antes de misturar os ovos.

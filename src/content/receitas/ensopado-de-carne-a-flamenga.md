@@ -2,6 +2,7 @@
 ordem: 8
 slug: Ensopados/ensopado-de-carne-a-flamenga
 titulo: Ensopado de carne à flamenga
+dica: "Prefira uma cerveja preta pouco amarga. O sabor fica mais concentrado à medida que o molho reduz."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523514/ensopado_de_carne_a_flamenga_t2sczt.png
 categoria: Ensopados
 tempoPreparo: 145min
@@ -28,10 +29,10 @@ preparo:
   - Esquente o óleo numa panela grande em fogo forte e frite a carne, aos poucos, até dourar bem. Retire e mantenha a carne quente.
   - Diminua o fogo e frite o bacon e as cebolas durante 5 a 7 minutos, mexendo de vez em quando, até que as cebolas estejam macias e começando a corar. Adicione o alho e frite por mais 1 minuto.
   - Adicione a farinha e mexa, raspando bem o fundo da panela. Cozinhe até começar a corar e adicione a cerveja e 2 xícaras do caldo. Deixe ferver, mexendo sem parar. Recoloque a carne na panela e junte os demais ingredientes, exceto a salsinha. Mexa bem, diminua o fogo, tampe a panela e cozinhe lentamente, juntando o restante do caldo à medida que for secando.
-  - Enquanto isso, passe a mostarda no dois lados dos pedaços de pão.
+  - Enquanto isso, passe a mostarda nos dois lados dos pedaços de pão.
   - Esquente o óleo numa frigideira e frite os pedaços de pão por alguns segundos até dourarem.
   - Coloque sobre papel absorvente.
-  - Quando a carne estiver macia, experimente e corrija o tempero. Sirva quente, decorada com a salsinhae as torradas.
+  - Quando a carne estiver macia, experimente e corrija o tempero. Sirva quente, decorada com a salsinha e as torradas.
 ---
 
-Ensopado de carne à flamenga é um prato tradicional e reconfortante, conhecido pelo seu sabor profundo e aromático. A carne é cozida lentamente até ficar macia e suculenta, absorvendo os temperos e formando um molho encorpado e saboroso. O preparo cuidadoso realça os aromas e cria uma combinação rica e equilibrada, perfeita para dias mais frios ou para um almoço especial em família. É uma receita clássica, cheia de tradição e muito apreciada por quem gosta de pratos robustos e bem temperados.
+No ensopado à flamenga, o coxão duro cozinha devagar com cerveja preta, bacon e cebola. Sirva as torradas de mostarda à parte para que cada pessoa possa mergulhá-las no molho.

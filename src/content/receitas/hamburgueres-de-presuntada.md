@@ -2,6 +2,7 @@
 ordem: 23
 slug: Receitas-Rápidas/hamburgueres-de-presuntada
 titulo: Hambúrgueres de presuntada
+dica: "Seque os picles com papel absorvente antes de amassar com a presuntada. A pasta fica mais fácil de espalhar no pão."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523520/hamburgueres_de_presuntada_mibtlg.png
 categoria: Receitas-Rápidas
 tempoPreparo: 30min
@@ -25,4 +26,4 @@ preparo:
   - Sirva quente, com uma rodela de tomate por cima.
 ---
 
-Os hambúrgueres de presuntada são uma alternativa prática e saborosa ao hambúrguer tradicional, ideais para um lanche rápido e diferente. Preparados com presuntada amassada e temperada com picles de pepino, mostarda, maionese e pimenta-do-reino, eles ganham um sabor marcante, levemente ácido e muito equilibrado. Após moldados, os hambúrgueres são montados no pão com queijo cheddar derretido e finalizados com rodelas de tomate, criando uma combinação cremosa e suculenta. O contraste entre o sabor intenso da presuntada e a suavidade do queijo torna cada mordida ainda mais apetitosa. Rendendo 4 porções, essa receita é perfeita para um lanche da tarde, jantar descontraído ou até para variar o cardápio do fim de semana com algo simples, econômico e cheio de sabor.
+As metades de pão recebem uma pasta de presuntada com picles, mostarda e maionese. O cheddar entra no fim, só pelo tempo de derreter sobre o recheio.

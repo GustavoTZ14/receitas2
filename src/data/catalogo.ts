@@ -21,11 +21,17 @@ export const receitas = entradas.map(entrada => {
     .filter(Boolean).join(' ');
   const foto = fotos['../assets/receitas/' + id + '.webp'] ?? receita.imagem;
   if (!foto) throw new Error('Falta a foto da receita ' + id);
+  const titulo = receita.titulo[0] + receita.titulo.slice(1).toLowerCase();
+  const primeiraFrase = entrada.body.trim().split(/(?<=[.!?])\s+|\r?\n/, 1)[0]
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replaceAll('*', '');
+  const chamada = `${titulo} em ${tempo}. ${primeiraFrase}`;
+  const descricao = receita.resumo ?? (chamada.length <= 130 ? `${chamada} Rende ${receita.rendimento}.`
+    : chamada.length <= 170 ? chamada
+    : `Veja como preparar ${titulo.toLowerCase()} em ${tempo}, com ingredientes e passo a passo para ${receita.rendimento}.`);
   return {
-    ...receita, id, entrada, minutos, tempo,
+    ...receita, id, entrada, minutos, tempo, titulo, descricao,
     imagem: typeof foto === 'string' ? foto : foto.src,
     foto,
-    titulo: receita.titulo[0] + receita.titulo.slice(1).toLowerCase(),
   };
 });
 export type Receita = typeof receitas[number];

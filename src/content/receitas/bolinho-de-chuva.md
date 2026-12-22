@@ -2,6 +2,7 @@
 ordem: 79
 slug: Lanches/bolinho-de-chuva
 titulo: Bolinho de chuva
+dica: "Use duas colheres de chá para soltar porções arredondadas de massa. Pontas finas escurecem antes de o centro cozinhar."
 categoria: Lanches
 tempoPreparo: 25min
 rendimento: 6 porções

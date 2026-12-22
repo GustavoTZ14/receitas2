@@ -2,6 +2,7 @@
 ordem: 81
 slug: Lanches/sanduiche-natural-de-frango
 titulo: Sanduíche natural de frango
+dica: "Se for levar o sanduíche para um lanche, coloque folhas secas dos dois lados do recheio para proteger o pão da umidade."
 categoria: Lanches
 tempoPreparo: 15min
 rendimento: 3 porções

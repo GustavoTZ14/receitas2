@@ -2,6 +2,7 @@
 ordem: 68
 slug: Bebidas/limonada-suica-cremosa
 titulo: Limonada suíça cremosa
+dica: "Corte os limões em quartos e retire a parte branca central e as sementes antes de bater."
 categoria: Bebidas
 tempoPreparo: 8min
 rendimento: 4 porções

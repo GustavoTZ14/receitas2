@@ -2,6 +2,7 @@
 ordem: 43
 slug: Saladas/salada-de-abacate-com-laranja
 titulo: Salada de abacate com laranja
+dica: "Corte o abacate por último e misture com uma colher larga para manter os pedaços inteiros."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523523/salada_de_abacate_com_laranja_wjvsxh.png
 categoria: Saladas
 tempoPreparo: 15min
@@ -24,4 +25,4 @@ molho:
   - sal e pimenta-do-reino
 ---
 
-Uma combinação leve, refrescante e cheia de sabor, a salada de abacate com laranja reúne ingredientes frescos que equilibram o doce natural das frutas com o toque suave do molho à base de mel, vinagre de maçã e azeite de oliva. A alface adiciona crocância, enquanto as maçãs trazem ainda mais frescor e textura ao prato. Ideal como entrada ou acompanhamento de refeições leves, essa receita fica pronta em cerca de 15 minutos e oferece uma apresentação colorida e elegante. O segredo para o melhor resultado é preparar o abacate pouco antes de servir, preservando sua cor e cremosidade. Nutritiva e versátil, é uma excelente opção para dias quentes ou para quem busca uma alimentação equilibrada e saborosa.
+A laranja fornece suco para envolver a maçã e o abacate nesta salada de frutas com alface. Aproveite o líquido que escorrer ao separar os gomos.

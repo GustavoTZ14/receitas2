@@ -2,6 +2,7 @@
 ordem: 42
 slug: Legumes-e-Verduras/batatas-com-paprica
 titulo: Batatas com páprica
+dica: "Meça a páprica antes de começar. Ao colocá-la na panela, tenha o caldo à mão para que o tempero não queime."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523514/batatas_com_paprica_ahcols.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 45min
@@ -26,4 +27,4 @@ preparo:
   - Despeje o creme de leite por cima e deixe esquentar. Coloque as batatas numa travessa aquecida e polvilhe com a páprica.
 ---
 
-As Batatas com Páprica são uma receita simples e cheia de sabor, perfeita para quem aprecia acompanhamentos cremosos e bem temperados. As batatas são previamente cozidas até ficarem levemente macias e, em seguida, preparadas lentamente com cebola dourada, páprica doce, tomate e caldo de galinha, absorvendo todos os aromas e criando uma combinação irresistível. Durante o cozimento, os ingredientes se unem para formar um molho delicado e rico em sabor, enquanto a páprica confere uma coloração vibrante e um toque levemente adocicado. A alcaravia, opcional na receita, acrescenta um aroma característico que harmoniza muito bem com os demais ingredientes. Para finalizar, o creme de leite azedo é incorporado, deixando o prato ainda mais cremoso e equilibrando o tempero das especiarias. Servidas bem quentes e polvilhadas com um pouco mais de páprica doce, essas batatas são um excelente acompanhamento para carnes assadas, grelhadas ou aves, além de serem uma opção reconfortante para qualquer ocasião.
+Nesta receita, a páprica doce dá cor ao caldo que envolve as batatas. A cebola em rodelas amolece durante o cozimento e se mistura ao molho.

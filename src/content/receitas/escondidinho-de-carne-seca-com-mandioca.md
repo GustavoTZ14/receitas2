@@ -2,6 +2,7 @@
 ordem: 86
 slug: Carnes/escondidinho-de-carne-seca-com-mandioca
 titulo: Escondidinho de carne seca com mandioca
+dica: "Distribua pequenas colheradas de purê sobre a carne antes de alisar. Fica mais fácil cobrir a travessa sem arrastar o recheio."
 categoria: Carnes
 tempoPreparo: 65min
 rendimento: 6 porções

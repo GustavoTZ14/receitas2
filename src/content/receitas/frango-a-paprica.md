@@ -2,6 +2,7 @@
 ordem: 17
 slug: Carnes/frango-a-paprica
 titulo: Frango à Páprica Cremoso com Molho
+dica: "Use páprica doce como base e, se quiser um toque defumado, substitua apenas uma pitada pela versão defumada."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523518/frango_a_paprica_ls5ngk.png
 categoria: Carnes
 tempoPreparo: 1h e 40min
@@ -24,4 +25,4 @@ preparo:
   - Aqueça o creme de leite azedado, mas não deixe ferver. Despeje sobre o frango e povilhe com a cebolinha verde. Sirva imediatamente.
 ---
 
-O frango à páprica é uma receita clássica, cremosa e cheia de sabor, perfeita para quem busca um prato principal reconfortante e aromático. Preparado com pedaços de frango cozidos lentamente, o prato ganha um molho rico e aveludado à base de páprica doce, cebola e creme de leite, que proporciona sabor suave e levemente adocicado. A páprica traz cor vibrante e aroma marcante, enquanto o caldo de galinha intensifica o sabor e mantém a carne macia e suculenta. O toque de limão equilibra o molho, adicionando leve frescor ao preparo. Finalizado com cebolinha picada, o prato fica ainda mais aromático e visualmente apetitoso. Ideal para almoços em família, refeições especiais ou pratos reconfortantes do dia a dia, o frango à páprica é uma opção simples, elegante e cheia de personalidade.
+A cebola bem picada se desfaz aos poucos e dá corpo ao molho do frango à páprica. Sirva com arroz ou purê para aproveitar o creme que fica na panela.

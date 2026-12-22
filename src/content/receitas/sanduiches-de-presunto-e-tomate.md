@@ -2,6 +2,7 @@
 ordem: 30
 slug: Receitas-Rápidas/sanduiches-de-presunto-e-tomate
 titulo: Sanduíches de presunto e tomate
+dica: "Corte os tomates em fatias finas e deixe escorrer enquanto prepara o molho. Isso ajuda o pão a ficar firme no forno."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523524/sanduiches_de_presunto_e_tomate_xwx2ck.png
 categoria: Receitas-Rápidas
 tempoPreparo: 45min
@@ -27,4 +28,4 @@ preparo:
   - Asse por 30 minutos ou até derreter o queijo. Sirva quente, decorado com a cebolinha.
 ---
 
-Os sanduíches de presunto e tomate são uma opção prática e saborosa, perfeita para um lanche reforçado ou refeição rápida. Preparados com fatias de presunto defumado e tomates frescos, eles combinam suculência e leveza em cada mordida. O diferencial da receita está no creme temperado, feito com maionese, mostarda, molho inglês e um toque de molho de soja, que traz profundidade e equilíbrio ao sabor. A cebolinha picada acrescenta frescor, enquanto o queijo-de-minas curado ralado proporciona textura e um leve sabor marcante. Montados em pão tipo baguete e levados ao forno para aquecer e gratinar levemente, esses sanduíches ficam crocantes por fora e cremosos por dentro. Rendendo 4 porções, são ideais para servir em encontros informais, lanches da tarde ou até como opção prática para o jantar.
+O presunto defumado e o tomate recebem um molho de mostarda, maionese e molho inglês. Sirva os sanduíches assim que o queijo derreter.

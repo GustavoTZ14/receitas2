@@ -1,0 +1,24 @@
+---
+import { getImage } from 'astro:assets';
+import type { Receita } from '../data/catalogo';
+
+interface Props { receita: Receita; inicio?: boolean }
+const { receita, inicio } = Astro.props;
+const { foto, imagem, titulo } = receita;
+const local = typeof foto !== 'string' ? foto : undefined;
+const opcoes = local && local.width > 640
+  ? await Promise.all([480, 800, 1080].filter(width => width < local.width).map(async width => {
+      const variante = await getImage({ src: local, width, format: 'webp', quality: 82 });
+      return variante.src + ' ' + width + 'w';
+    }))
+  : [];
+const srcset = local && opcoes.length ? [...opcoes, imagem + ' ' + local.width + 'w'].join(', ') : undefined;
+const sizes = inicio ? '(max-width: 760px) 90vw, (max-width: 1333px) 55vw, 728px'
+  : '(max-width: 850px) 90vw, (max-width: 1333px) 60vw, 804px';
+---
+<img class="photo" src={imagem} alt={titulo} width={local?.width ?? 1080} height={local?.height ?? 675}
+  srcset={srcset} sizes={srcset && sizes} fetchpriority="high" />
+<style>
+  .photo { height:auto; aspect-ratio:1.6; }
+  @media print { .photo { width:240px; } }
+</style>

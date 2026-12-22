@@ -2,6 +2,7 @@
 ordem: 4
 slug: Peixes/robalo-com-tomate-ao-vinho-branco
 titulo: Robalo com tomate ao vinho branco
+dica: "Dobre a ponta mais fina de cada filé para baixo antes de assar. Isso ajuda a igualar a espessura das porções."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523521/robalo_com_tomate_ao_vinho_branco_xhudmq.jpg
 categoria: Peixes
 tempoPreparo: 40min
@@ -24,4 +25,4 @@ preparo:
   - Asse no forno durante 20 minutos ou até estar pronto. Sirva quente.
 ---
 
-Robalo com tomate ao vinho branco é um prato leve, elegante e muito aromático. O peixe, de carne branca e delicada, fica macio e suculento, absorvendo os sabores do molho feito com tomates frescos e vinho branco. A acidez suave do tomate e o aroma do vinho realçam o sabor natural do robalo, criando uma combinação equilibrada e refinada. É uma receita perfeita para um almoço especial ou jantar sofisticado, trazendo frescor e leveza ao prato.
+Os filés de robalo assam com tomate, vinho branco e manteiga. Sirva em pratos fundos para aproveitar o caldo que se forma na assadeira.

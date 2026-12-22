@@ -2,6 +2,7 @@
 ordem: 66
 slug: Sobremesas/cocada-dourada-de-colher
 titulo: Cocada dourada de colher
+dica: "Use uma panela de fundo claro para acompanhar a mudança de cor do caramelo e evitar que ele amargue."
 categoria: Sobremesas
 tempoPreparo: 30min
 rendimento: 6 porções

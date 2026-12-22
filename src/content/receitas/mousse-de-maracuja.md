@@ -2,6 +2,7 @@
 ordem: 61
 slug: Sobremesas/mousse-de-maracuja
 titulo: Mousse de maracujá
+dica: "Para um creme liso com menos bolhas, despeje a mousse nas taças bem perto da borda e bata o fundo de leve sobre um pano dobrado."
 categoria: Sobremesas
 tempoPreparo: 195min
 rendimento: 6 porções

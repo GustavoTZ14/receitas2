@@ -2,6 +2,7 @@
 ordem: 7
 slug: Saladas/salada-de-frango-crocante
 titulo: Salada de frango crocante
+dica: "Pique as nozes grosseiramente e só misture na hora de servir para conservar a crocância."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523523/salada_de_frango_crocante_jzfrla.png
 categoria: Saladas
 tempoPreparo: 105min
@@ -36,4 +37,4 @@ preparo:
   - Com uma colher, coloque a maionese por cima do frango. Se quiser polvilhe com salsinha picada.
 ---
 
-Salada de frango crocante é uma opção leve, saborosa e cheia de textura. O frango dourado e crocante contrasta perfeitamente com a frescura das folhas e dos legumes, criando um prato equilibrado e muito apetitoso. Os temperos e o molho envolvem os ingredientes, trazendo ainda mais sabor e aroma à salada. Ideal para uma refeição leve ou entrada especial, é uma receita prática que combina frescor, crocância e suculência em cada garfada.
+A crocância vem das nozes e do pimentão. O arroz integral absorve o molho enquanto esfria e recebe o frango cozido com maionese temperada por cima.

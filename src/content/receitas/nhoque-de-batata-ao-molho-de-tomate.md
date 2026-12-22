@@ -2,6 +2,7 @@
 ordem: 88
 slug: Massas/nhoque-de-batata-ao-molho-de-tomate
 titulo: Nhoque de batata ao molho de tomate
+dica: "Enfarinhe levemente a bancada em vez de incorporar mais farinha a cada vez que a massa grudar. Assim o nhoque permanece macio."
 categoria: Massas
 tempoPreparo: 80min
 rendimento: 4 porções

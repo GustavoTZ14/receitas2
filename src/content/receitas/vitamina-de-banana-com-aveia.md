@@ -2,6 +2,7 @@
 ordem: 72
 slug: Bebidas/vitamina-de-banana-com-aveia
 titulo: Vitamina de banana com aveia
+dica: "Se quiser uma textura mais lisa, bata primeiro a aveia até virar uma farinha fina e só então junte a banana e o leite."
 categoria: Bebidas
 tempoPreparo: 5min
 rendimento: 2 porções

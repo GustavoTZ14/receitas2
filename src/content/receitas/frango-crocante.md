@@ -2,6 +2,7 @@
 ordem: 10
 slug: Carnes/frango-crocante
 titulo: Frango Crocante no Forno com Parmesão e Ervas
+dica: "Triture as batatinhas em flocos irregulares. Os menores aderem ao frango e os maiores deixam a superfície mais crocante."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523518/frango_crocante_xgbi3b.png
 categoria: Carnes
 tempoPreparo: 80min
@@ -26,4 +27,4 @@ preparo:
   - Respingue a manteiga restante por cima e asse no forno durante 45 a 60 minutos, até ficar bem cozido. Sirva quente.
 ---
 
-O frango crocante no forno é uma receita clássica e fácil, perfeita para quem busca um prato saboroso e com textura irresistível. Preparado com pedaços de frango assados até ficarem dourados, o prato recebe uma cobertura especial de queijo parmesão ralado, temperos aromáticos e batatinhas trituradas, que garantem uma crocância única. A manteiga derretida intensifica o sabor e ajuda a formar uma casquinha dourada e suculenta, enquanto a salsinha e o estragão trazem frescor e equilíbrio ao prato. Ideal para almoço em família, refeições especiais ou cardápios do dia a dia, essa receita de frango crocante combina praticidade com um resultado delicioso e bem apresentado.
+A crosta deste frango de forno leva batatinhas fritas, parmesão e ervas. Distribua os pedaços na assadeira sem sobrepor para que a cobertura doure por igual.

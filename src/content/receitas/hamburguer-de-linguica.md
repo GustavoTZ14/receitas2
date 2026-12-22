@@ -1,7 +1,8 @@
 ---
 ordem: 31
 slug: Receitas-Rápidas/hamburguer-de-linguiça
-titulo: Hambúrguer de lingüiça
+titulo: Hambúrguer de linguiça
+dica: "Se a cebola ralada soltar muito líquido, aperte-a em uma peneira antes de juntar à carne. A mistura fica mais fácil de modelar."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523520/hamburguer_de_lingui%C3%A7a_evbt2q.png
 categoria: Receitas-Rápidas
 tempoPreparo: 25min
@@ -23,4 +24,4 @@ preparo:
   - Escorra os hambúgueres fritos sobre papel absorvente e sirva imediatamente, ainda quentes.
 ---
 
-O hambúrguer de linguiça é uma opção suculenta e cheia de sabor, ideal para quem busca variar o tradicional hambúrguer bovino. Preparado com linguiça de porco fresca, sem a pele, ele ganha textura macia e tempero marcante, característico da carne suína bem condimentada. A combinação com cebola e cenoura raladas traz leveza e umidade à massa, enquanto as migalhas de pão ajudam a dar estrutura. O toque de catchup e molho de pimenta vermelha acrescenta um leve contraste agridoce e picante, equilibrado com sal e pimenta-do-reino. Após moldados e fritos até ficarem dourados por fora e suculentos por dentro, os hambúrgueres rendem 6 porções e podem ser servidos no pão com salada, queijo ou acompanhados de arroz e legumes. Uma receita prática, saborosa e perfeita para um almoço ou lanche reforçado.
+A linguiça fresca sem pele é a base deste hambúrguer. Cenoura ralada e migalhas de pão entram na mistura antes de modelar os discos.

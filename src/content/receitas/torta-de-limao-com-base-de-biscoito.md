@@ -2,6 +2,7 @@
 ordem: 64
 slug: Sobremesas/torta-de-limao-com-base-de-biscoito
 titulo: Torta de limão com base de biscoito
+dica: "Ao desenformar, apoie o fundo removível sobre um pote firme e abaixe o aro devagar para não quebrar a borda de biscoito."
 categoria: Sobremesas
 tempoPreparo: 275min
 rendimento: 8 porções

@@ -2,6 +2,7 @@
 ordem: 39
 slug: Legumes-e-Verduras/caril-de-legumes
 titulo: Caril de legumes
+dica: "Corte os ramos maiores da couve-flor pelo talo. As pontas ficam inteiras e o cozimento é mais uniforme."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523516/caril_de_legumes_sh0mze.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 35min
@@ -30,4 +31,4 @@ molho:
   - 1 colher (sopa) de hortelã ou salsinha picada
 ---
 
-Uma combinação cremosa e aromática de legumes frescos envolvidos em um delicado molho de curry. Nesta receita, a couve-flor, as cenouras e a vagem são cozidas até atingirem o ponto ideal e depois recebem um molho preparado com manteiga, farinha de trigo, leite, curry em pó e gengibre ralado, criando um sabor levemente picante e muito equilibrado. O toque especial fica por conta do suco de laranja, que acrescenta uma nota cítrica suave, enquanto o creme de leite garante uma textura aveludada. Para finalizar, amêndoas crocantes e hortelã ou salsinha picada trazem frescor e um contraste de sabores que tornam o prato ainda mais sofisticado. Ideal como acompanhamento ou prato principal para quem busca uma refeição vegetariana rica em sabor, o caril de legumes é uma opção nutritiva, colorida e perfeita para servir em qualquer ocasião.
+Cenoura, vagem e couve-flor dão três texturas ao caril de legumes. O molho de curry envolve os pedaços e vai bem com arroz branco.

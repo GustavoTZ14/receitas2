@@ -2,6 +2,7 @@
 ordem: 19
 slug: Receitas-Rápidas/fritada-de-frango
 titulo: Fritada de frango
+dica: "Use duas espátulas para acomodar as tiras de frango e o macarrão em uma camada de altura uniforme antes de firmar os ovos."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523519/fritada_de_frango_w3royk.png
 categoria: Receitas-Rápidas
 tempoPreparo: 40min
@@ -28,4 +29,4 @@ preparo:
   - Coloque a frigideira no forno durante 10 ou 15 minutos até esquentar bem, secando um pouco. Sirva quente, cortada em trinângulos.
 ---
 
-A fritada de frango é uma receita prática, nutritiva e cheia de sabor, ideal para aproveitar frango cozido que já esteja pronto. Com tirinhas suculentas de frango, ovos batidos e macarrão ninho cozido no caldo de galinha, o prato ganha textura macia por dentro e levemente dourada por fora, graças à manteiga ou margarina utilizada no preparo. Temperada com páprica doce, pimenta-do-reino e um toque opcional de cominho e alho amassado, essa fritada combina aromas marcantes e sabor equilibrado. É uma excelente opção para almoço ou jantar rápido, servindo até 4 porções, e pode ser acompanhada de salada fresca para uma refeição completa.
+A fritada aproveita o frango cozido e o macarrão ninho em uma só frigideira. A páprica tempera a mistura, que pode ser servida em fatias triangulares.

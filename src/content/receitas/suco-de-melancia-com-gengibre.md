@@ -2,6 +2,7 @@
 ordem: 73
 slug: Bebidas/suco-de-melancia-com-gengibre
 titulo: Suco de melancia com gengibre
+dica: "Rale o gengibre bem fino e comece com uma parte da medida. Prove antes de acrescentar o restante, pois o sabor pode dominar a melancia."
 categoria: Bebidas
 tempoPreparo: 8min
 rendimento: 3 porções

@@ -2,9 +2,10 @@
 ordem: 41
 slug: Saladas/salada-gazpacho
 titulo: Salada gazpacho
+dica: "Use uma saladeira de vidro para mostrar as camadas. Finalize com as azeitonas e a salsinha depois do descanso na geladeira."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523523/salada_gazpacho_g0uly5.png
 categoria: Saladas
-tempoPreparo: 20min
+tempoPreparo: 2h e 20min
 rendimento: 4 porções
 nivel: Fácil
 ingredientes:
@@ -20,8 +21,8 @@ ingredientes:
   - 1 colher (sopa) de salsinha picada
 preparo:
   - Prepare os tomates, o pepino, a cebola e os pimentões. Escalde os pimentões em água fervente por 30 segundos e mergulhe-os imediatamente em água fria.
-  - Numa saladeira, coloque uma camada de pepino, uma de tomate polvilhado com açucar, uma de cebola e um de pimentão verde e vermelho. Tempere com sal e pimenta e polvilhe com duas colheres (sopa) de migalhas e duas de molho francês.
+  - Numa saladeira, coloque uma camada de pepino, uma de tomate polvilhado com açúcar, uma de cebola e uma de pimentão verde e vermelho. Tempere com sal e pimenta e polvilhe com duas colheres (sopa) de migalhas e duas de molho francês.
   - Continue a distribuir os legumes em camadas, terminando com uma camada de 4 colheres de migalhas. Molhe as migalhas com molho francês e cubra a saladeira com papel de alumínio. Deixe na geladeira por 2 a 3 horas antes de servir.
 ---
 
-Leve, colorida e extremamente refrescante, a Salada Gazpacho é inspirada na tradicional sopa fria espanhola, trazendo uma combinação harmoniosa de tomates maduros, pepino, cebola e pimentões cortados em fatias finas. O resultado é um prato cheio de frescor, ideal para os dias quentes ou como acompanhamento de diversas refeições. Os vegetais são organizados em camadas e temperados com um saboroso molho francês, que realça os ingredientes sem esconder seu sabor natural. As migalhas de pão adicionam uma textura especial à receita, enquanto o período de descanso na geladeira permite que todos os sabores se misturem e fiquem ainda mais intensos. Finalizada com azeitonas pretas e salsinha picada, esta salada é uma opção nutritiva, elegante e fácil de preparar. Perfeita para acompanhar carnes grelhadas, churrascos ou sanduíches, ela oferece um equilíbrio entre crocância, suculência e um tempero delicadamente aromático.
+Tomate, pepino e pimentões formam camadas intercaladas com pão e molho francês. Reserve de duas a três horas de geladeira para que as migalhas absorvam o tempero.

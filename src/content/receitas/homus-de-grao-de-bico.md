@@ -2,6 +2,7 @@
 ordem: 97
 slug: Purês e Cremes/homus-de-grao-de-bico
 titulo: Homus de grão-de-bico
+dica: "Para um homus mais leve, bata com uma colher de água gelada por vez até o creme fazer ondas ao passar a colher."
 categoria: Purês e Cremes
 tempoPreparo: 15min
 rendimento: 6 porções

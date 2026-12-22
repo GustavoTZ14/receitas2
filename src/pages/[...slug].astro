@@ -20,7 +20,7 @@ const relacionadas = receitas
   .sort((a,b) => Number(b.categoria === receita.categoria) - Number(a.categoria === receita.categoria))
   .slice(0, 4);
 ---
-<Layout title={receita.titulo} receita={receita}>
+<Layout title={receita.titulo} receita={receita} descricao={receita.descricao}>
   <div class="wrap">
     <nav aria-label="Caminho da página">
       {caminhoReceita(receita).map(({ nome, caminho }) => <><a href={caminho}>{nome}</a> › </>)}

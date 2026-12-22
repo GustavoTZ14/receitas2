@@ -2,6 +2,7 @@
 ordem: 77
 slug: Lanches/tapioca-de-banana-com-canela
 titulo: Tapioca de banana com canela
+dica: "Para trocar a banana por maçã, use fatias bem finas e amacie na frigideira com canela antes de rechear a tapioca."
 categoria: Lanches
 tempoPreparo: 12min
 rendimento: 2 porções

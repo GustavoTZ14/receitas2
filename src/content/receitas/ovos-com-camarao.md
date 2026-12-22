@@ -2,6 +2,7 @@
 ordem: 27
 slug: Receitas-Rápidas/ovos-com-camarão
 titulo: Ovos com camarão
+dica: "Passe a lâmina da faca em um pano úmido entre os cortes dos ovos para não arrastar a gema sobre a clara."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523521/ovos_com_camarao_qahzax.png
 categoria: Receitas-Rápidas
 tempoPreparo: 20min
@@ -26,4 +27,4 @@ preparo:
   - Descasque os ovos, corte ao meio e coloque sobre uma travessa aquecida. Com uma colher, coloque o molho por cima dos ovos e sirva.
 ---
 
-Os ovos com camarão são uma receita saborosa e marcante, que combina a delicadeza dos frutos do mar com a cremosidade dos ovos em um preparo equilibrado entre o agridoce e o levemente ácido. O camarão miúdo traz textura macia e sabor intenso, enquanto o molho à base de tomate, purê de tomate, açúcar mascavo e vinagre de vinho cria um contraste rico e envolvente. O toque de molho inglês adiciona profundidade ao prato, realçando os sabores e garantindo um resultado aromático e bem temperado. Os ovos completam a receita, deixando a mistura mais estruturada e nutritiva. Com rendimento para 4 porções, é uma ótima opção para variar o cardápio com um prato diferente, que pode ser servido com arroz branco ou pão fresco para aproveitar todo o molho. Uma combinação simples, mas cheia de personalidade.
+Os ovos cozidos são servidos em metades, cobertos por camarões em molho de tomate. Açúcar mascavo e vinagre dão um toque agridoce ao molho.

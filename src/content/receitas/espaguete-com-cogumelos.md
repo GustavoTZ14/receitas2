@@ -2,6 +2,7 @@
 ordem: 35
 slug: Receitas-Rápidas/espaguete-com-cogumelos
 titulo: Espaguete com cogumelos
+dica: "Guarde um pouco da água do cozimento do espaguete. Se o molho ficar espesso, misture uma colher por vez até envolver os fios."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523516/espaguete_com_cogumelos_apqzlt.png
 categoria: Receitas-Rápidas
 tempoPreparo: 40min
@@ -29,4 +30,4 @@ preparo:
   - Verifique o tempero do molho de tomate e despeje imediatamente sobre o espaguete, misturando bem. Polvilhe com queijo ralado restante e sirva a seguir. Se desejar, sirva o molho em separado.
 ---
 
-O espaguete com cogumelos é uma receita clássica e aromática, perfeita para quem aprecia massas com molho encorpado e sabor marcante. Preparado com espaguete cozido no ponto ideal, ele é envolvido por um molho rico feito com tomates frescos, cebola, pimentão verde e cogumelos fatiados. O azeite e a manteiga garantem maciez e brilho ao preparo, enquanto o alho (opcional), o orégano, o manjericão seco e a folha de louro trazem um toque especial de ervas que intensificam o aroma e o sabor. Finalizado com queijo parmesão ralado, o prato ganha cremosidade e um leve toque salgado que equilibra perfeitamente os ingredientes. Rendendo 4 porções, é uma excelente opção para um almoço em família ou jantar prático, combinando simplicidade e sofisticação em uma massa saborosa e reconfortante.
+O molho deste espaguete combina cogumelos, cebola e pimentão verde. Deixe os ingredientes picados antes de cozinhar a massa para servir os fios ainda quentes.

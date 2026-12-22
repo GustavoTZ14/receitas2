@@ -2,6 +2,7 @@
 ordem: 20
 slug: Receitas-Rápidas/enrolado-de-queijo
 titulo: Enrolado de queijo
+dica: "Se a ricota estiver muito úmida, deixe escorrer em uma peneira antes de amassar. O recheio fica mais firme para enrolar."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523514/enrolados_de_queijo_ilmuyw.png
 categoria: Receitas-Rápidas
 tempoPreparo: 1h
@@ -29,4 +30,4 @@ preparo:
   - Enquanto isso, coloque uma fatia de queijo sobre cada fatia de presunto. Tempere a ricota com pimenta e adicione a salsinha. Divida essa sobre cada fatia de queijo e enrole. Coloque em uma fôrma refratária, em uma só camada, com as emendas para baixo. Despeje o molho sobre os rolinhos e leve ao forno por 10 minutos ou até formar bolhas em cima. Se quiser que fiquem gratinados, polvilhe com queijo ralado misturado com migalhas de pão antes de levar ao forno.
 ---
 
-Os enrolados de queijo são uma opção irresistível para quem busca uma receita prática, cremosa e cheia de sabor. Preparados com fatias de queijo prato ou gouda recheadas com ricota temperada, pimenta-do-reino e salsinha, e envolvidas por presunto, eles formam rolinhos delicados e muito apetitosos. O prato ganha ainda mais destaque com o molho de tomate caseiro, feito com cebola, alho, tomate fresco, folha de louro e um toque de açúcar para equilibrar a acidez. Finalizado com ervas como salsinha ou manjericão, o molho envolve os enrolados, deixando-os suculentos e aromáticos. Ideal para servir como entrada, acompanhamento ou prato principal leve, essa receita rende 4 porções e combina perfeitamente com arroz branco, salada ou até uma massa simples. Uma preparação elegante, mas fácil de fazer, perfeita para o dia a dia ou ocasiões especiais.
+Fatias de presunto e queijo envolvem a ricota temperada com salsinha. Arrume os rolinhos com a emenda para baixo para que fiquem fechados sob o molho.

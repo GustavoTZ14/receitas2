@@ -2,6 +2,7 @@
 ordem: 87
 slug: Carnes/fricasse-de-frango-com-milho
 titulo: Fricassê de frango com milho
+dica: "Para uma cobertura com fios dourados, distribua o queijo ralado em uma camada fina até as bordas da travessa."
 categoria: Carnes
 tempoPreparo: 40min
 rendimento: 6 porções

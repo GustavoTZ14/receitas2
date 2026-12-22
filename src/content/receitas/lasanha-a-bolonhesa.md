@@ -2,6 +2,7 @@
 ordem: 82
 slug: Massas/lasanha-a-bolonhesa
 titulo: Lasanha à bolonhesa
+dica: "Espalhe o molho até os cantos de cada camada para as pontas da massa não ressecarem no forno."
 categoria: Massas
 tempoPreparo: 90min
 rendimento: 6 porções

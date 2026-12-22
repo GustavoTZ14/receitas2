@@ -2,6 +2,7 @@
 ordem: 1
 slug: Carnes/frango-recheado-com-agriao
 titulo: Frango recheado com agrião
+dica: "Seque as folhas de agrião depois de lavar para que a água não encharque as migalhas de pão."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523518/frango_recheado_com_agri%C3%A3o_ahqpxo.jpg
 categoria: Carnes
 tempoPreparo: 2h
@@ -32,4 +33,4 @@ preparo:
   - Arrume as fatias de frango e o recheio numa travessa quente e sirva o molho separados.
 ---
 
-Frango recheado com agrião é uma receita sofisticada e ao mesmo tempo reconfortante, perfeita para ocasiões especiais ou um almoço de domingo. O frango fica suculento e macio, enquanto o agrião traz um toque fresco e levemente picante que equilibra muito bem o sabor da carne. O recheio, bem temperado, realça os aromas naturais do prato e cria uma combinação elegante e surpreendente. Assado até dourar, esse prato conquista tanto pelo sabor quanto pela apresentação, sendo uma ótima opção para quem quer variar o cardápio sem complicações.
+O agrião dá um toque levemente picante ao recheio de pão e salsinha. Reserve o caldo da assadeira para preparar o molho que acompanha o frango.

@@ -2,6 +2,7 @@
 ordem: 83
 slug: Cozidos/risoto-de-cogumelos
 titulo: Risoto de cogumelos
+dica: "Divida os cogumelos em duas levas se a frigideira for pequena. Amontoados, eles soltam água e demoram mais para dourar."
 categoria: Cozidos
 tempoPreparo: 45min
 rendimento: 4 porções

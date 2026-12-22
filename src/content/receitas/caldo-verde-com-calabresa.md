@@ -2,6 +2,7 @@
 ordem: 96
 slug: Sopas/caldo-verde-com-calabresa
 titulo: Caldo verde com calabresa
+dica: "Empilhe as folhas de couve sem os talos grossos, enrole bem apertado e corte em tiras finas com uma faca afiada."
 categoria: Sopas
 tempoPreparo: 45min
 rendimento: 5 porções

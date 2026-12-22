@@ -2,6 +2,7 @@
 ordem: 76
 slug: Lanches/pao-de-batata-com-requeijao
 titulo: Pão de batata com requeijão
+dica: "Deixe a emenda voltada para a assadeira. O peso do pão ajuda a manter o recheio no lugar enquanto a massa cresce."
 categoria: Lanches
 tempoPreparo: 150min
 rendimento: 12 porções

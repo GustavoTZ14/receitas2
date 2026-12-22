@@ -2,6 +2,7 @@
 ordem: 32
 slug: Receitas-Rápidas/torradas-com-ovos-mexidos
 titulo: Torradas com ovos mexidos
+dica: "Mantenha as torradas lado a lado, sem empilhar. O vapor escapa e a superfície fica crocante para receber os ovos."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523525/torradas_com_ovos_mexidos_v7o4qy.png
 categoria: Receitas-Rápidas
 tempoPreparo: 32min
@@ -26,4 +27,4 @@ preparo:
   - Em seguida, junte o presunto cozido picado, o pimentão, a cebolinha verde e o queijo-de-minas curado ralado. Divida a mistura pelas torradas quentes e sirva logo após em pratos aquecidos.
 ---
 
-As torradas com ovos mexidos são uma opção completa e saborosa para o café da manhã, brunch ou lanche reforçado. Preparadas com pão de forma sem casca levemente amanteigado e levado ao forno, elas ficam douradas e crocantes por fora, formando uma base perfeita para o recheio cremoso. Os ovos são misturados com leite, raiz-forte preparada e temperados com sal e pimenta-do-reino, garantindo textura macia e sabor marcante. O presunto picado, o pimentão verde e a cebolinha acrescentam frescor e leve crocância, enquanto o queijo-de-minas curado ralado finaliza com um toque levemente intenso e gratinado. Rendendo 4 porções, é uma receita prática, nutritiva e cheia de personalidade, ideal para variar o cardápio com uma combinação equilibrada entre cremosidade, crocância e sabor.
+Uma pequena porção de raiz-forte tempera os ovos mexidos destas torradas. Organize o pão nos pratos antes de finalizar os ovos para servir tudo quente.

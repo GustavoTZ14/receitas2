@@ -48,4 +48,4 @@ preparo:
   - Retire o papel de alumínio da travessa e despeje um pouco do molho de limão sobre o frango e sirva o molho restante numa molheira.
 ---
 
-O frango ao limão no forno é uma receita clássica, aromática e cheia de frescor, ideal para quem busca um prato principal suculento e equilibrado. Preparado com pedaços de frango assados lentamente, o prato ganha sabor marcante com o suco e as raspas de limão, que trazem um toque cítrico delicado e refrescante. A combinação de ervas como tomilho e salsinha intensifica o aroma, enquanto legumes como cebola, cenoura e salsão garantem textura e profundidade ao preparo. O caldo de galinha e a manteiga ajudam a manter a carne macia e suculenta, formando um molho saboroso e levemente encorpado. Com uma crosta leve e dourada e um molho perfumado, o frango ao limão no forno é perfeito para almoços em família, refeições especiais ou cardápios equilibrados do dia a dia.
+O frango inteiro recebe um recheio de pão, tomilho e raspas de limão. A cenoura e o salsão assam junto com a ave. Reserve o caldo da assadeira para preparar o molho e leve o restante à mesa em uma molheira.

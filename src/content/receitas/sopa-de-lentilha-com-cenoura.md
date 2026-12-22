@@ -2,6 +2,7 @@
 ordem: 95
 slug: Sopas/sopa-de-lentilha-com-cenoura
 titulo: Sopa de lentilha com cenoura
+dica: "Para congelar em porções, separe parte do caldo para misturar ao reaquecer. A lentilha absorve líquido enquanto descansa."
 categoria: Sopas
 tempoPreparo: 45min
 rendimento: 4 porções

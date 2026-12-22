@@ -2,6 +2,7 @@
 ordem: 62
 slug: Sobremesas/beijinho-de-coco
 titulo: Beijinho de coco
+dica: "Use a mesma colher para medir cada porção e modele todas as bolinhas antes de passá-las no coco."
 categoria: Sobremesas
 tempoPreparo: 55min
 rendimento: 20 porções

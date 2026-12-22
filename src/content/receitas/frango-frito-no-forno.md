@@ -2,9 +2,10 @@
 ordem: 6
 slug: Carnes/frango-frito-no-forno
 titulo: Frango frito no forno
+dica: "Sacuda delicadamente cada pedaço para tirar o excesso de farinha. Uma camada fina doura de maneira mais uniforme."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523519/frango_frito_no_forno_zjotht.png
 categoria: Carnes
-tempoPreparo: 65min
+tempoPreparo: 2h e 5min
 rendimento: 4 porções
 nivel: Fácil
 ingredientes:
@@ -23,7 +24,7 @@ ingredientes:
   - mais 1 colher (chá) de sal
 preparo:
   - Amasse o alho, o suco de limão e o sal para formar uma pasta
-  - Faça cortes não muito profundos nos pedaços de frango usando uma faca bem afiada. Esfregue a pasta no frango. Deixe descansar, numa vasilha tampada, em lugar fresco, por pelo menos 1 hora.
+  - Faça cortes não muito profundos nos pedaços de frango usando uma faca bem afiada. Esfregue a pasta no frango. Deixe descansar, numa vasilha tampada, na geladeira, por pelo menos 1 hora.
   - Preaqueça o forno a 200ºC.
   - Misture a farinha, a pimenta-do-reino, o gengibre e as raspas.
   - À parte, misture a páprica, o molho de pimenta e o sal e esfregue bem o frango com esta mistura. Passe cada pedaço na mistura de farinha, de modo que fiquem bem cobertos.
@@ -31,4 +32,4 @@ preparo:
   - Coloque numa fôrma refratária e leve ao forno, sem tampar, por aproximadamente 40 minutos, até o frango ficar macio. Sirva quente.
 ---
 
-Frango frito no forno é uma opção prática e deliciosa para quem quer o sabor do frango crocante sem precisar fritar em óleo. Assado até dourar, ele fica com a casquinha crocante por fora e a carne macia e suculenta por dentro. Os temperos penetram bem na carne durante o preparo, garantindo um sabor marcante e equilibrado. É uma receita simples, perfeita para o dia a dia, que combina com diversos acompanhamentos e agrada toda a família.
+Alho e limão temperam o frango antes de ele receber uma camada de farinha. Os pedaços douram na frigideira e terminam de assar no forno.

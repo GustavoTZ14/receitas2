@@ -2,6 +2,7 @@
 ordem: 16
 slug: Cozidos/cozido-de-carne-e-bolinhos
 titulo: Cozido de Carne com Legumes e Bolinhos Caseiros
+dica: "Deixe espaço entre as porções de massa na panela para que os bolinhos cresçam sem grudar uns nos outros."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523526/cozido_de_carne_e_bolinhos_owtbt9.png
 categoria: Cozidos
 tempoPreparo: 2h
@@ -38,4 +39,4 @@ preparo:
   - Sirva imediatamente da própria panela.
 ---
 
-O cozido de carne com bolinhos é uma receita tradicional e reconfortante, perfeita para quem busca um prato completo, nutritivo e cheio de sabor. Preparado com cubos de alcatra cozidos lentamente, o prato ganha uma textura macia e suculenta, absorvendo os aromas dos temperos e do caldo de carne. A combinação de legumes como cenoura, cebola e salsão traz profundidade e equilíbrio ao preparo, enquanto o toque de suco de laranja adiciona leve frescor e realça os sabores. O molho encorpado, enriquecido com purê de tomate e ervas, torna o cozido ainda mais saboroso e aromático. Os bolinhos caseiros preparados com farinha, toicinho e ervas completam a receita, trazendo textura e tornando o prato ainda mais substancioso. Ideal para almoços em família, refeições completas ou dias mais frios, este cozido é uma opção clássica e muito nutritiva.
+Os bolinhos caseiros cozinham na própria panela do cozido de carne e absorvem parte do molho. Deixe a massa para a etapa final, quando a alcatra estiver macia.

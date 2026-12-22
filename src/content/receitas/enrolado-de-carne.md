@@ -2,6 +2,7 @@
 ordem: 12
 slug: Carnes/enrolado-de-carne
 titulo: Enrolado de Carne Assado com Legumes e Molho
+dica: "Retire o barbante antes de cortar e fatie a carne no sentido contrário às fibras para facilitar a mastigação."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523514/enrolado_de_carne_rl2ibp.png
 categoria: Carnes
 tempoPreparo: 3h
@@ -28,4 +29,4 @@ preparo:
   - Coloque a fôrma numa travessa aquecida e, se quiser, corte algumas fatias bem finas de uma das pontas do enrolado. Derrame um pouco de molho por cima e sirva.
 ---
 
-O enrolado de carne assado é uma receita clássica e reconfortante, ideal para quem busca um prato principal suculento e cheio de sabor. Preparado com capa de filé dourada e cozida lentamente, o prato ganha uma textura macia e um sabor intenso, realçado por ervas aromáticas e um molho rico feito com caldo de carne e shoyu. A combinação de legumes como cenoura, cebola e salsão traz equilíbrio e profundidade ao preparo, enquanto o tomilho e a manjerona adicionam um aroma delicado e sofisticado. Finalizado com um molho encorpado, o enrolado de carne é perfeito para almoços em família, ocasiões especiais ou refeições completas e nutritivas.
+A capa de filé vai ao forno enrolada e amarrada para manter o formato. A cebola, a cenoura e o salsão dão sabor ao molho que acompanha as fatias.

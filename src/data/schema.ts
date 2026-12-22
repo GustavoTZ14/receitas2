@@ -3,6 +3,7 @@ import { site } from './site';
 
 export interface Pagina {
   title: string;
+  descricao: string;
   receita?: Receita;
   itens?: Receita[];
 }
@@ -16,14 +17,14 @@ export function caminhoReceita(receita: Receita) {
 }
 
 function dadosReceita(receita: Receita, url: URL) {
-  const { titulo, resumo, entrada, imagem, minutos, rendimento, categoria, preparo, titulosPreparo } = receita;
+  const { titulo, descricao, imagem, minutos, rendimento, categoria, preparo, titulosPreparo } = receita;
   return {
     '@type': 'Recipe',
     '@id': url.href + '#receita',
     url: url.href,
     name: titulo,
     inLanguage: 'pt-BR',
-    description: resumo ?? entrada.body?.trim().split(/\r?\n\s*\r?\n/, 1)[0].replaceAll('*', ''),
+    description: descricao,
     image: new URL(imagem, url).href,
     author: { '@id': new URL('/#organizacao', url).href },
     isBasedOn: receita.fonte?.url,
@@ -40,20 +41,21 @@ function dadosReceita(receita: Receita, url: URL) {
   };
 }
 
-export function dadosEstruturados({ title, receita, itens }: Pagina, url: URL) {
+export function dadosEstruturados({ title, descricao, receita, itens }: Pagina, url: URL) {
   const inicio = new URL('/', url).href;
   const pagina = {
     '@context': 'https://schema.org',
     '@type': itens ? 'CollectionPage' : 'WebPage',
     url: url.href,
     name: title,
+    description: descricao,
     inLanguage: 'pt-BR',
     isPartOf: {
       '@type': 'WebSite',
       '@id': inicio + '#site',
       url: inicio,
       name: site,
-      publisher: { '@type': 'Organization', '@id': inicio + '#organizacao', name: site, url: inicio },
+      publisher: { '@type': 'Organization', '@id': inicio + '#organizacao', name: site, url: inicio, mainEntityOfPage: inicio + 'sobre' },
     },
   };
   if (receita) {

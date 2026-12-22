@@ -2,6 +2,7 @@
 ordem: 93
 slug: Acompanhamentos/farofa-de-banana-da-terra
 titulo: Farofa de banana-da-terra
+dica: "Escolha uma banana madura que ainda esteja firme ao toque. A fruta muito mole se desfaz quando misturada à farinha."
 categoria: Acompanhamentos
 tempoPreparo: 25min
 rendimento: 6 porções

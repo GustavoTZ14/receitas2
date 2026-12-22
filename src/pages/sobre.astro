@@ -1,0 +1,13 @@
+---
+import Documento from '../layouts/Documento.astro';
+import { email, responsavel, site } from '../data/site';
+---
+<Documento title="Sobre o fazreceitas" atualizadoEm="2026-12-22" descricao="Conheça o fazreceitas, saiba como organizamos as receitas e as referências e veja como enviar uma sugestão ou correção.">
+  <p>O <strong>{site}</strong> reúne receitas para quem cozinha em casa. Você pode começar com um <a href="/receitas-para-cafe-da-manha">café da manhã</a>, escolher uma <a href="/receitas-para-marmitas">marmita</a> para a semana ou montar um <a href="/receitas-para-almoco-de-domingo">almoço de domingo</a>.</p>
+  <h2>Como usar as receitas</h2>
+  <p>Em <a href="/receitas">Todas as receitas</a>, filtre por tempo, categoria e dificuldade. Na receita, marque os ingredientes que já separou e ajuste as porções. As quantidades são aproximadas e o texto dos passos mantém as medidas originais.</p>
+  <h2>Autoria e referências</h2>
+  <p>O responsável editorial pelo site é <strong>{responsavel}</strong>. Publicamos as receitas em nome do {site}. Quando há uma referência indicada, o link aparece após o preparo. As imagens identificadas como geradas por inteligência artificial ilustram o prato.</p>
+  <h2>Encontrou algo que precisa de correção?</h2>
+  <p>Envie o link da receita e o detalhe que você percebeu para <a href={'mailto:' + email}>{email}</a>. Se preparou o prato, conte nos comentários o que funcionou na sua cozinha.</p>
+</Documento>

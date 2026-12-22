@@ -2,6 +2,7 @@
 ordem: 52
 slug: Bolos/bolo-de-banana-caramelizada
 titulo: Bolo de banana caramelizada
+dica: "Na hora de desenformar, use um prato com borda para recolher a calda que escorrer pelas laterais."
 categoria: Bolos
 tempoPreparo: 65min
 rendimento: 10 porções

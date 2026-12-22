@@ -2,6 +2,7 @@
 ordem: 51
 slug: Bolos/bolo-de-fuba-com-erva-doce
 titulo: Bolo de fubá com erva-doce
+dica: "Para um aroma mais intenso, pressione levemente as sementes de erva-doce com as costas de uma colher antes de misturá-las à massa."
 categoria: Bolos
 tempoPreparo: 50min
 rendimento: 10 porções

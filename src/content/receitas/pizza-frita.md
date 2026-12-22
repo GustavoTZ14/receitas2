@@ -2,6 +2,7 @@
 ordem: 28
 slug: Receitas-Rápidas/pizza-frita
 titulo: Pizza frita
+dica: "Deixe as anchovas de molho enquanto prepara a massa e escorra o tomate picado antes de cobrir a pizza."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523521/pizza_frita_tpakne.png
 categoria: Receitas-Rápidas
 tempoPreparo: 30min
@@ -28,4 +29,4 @@ preparo:
   - Coloque a pizza num prato refratário e leve ao forno, até derreter o queijo. Sirva quente.
 ---
 
-A pizza frita é uma versão prática e irresistível da tradicional pizza, perfeita para quem busca uma receita rápida e cheia de sabor. Com massa simples, preparada com farinha de trigo, fermento e margarina, ela fica macia por dentro e levemente crocante por fora após a fritura. A cobertura combina tomate bem picado temperado com orégano e pimenta-do-reino, fatias finas de muçarela que derretem perfeitamente e filés de anchova que acrescentam um toque intenso e levemente salgado ao conjunto. O resultado é uma pizza de sabor marcante e textura contrastante. Ideal para servir em porções individuais, rende 4 porções e é uma ótima opção para um lanche diferente, jantar rápido ou reunião informal. Simples no preparo e surpreendente no sabor.
+A massa desta pizza doura dos dois lados na frigideira. Depois de receber tomate, muçarela e anchovas, ela vai ao forno só para derreter o queijo.

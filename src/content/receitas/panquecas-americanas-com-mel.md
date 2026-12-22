@@ -2,6 +2,7 @@
 ordem: 80
 slug: Lanches/panquecas-americanas-com-mel
 titulo: Panquecas americanas com mel
+dica: "Vire cada panqueca quando as bolhas da superfície começarem a abrir e as bordas perderem o brilho. Evite pressionar com a espátula."
 categoria: Lanches
 tempoPreparo: 25min
 rendimento: 4 porções

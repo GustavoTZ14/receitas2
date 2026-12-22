@@ -2,6 +2,7 @@
 ordem: 69
 slug: Bebidas/suco-de-abacaxi-com-hortela
 titulo: Suco de abacaxi com hortelã
+dica: "Para transformar o suco em picolés, distribua a bebida em forminhas e leve ao congelador até firmar."
 categoria: Bebidas
 tempoPreparo: 10min
 rendimento: 4 porções

@@ -2,6 +2,7 @@
 ordem: 14
 slug: Carnes/bifes-com-molho-de-pimenta-verde
 titulo: Bifes com Molho de Pimenta Verde Cremoso
+dica: "Amasse parte dos grãos de pimenta com o dorso de uma colher e deixe os demais inteiros para finalizar."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523516/bifes_com_molho_de_pimenta_verde_ytj1t4.png
 categoria: Carnes
 tempoPreparo: 20min
@@ -27,4 +28,4 @@ preparo:
   - Despeje o molho numa travessa aquecida. Disponha os bifes por cima de modo que não fiquem cobertos com o molho. Arrume algumas rodelas de cebola sobre os bifes, enfeite com os grãos de pimenta verde inteiros e sirva a seguir.
 ---
 
-Os bifes com molho de pimenta verde são uma receita clássica e sofisticada, perfeita para quem busca um prato principal rápido e cheio de sabor. Os bifes são selados na frigideira até ficarem dourados e suculentos, enquanto o molho cremoso é preparado com manteiga, cebola e pimenta-do-reino verde, trazendo aroma marcante e levemente picante. O molho ganha profundidade com caldo de carne, purê de tomate e ketchup, resultando em uma textura encorpada e sabor equilibrado. O toque final de iogurte natural adiciona cremosidade e suavidade, criando um contraste perfeito com a intensidade da pimenta verde. Ideal para almoços especiais, jantares rápidos ou refeições do dia a dia, os bifes com molho de pimenta verde são uma excelente opção para quem procura uma receita de carne fácil, elegante e cheia de personalidade.
+Bifes finos douram depressa e deixam no fundo da frigideira a base para o molho de pimenta verde. Separe a cebola e os demais ingredientes antes de ligar o fogo.

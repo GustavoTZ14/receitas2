@@ -2,6 +2,7 @@
 ordem: 34
 slug: Sopas/sopa-de-legumes-finlandesa
 titulo: Sopa de legumes finlandesa
+dica: "Separe a couve-flor em floretes pequenos para que caibam na colher junto com os cubinhos de batata e cenoura."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523525/sopa_de_legumes_finlandesa_gfqy55.png
 categoria: Sopas
 tempoPreparo: 45min
@@ -29,4 +30,4 @@ preparo:
   - Sirva bem quente em pratos de sopa individuais aquecidos. Sirva o queijo em separado.
 ---
 
-A sopa de legumes finlandesa é uma receita cremosa e reconfortante, perfeita para dias frios ou para quem busca uma refeição nutritiva e equilibrada. Preparada com batatas, cenouras, couve-flor, ervilhas e vagem, ela combina diferentes texturas e sabores em um caldo rico e bem temperado. O toque especial fica por conta do creme de leite e da gema, que dão mais cremosidade ao preparo, enquanto a manteiga e a farinha ajudam a criar uma base levemente encorpada. A páprica doce acrescenta um aroma suave e delicado, realçando o sabor dos legumes. Finalizada com queijo ralado para acompanhar, essa sopa rende 6 porções e pode ser servida como prato principal leve ou entrada sofisticada. Uma receita tradicional, acolhedora e cheia de sabor, ideal para reunir a família à mesa.
+Batata, cenoura, couve-flor, ervilha e vagem dão cor à sopa finlandesa. Leve o queijo à mesa em uma tigela para que cada pessoa sirva a quantidade que preferir.

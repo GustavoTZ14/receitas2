@@ -2,6 +2,7 @@
 ordem: 89
 slug: Cozidos/arroz-de-forno-com-presunto-e-queijo
 titulo: Arroz de forno com presunto e queijo
+dica: "Espalhe o arroz sem apertar com a colher. Assim o creme chega aos espaços entre os grãos."
 categoria: Cozidos
 tempoPreparo: 35min
 rendimento: 6 porções

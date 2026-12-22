@@ -2,6 +2,7 @@
 ordem: 67
 slug: Sobremesas/canjica-com-coco
 titulo: Canjica com coco
+dica: "Verifique se os grãos já estão macios antes de juntar o creme. Aperte um deles com as costas da colher para conferir o centro."
 categoria: Sobremesas
 tempoPreparo: 555min
 rendimento: 8 porções

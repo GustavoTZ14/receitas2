@@ -15,11 +15,23 @@ Para creditar uma referência, inclua `fonte` no cabeçalho. Use `imagemIA: true
 
 O índice publicado em `/indice-receitas.json` contém apenas slug, título, categoria e ingredientes. O navegador o busca quando há uma pesquisa. A API usa o mesmo índice via `ASSETS` para validar os slugs. Refaça o build e reinicie o Wrangler para testar avaliações de receitas novas localmente.
 
-## Dados estruturados
+## SEO e dados estruturados
 
-O [gerador de JSON-LD](src/data/schema.ts) usa o domínio configurado em `astro.config.mjs` e os dados do catálogo. O campo `tempoPreparo` representa o tempo total da receita. A descrição usa `resumo` ou o primeiro parágrafo do texto. A média e a quantidade de avaliações entram no JSON-LD quando a API retorna votos para a receita.
+O [gerador de JSON-LD](src/data/schema.ts) usa o domínio configurado em `astro.config.mjs` e os dados do catálogo. O campo `tempoPreparo` representa o tempo total da receita, incluindo esperas como marinada e geladeira. A descrição da receita usa `resumo` ou combina o título, o tempo e a primeira frase da introdução. Quando essa combinação ultrapassa 170 caracteres, o site usa uma versão com o rendimento. A média e a quantidade de avaliações entram no JSON-LD quando a API retorna votos para a receita.
 
-Depois de `pnpm run build`, execute `node --test tests/schema.test.mjs` para conferir os dados estruturados no HTML de `dist/`.
+As introduções de categorias e os endereços das seleções ficam em [colecoes.ts](src/data/colecoes.ts). As sete ocasiões usam os grupos de [catalogo.ts](src/data/catalogo.ts). A seleção de até 30 minutos usa o tempo total. Cada seleção tem HTML próprio e entra no sitemap. Endereços antigos com parâmetros continuam funcionando.
+
+Para prévias grandes, prefira originais em orientação horizontal com pelo menos 1200 px de largura. A imagem principal mantém o arquivo local no Open Graph e oferece versões menores ao navegador. As imagens das listas usam a primeira receita da seleção. O autor institucional em [Sobre](src/pages/sobre.astro) usa o nome de responsável configurado para o site.
+
+Depois de `pnpm run build`, execute `node --test tests/schema.test.mjs` para conferir metadados, navegação e dados estruturados no HTML de `dist/`.
+
+### Redirecionamento do domínio
+
+O [script de redirecionamento](scripts/redirecionamento.mjs) configura uma [regra na zona Cloudflare](https://developers.cloudflare.com/rules/url-forwarding/single-redirects/create-api/) separadamente do deploy. A regra envia o domínio sem www e as requisições HTTP de www para `https://www.fazreceitas.org` com status 308, preservando caminho e parâmetros. Os dois nomes precisam estar com o proxy da Cloudflare ativo.
+
+1. Confira a regra com `node scripts/redirecionamento.mjs`. Esse comando funciona sem rede.
+2. Para ativá-la, disponibilize `CLOUDFLARE_API_TOKEN` apenas no ambiente do terminal com leitura da zona e permissão de edição de Single Redirects (Dynamic URL Redirects) em fazreceitas.org. Execute `node scripts/redirecionamento.mjs --aplicar`. O script acrescenta a regra sem substituir outras regras e interrompe em caso de conflito de referência ou expressão.
+3. Verifique com `curl.exe -I "http://fazreceitas.org/Bolos?origem=teste"`. O destino esperado é `https://www.fazreceitas.org/Bolos?origem=teste`. Confira também se o endereço final responde 200 sem redirecionamento adicional.
 
 ## Testar no computador
 

@@ -2,6 +2,7 @@
 ordem: 74
 slug: Lanches/pao-de-queijo-mineiro
 titulo: Pão de queijo mineiro
+dica: "Bata o último ovo em uma tigela separada e junte aos poucos, parando assim que conseguir modelar uma bolinha macia."
 categoria: Lanches
 tempoPreparo: 55min
 rendimento: 20 porções

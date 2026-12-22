@@ -2,6 +2,7 @@
 ordem: 45
 slug: Legumes-e-Verduras/repolho-gratinado
 titulo: Repolho gratinado
+dica: "Prefira um refratário largo e baixo para aumentar a superfície de queijo que fica exposta ao calor do forno."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523522/repolho_gratinado_rbtdxl.png
 categoria: Legumes-e-Verduras
 tempoPreparo: 45min
@@ -28,4 +29,4 @@ preparo:
   - Asse por 15 minutos. Aumente o fogo do forno até 220°C e asse mais 10 minutos até derreter o queijo.
 ---
 
-O repolho gratinado é um prato clássico que transforma um ingrediente simples em uma refeição extremamente saborosa e sofisticada. O repolho é cozido apenas até ficar macio, preservando parte de sua textura, e depois é envolvido por um molho branco cremoso preparado com manteiga, farinha, leite e creme de leite. O molho é temperado com sal, pimenta-do-reino, molho de pimenta e noz-moscada, criando um sabor intenso e aromático. Após ser colocado em uma travessa, o prato recebe uma cobertura de queijo ralado e migalhas de pão misturadas com manteiga, formando uma camada dourada e crocante durante o gratinado. O contraste entre a crosta crocante e o interior cremoso faz desta receita uma excelente opção para acompanhar carnes grelhadas, assadas ou aves. É um prato reconfortante, com aroma irresistível e sabor marcante, capaz de agradar até mesmo quem normalmente não aprecia repolho.
+O repolho picado grosso mantém a textura sob a camada de molho e queijo. A temperatura do forno sobe no final para dourar a superfície.

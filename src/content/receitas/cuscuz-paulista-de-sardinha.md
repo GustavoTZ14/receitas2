@@ -2,6 +2,7 @@
 ordem: 98
 slug: Peixes/cuscuz-paulista-de-sardinha
 titulo: Cuscuz paulista de sardinha
+dica: "Reserve os pedaços mais bonitos de sardinha para o fundo da forma. Aproveite as lascas menores na massa."
 categoria: Peixes
 tempoPreparo: 50min
 rendimento: 8 porções

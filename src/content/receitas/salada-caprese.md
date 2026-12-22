@@ -2,6 +2,7 @@
 ordem: 91
 slug: Saladas/salada-caprese
 titulo: Salada caprese
+dica: "Escorra a muçarela antes de fatiar e procure fazer rodelas de espessura parecida com as de tomate."
 categoria: Saladas
 tempoPreparo: 10min
 rendimento: 4 porções

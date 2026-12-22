@@ -2,6 +2,7 @@
 ordem: 50
 slug: Bolos/bolo-de-cenoura-com-ganache-de-chocolate
 titulo: Bolo de cenoura com ganache de chocolate
+dica: "Pique o chocolate em pedaços pequenos e uniformes. Misture o creme do centro para as bordas até a ganache ficar brilhante."
 categoria: Bolos
 tempoPreparo: 65min
 rendimento: 12 porções

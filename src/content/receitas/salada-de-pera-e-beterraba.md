@@ -1,7 +1,8 @@
 ---
 ordem: 48
 slug: Saladas/salada-de-pera-e-beterraba
-titulo: Salada de pêra e beterraba
+titulo: Salada de pera e beterraba
+dica: "Acrescente a beterraba por último para não tingir todos os pedaços de pera com o caldo rosado."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523523/salada_de_pera_e_beterraba_pygs78.png
 categoria: Saladas
 tempoPreparo: 30min
@@ -27,4 +28,4 @@ molho:
   - sal e pimenta-do-reino
 ---
 
-Esta salada combina ingredientes frescos e sofisticados para criar um prato equilibrado, refrescante e cheio de personalidade. A doçura natural das peras maduras harmoniza perfeitamente com o sabor terroso da beterraba cozida, enquanto o agrião acrescenta um toque levemente picante e a erva-doce oferece aroma fresco e delicado. Todos os ingredientes são envolvidos por um molho preparado com iogurte natural, suco e raspas de limão, azeite de oliva, mel e vinagre de vinho, formando um creme suave que equilibra perfeitamente os sabores doces, ácidos e salgados. Servida bem gelada, a salada apresenta uma textura cremosa, porém leve, sendo ideal como entrada em almoços especiais, acompanhamento para carnes frias ou parte de um bufê. Sua combinação de cores vibrantes também faz dela uma opção elegante para ocasiões festivas.
+A pera traz doçura à salada de beterraba e agrião. O bulbo de erva-doce picado acrescenta textura e um aroma fresco ao conjunto.

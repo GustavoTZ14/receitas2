@@ -1,15 +1,18 @@
 ---
-import { categorias, nomeCategoria, type Receita, ocasioes } from '../../data/catalogo';
+import { nomeCategoria, ocasioes } from '../../data/catalogo';
+import type { Colecao } from '../../data/colecoes';
 import ReceitaCard from '../ReceitaCard.astro';
 
-interface Props { categoria?: string; itens: Receita[] }
-const { categoria, itens } = Astro.props;
+type Props = Colecao;
+const { categoria, titulo, descricao, itens } = Astro.props;
+const categorias = [...new Set(itens.map(item => item.categoria))];
 ---
 <div class="wrap section" id="catalogo" data-ocasioes={JSON.stringify(ocasioes)}>
   <script is:inline>
     if (location.search) document.getElementById('catalogo').setAttribute('aria-busy', 'true');
   </script>
-  <h1>{categoria ? nomeCategoria(categoria) : 'Todas as receitas'}</h1>
+  <h1>{titulo}</h1>
+  <p id="introducao">{descricao}</p>
   <form id="filtros">
     {!categoria && (
       <label>Categoria
@@ -25,7 +28,7 @@ const { categoria, itens } = Astro.props;
         <option>Fácil</option><option>Médio</option><option>Difícil</option>
       </select>
     </label>
-    <label>Tempo de preparo
+    <label>Tempo total
       <select name="tempo">
         <option value="">Qualquer duração</option>
         <option value="15">Até 15 min</option>
@@ -60,6 +63,7 @@ const { categoria, itens } = Astro.props;
   const favoritas = params.has('salvas');
   const ocasiao = params.get('ocasiao');
   const grupos = JSON.parse(catalogo.dataset.ocasioes!);
+  if (termo || favoritas || ocasiao || params.has('ordem')) catalogo.querySelector('#introducao')!.remove();
   let selecao: string[] | undefined;
   if (termo) {
     titulo.textContent = 'Resultados para “' + termo + '”';
@@ -124,6 +128,7 @@ const { categoria, itens } = Astro.props;
 <style>
   #catalogo[aria-busy] { visibility:hidden; }
   h1 { overflow-wrap:anywhere; }
+  #introducao { max-width:70ch; margin-top:14px; line-height:1.55; font-size:18px; color:var(--muted); }
   form { display:flex; gap:20px; align-items:end; padding:24px; background:var(--cream); margin-top:28px; }
   label { flex:1; font-weight:600; }
   select { display:block; font-weight:400; height:44px; margin-top:6px; padding-inline:10px; font-size:16px; }

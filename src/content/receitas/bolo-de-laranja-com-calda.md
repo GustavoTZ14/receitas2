@@ -2,6 +2,7 @@
 ordem: 53
 slug: Bolos/bolo-de-laranja-com-calda
 titulo: Bolo de laranja com calda
+dica: "Despeje a calda em duas etapas. Espere a primeira parte ser absorvida antes de espalhar o restante pelas bordas."
 categoria: Bolos
 tempoPreparo: 60min
 rendimento: 10 porções

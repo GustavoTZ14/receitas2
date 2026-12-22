@@ -2,6 +2,7 @@
 ordem: 21
 slug: Receitas-Rápidas/batatas-recheadas-com-bacon-e-ovos
 titulo: Batatas recheadas com bacon e ovos
+dica: "Misture primeiro uma colherada de clara em neve ao purê para deixá-lo mais leve. Incorpore o restante com movimentos de baixo para cima."
 imagem: https://res.cloudinary.com/itwjrvlg/image/upload/v1785523516/batatas_recheadas_com_bacon_e_ovos_toxrcb.png
 categoria: Receitas-Rápidas
 tempoPreparo: 1h e 45min
@@ -27,4 +28,4 @@ preparo:
   - Recheie cada metade das batatas e coloque-as num prato refratário. leve ao forno durante 15 minutos até o recheio crescer e dourar.
 ---
 
-As batatas recheadas com bacon e ovos são uma receita rústica, cremosa e extremamente saborosa, perfeita para quem aprecia combinações clássicas e reconfortantes. Assadas até ficarem macias por dentro e levemente crocantes por fora, as batatas são recheadas com um creme feito da própria polpa misturada com manteiga, leite e queijo tipo cheddar (ou prato), garantindo textura aveludada e sabor marcante. O bacon adiciona um toque defumado e crocante, enquanto os ovos — com claras e gemas incorporadas ao recheio — deixam a preparação ainda mais rica e estruturada. Finalizada com salsinha fresca, sal e pimenta-do-reino, a receita equilibra intensidade e frescor. Ideal para servir como prato principal ou acompanhamento especial, rende 4 porções generosas e combina muito bem com uma salada verde ou legumes grelhados. Uma opção prática, nutritiva e perfeita para variar o cardápio do dia a dia.
+As cascas de batata viram forminhas para um recheio de bacon, queijo e ovos. As claras batidas fazem o purê crescer na última passagem pelo forno.

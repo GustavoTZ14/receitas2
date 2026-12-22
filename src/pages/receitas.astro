@@ -2,7 +2,9 @@
 import Layout from '../layouts/Layout.astro';
 import MainContent from '../components/TodasReceitas/MainContent.astro';
 import { receitas } from '../data/catalogo';
+const titulo = 'Todas as receitas';
+const descricao = 'Encontre receitas por categoria, dificuldade e tempo de preparo. Compare ingredientes, veja o rendimento e salve suas favoritas para cozinhar depois.';
 ---
-<Layout title="Todas as receitas" itens={receitas}>
-  <MainContent itens={receitas} />
+<Layout title={titulo} descricao={descricao} itens={receitas}>
+  <MainContent titulo={titulo} descricao={descricao} itens={receitas} />
 </Layout>

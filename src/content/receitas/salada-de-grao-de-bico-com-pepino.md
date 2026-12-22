@@ -2,6 +2,7 @@
 ordem: 92
 slug: Saladas/salada-de-grao-de-bico-com-pepino
 titulo: Salada de grão-de-bico com pepino
+dica: "Se o pepino tiver muitas sementes, retire o miolo com uma colher antes de cortar em cubos. A salada solta menos água."
 categoria: Saladas
 tempoPreparo: 20min
 rendimento: 4 porções
