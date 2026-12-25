@@ -13,7 +13,7 @@ const introducoes: Record<string, string> = {
   Bolos: 'Do bolo de fubá com erva-doce ao de cenoura com ganache, escolha a massa, a calda ou a cobertura que combina com o seu café.',
   Carnes: 'Veja como preparar frango assado, bifes com molho e carne de porco com maçãs. Compare os tempos antes de escolher entre o forno e a frigideira.',
   Cozidos: 'Aproveite o caldo no risoto de cogumelos, faça bolinhos para o cozido de carne ou transforme arroz cozido em um prato de forno.',
-  Ensopados: 'Aprenda a fazer carne à flamenga com cerveja preta e cebola. O cozimento lento encorpa o molho, servido com torradas de mostarda.',
+  Ensopados: 'Escolha entre carne de panela com batatas na pressão e carne à flamenga cozida lentamente com cerveja preta e cebola.',
   Lanches: 'Prepare pão de queijo, bolinhos de chuva, crepioca ou sanduíches. Use o filtro de tempo para escolher o que cabe no intervalo.',
   'Legumes-e-Verduras': 'Experimente abobrinhas recheadas, repolho gratinado e batatas com páprica. Há opções para acompanhar a refeição ou servir como prato principal.',
   Massas: 'Escolha entre macarrão à napolitana, lasanha à bolonhesa, nhoque de batata e folhados de peru. Confira os molhos e as etapas de montagem.',
@@ -23,7 +23,7 @@ const introducoes: Record<string, string> = {
   Saladas: 'Combine folhas, frutas, legumes e grãos em saladas como a caprese, a de pera com beterraba e a de grão-de-bico com pepino.',
   Sobremesas: 'Escolha um doce de colher, um pudim, um pavê ou docinhos de festa. Confira o tempo de geladeira antes de planejar a sobremesa.',
   Sopas: 'Escolha entre caldo verde, sopa de lentilha e sopas de legumes. Veja quando acrescentar cada ingrediente para acertar a textura do caldo.',
-  Tortas: 'Prepare uma torta salgada de peixe com legumes, molho feito com o leite do cozimento e uma camada de purê de batata gratinada no forno.',
+  Tortas: 'Escolha uma torta de frango ou sardinha de liquidificador, uma quiche de alho-poró ou uma sobremesa como a banoffee de banana.',
 };
 
 export const porCategoria = categorias.map(categoria => {
